@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-10T17:56:17.907Z",
+  "index": 2,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "makeup-peach-soft-glam",
+    "title": "Peach Soft Glam",
+    "slot": "makeup",
+    "collection": "Doll Studio Beauty",
+    "tags": [
+      "makeup",
+      "soft glam",
+      "peach"
+    ],
+    "addPrompt": "peach soft glam makeup, peach blush, warm shimmer lids, glossy peach lips",
+    "boostLabel": "Love +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game beauty unlock item-card art. Use Lucy as the adult reference vibe: beautiful brunette woman with soft fair skin, natural facial features, close-up beauty portrait. Peach Soft Glam makeup look applied on her face. Exact makeup cue: peach soft glam makeup, peach blush, warm shimmer lids, glossy peach lips. Close-up head-and-shoulders portrait, face centered, eyes sharp, lips and cheeks visible, makeup details clear. Cotton Club pink-and-white vanity background with subtle polka dots, lace trim, compact mirror, soft boutique light. Elegant tasteful beauty styling, fashionable but not explicit. Vertical 3:4 collectible beauty card, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/makeup/makeup-peach-soft-glam.png"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-plum-satin",
+  "name": "Plum Satin Brazilian",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-plum-satin",
+    "palette-plum",
+    "palette-purple",
+    "fabric-satin",
+    "vibe-glam",
+    "vibe-noir",
+    "occasion-night-out",
+    "cut-brazilian"
+  ],
+  "addPrompt": [
+    "deep plum satin Brazilian panty, glossy finish, cheeky back coverage"
+  ],
+  "boostLabel": "Plum Satin +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Plum Satin Brazilian\". Exact design: deep plum satin Brazilian panty, glossy finish, cheeky back coverage. Match metadata to express visually: panty, panties, set-plum-satin, palette-plum, palette-purple, fabric-satin, vibe-glam, vibe-noir, occasion-night-out, cut-brazilian. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "4f29g572n9rmw0cy4k7ab1rey4",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-plum-satin.png"
+}

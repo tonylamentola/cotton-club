@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:28:17.826Z",
+  "index": 26,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "bras",
+    "slug": "violet-star-mesh",
+    "title": "Violet Star Mesh Bra",
+    "slot": "bra",
+    "cut": "mesh bra",
+    "pattern": "violet mesh with tiny silver stars",
+    "detail": "silver straps, moonlit shimmer, airy cut",
+    "backdrop": "violet night silk and glitter dust"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Violet Star Mesh Bra bra-slot collectible. Silhouette/type: mesh bra, clean full product flat-lay view. Material/pattern: violet mesh with tiny silver stars. Details: silver straps, moonlit shimmer, airy cut. Background world: violet night silk and glitter dust. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-violet-star-mesh-card.png"
+}

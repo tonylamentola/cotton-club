@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-11T01:04:44.122Z",
+  "index": 12,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "panty-orchid-lace-string",
+    "title": "Orchid Lace String Panty",
+    "slot": "panty",
+    "collection": "Boudoir Angel Era",
+    "tags": [
+      "boudoir",
+      "angel-era",
+      "panty",
+      "string",
+      "orchid",
+      "floral",
+      "lace",
+      "light"
+    ],
+    "addPrompt": [
+      "orchid lavender string panty, light floral lace front over opaque lining, narrow satin side strings, botanical boudoir runway softness"
+    ],
+    "boostLabel": "Orchid string +7",
+    "boosts": {
+      "love": 4,
+      "reputation": 3
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only adult panty product for \"Orchid Lace String Panty\". Exact design: orchid lavender string panty, light floral lace front over opaque lining, narrow satin side strings, botanical boudoir runway softness. Tags to preserve visually: boudoir, angel-era, panty, string, orchid, floral, lace, light. No person, no model, no mannequin, no body, no skin, no torso, no legs, no crotch, no butt, no cleavage. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: deep intimate-velvet boutique world, dark plum silk, champagne highlights, runway-lingerie fantasy, early-2000s angel runway energy without copying any brand, luxurious boudoir product styling. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-orchid-lace-string.png"
+}

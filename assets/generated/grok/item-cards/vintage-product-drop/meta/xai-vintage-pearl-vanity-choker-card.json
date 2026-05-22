@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:05:33.463Z",
+  "index": 31,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "pearl-vanity-choker",
+    "title": "Pearl Vanity Choker",
+    "slot": "accessory",
+    "group": "accessories",
+    "cut": "choker",
+    "pattern": "single strand faux pearls with small satin clasp",
+    "detail": "short vintage choker length, ivory pearl shine, tiny bow closure",
+    "backdrop": "velvet jewelry tray, powder compact, lace handkerchief"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage fashion accessory product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Pearl Vanity Choker accessory-slot collectible. Silhouette/type: choker, clean full product flat-lay view. Material/pattern: single strand faux pearls with small satin clasp. Details: short vintage choker length, ivory pearl shine, tiny bow closure. Vintage styling world: velvet jewelry tray, powder compact, lace handkerchief. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-pearl-vanity-choker-card.png"
+}

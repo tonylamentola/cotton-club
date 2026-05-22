@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-05-08T02:59:28.503Z",
+  "model": "black-forest-labs/flux-2-dev",
+  "sources": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-breakup-starter-card.webp",
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/selected-cards/item-cherry-picnic-v-cut-card-v2.webp"
+  ],
+  "input": {
+    "prompt": "Create a tasteful fashion editorial image, not a UI card. No text, no logo, no border, no frame, no app interface. Subject is fictional adult woman Lucy, clearly age 24, mature adult face and body proportions, confident relaxed pose, long brown hair, soft glam makeup. Use reference image 1 only for Lucy identity and glow-up character vibe. Use reference image 2 only for the outfit/unlock design. Lucy models a coordinated Cherry Picnic swim/fashion set inspired by reference image 2. Outfit must preserve the unlock: ivory blush fabric, repeated tiny red cherry icons, thin cherry-red satin edging, white lace trim, and a very small subtle bow only. Bottom must read as a high-leg V-cut swim bottom: sharp angled V waist, high sides, narrow V front panel, not shorts, not brief, not thong, not side-tie string bikini. Top is a modest covered cropped swim top in the same cherry picnic pattern. Full body head-to-toe standing pose in a classy pink satin pool cabana dressing room, premium realistic fashion game art, polished but non-explicit.",
+    "input_images": [
+      "[lucy data-uri omitted]",
+      "[item data-uri omitted]"
+    ],
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "prompt": "Create a tasteful fashion editorial image, not a UI card. No text, no logo, no border, no frame, no app interface. Subject is fictional adult woman Lucy, clearly age 24, mature adult face and body proportions, confident relaxed pose, long brown hair, soft glam makeup. Use reference image 1 only for Lucy identity and glow-up character vibe. Use reference image 2 only for the outfit/unlock design. Lucy models a coordinated Cherry Picnic swim/fashion set inspired by reference image 2. Outfit must preserve the unlock: ivory blush fabric, repeated tiny red cherry icons, thin cherry-red satin edging, white lace trim, and a very small subtle bow only. Bottom must read as a high-leg V-cut swim bottom: sharp angled V waist, high sides, narrow V front panel, not shorts, not brief, not thong, not side-tie string bikini. Top is a modest covered cropped swim top in the same cherry picnic pattern. Full body head-to-toe standing pose in a classy pink satin pool cabana dressing room, premium realistic fashion game art, polished but non-explicit.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-tests/lucy-adult-cherry-picnic-v-cut-tryon-v1.webp",
+  "predictionId": "vz19pvasydrnr0cy0p38s009k4"
+}

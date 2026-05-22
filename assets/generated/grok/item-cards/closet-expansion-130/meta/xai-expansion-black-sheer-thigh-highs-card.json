@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:28:48.126Z",
+  "index": 33,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "hosiery",
+    "slug": "black-sheer-thigh-highs",
+    "title": "Black Sheer Thigh Highs",
+    "slot": "hosiery",
+    "cut": "thigh-high stockings",
+    "pattern": "black sheer nylon",
+    "detail": "lace stay-up band, 20 denier transparency, silky shine",
+    "backdrop": "black silk hosiery box"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only hosiery / sock / tights product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Black Sheer Thigh Highs hosiery-slot collectible. Silhouette/type: thigh-high stockings, clean full product flat-lay view. Material/pattern: black sheer nylon. Details: lace stay-up band, 20 denier transparency, silky shine. Background world: black silk hosiery box. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-sheer-thigh-highs-card.png"
+}

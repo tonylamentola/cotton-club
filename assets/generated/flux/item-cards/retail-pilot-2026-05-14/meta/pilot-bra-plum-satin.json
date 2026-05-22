@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-plum-satin",
+  "name": "Plum Satin Push-Up Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-plum-satin",
+    "palette-plum",
+    "palette-purple",
+    "fabric-satin",
+    "vibe-glam",
+    "vibe-noir",
+    "occasion-night-out",
+    "cut-push-up-bra"
+  ],
+  "addPrompt": [
+    "deep plum satin push-up bra, glossy structured cups, dark romantic trim"
+  ],
+  "boostLabel": "Plum Satin +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Plum Satin Push-Up Bra\". Exact design: deep plum satin push-up bra, glossy structured cups, dark romantic trim. Match metadata to express visually: bra, set-plum-satin, palette-plum, palette-purple, fabric-satin, vibe-glam, vibe-noir, occasion-night-out, cut-push-up-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "923ptbdh01rmw0cy4k78tehd64",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-plum-satin.png"
+}

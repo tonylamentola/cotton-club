@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:59:33.449Z",
+  "index": 51,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "makeup-bronze-beach-glow",
+    "title": "Bronze Beach Glow",
+    "slot": "makeup",
+    "collection": "Doll Studio Beauty",
+    "tags": [
+      "makeup",
+      "bronze",
+      "beach",
+      "glow"
+    ],
+    "addPrompt": "bronzed beach makeup, warm cheek glow, glossy nude lip, sunlit shimmer shoulders",
+    "boostLabel": "Beach fame +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game beauty unlock item-card art. Use Jade as the adult reference vibe: beautiful Black / African American woman, rich brown skin, polished facial features, close-up beauty portrait. Bronze Beach Glow makeup look applied on her face. Exact makeup cue: bronzed beach makeup, warm cheek glow, glossy nude lip, sunlit shimmer shoulders. Close-up head-and-shoulders portrait, face centered, eyes sharp, lips and cheeks visible, makeup details clear. Cotton Club pink-and-white vanity background with subtle polka dots, lace trim, compact mirror, soft boutique light. Elegant tasteful beauty styling, fashionable but not explicit. Vertical 3:4 collectible beauty card, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/makeup/makeup-bronze-beach-glow.png"
+}

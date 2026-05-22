@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:03:57.036Z",
+  "index": 10,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "emerald-cabaret-demi-bra",
+    "title": "Emerald Cabaret Demi Bra",
+    "slot": "bra",
+    "group": "bras",
+    "cut": "demi bra",
+    "pattern": "emerald satin with black lace fan appliques",
+    "detail": "cabaret fan trim, gold center ring, glossy jewel tone",
+    "backdrop": "emerald cabaret program, feather fan, brass vanity tray"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Emerald Cabaret Demi Bra bra-slot collectible. Silhouette/type: demi bra, clean full product flat-lay view. Material/pattern: emerald satin with black lace fan appliques. Details: cabaret fan trim, gold center ring, glossy jewel tone. Vintage styling world: emerald cabaret program, feather fan, brass vanity tray. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-emerald-cabaret-demi-bra-card.png"
+}

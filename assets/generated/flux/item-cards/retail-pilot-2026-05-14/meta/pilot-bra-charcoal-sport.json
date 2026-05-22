@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-charcoal-sport",
+  "name": "Charcoal Sport High-Neck Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-charcoal-sport",
+    "palette-charcoal",
+    "palette-gray",
+    "fabric-performance",
+    "fabric-jersey",
+    "vibe-athletic",
+    "occasion-gym",
+    "cut-high-neck-bra"
+  ],
+  "addPrompt": [
+    "charcoal high-neck sports bra, performance jersey, sleek workout crop"
+  ],
+  "boostLabel": "Charcoal Sport +5",
+  "boosts": {
+    "comfort": 5,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Charcoal Sport High-Neck Bra\". Exact design: charcoal high-neck sports bra, performance jersey, sleek workout crop. Match metadata to express visually: bra, set-charcoal-sport, palette-charcoal, palette-gray, fabric-performance, fabric-jersey, vibe-athletic, occasion-gym, cut-high-neck-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "mr43gherndrmw0cy4k7vvnj248",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-charcoal-sport.png"
+}

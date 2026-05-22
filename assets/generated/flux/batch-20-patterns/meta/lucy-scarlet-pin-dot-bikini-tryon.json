@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.239Z",
+  "model": "black-forest-labs/flux-2-dev",
+  "spec": {
+    "id": "scarlet-pin-dot-bikini",
+    "title": "Scarlet Pin Dot Bikini",
+    "set": "Scarlet Pin Dot",
+    "cut": "bikini",
+    "pattern": "scarlet satin with tiny ivory pin dots",
+    "detail": "ivory lace edge, no bow, small gold charm",
+    "backdrop": "scarlet velvet and ivory pearls"
+  },
+  "sources": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-tests/lucy-adult-cherry-picnic-v-cut-tryon-v1.webp",
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-scarlet-pin-dot-bikini-card.webp"
+  ],
+  "input": {
+    "prompt": "Create a tasteful fashion editorial image, not a UI card. No text, no logo, no border, no frame, no app interface. Subject is fictional adult woman Lucy, clearly age 24, mature adult face and body proportions, confident relaxed pose, long brown hair, soft glam makeup. Use reference image 1 only for Lucy identity and adult glow-up character vibe. Use reference image 2 only for the outfit/unlock design. Lucy models a coordinated Scarlet Pin Dot swim/fashion set inspired by reference image 2. Outfit must preserve the unlock: scarlet satin with tiny ivory pin dots, ivory lace edge, no bow, small gold charm. Bottom must read as bikini swim/fashion bottom with the same pattern and trim; do not change it into shorts, skirt, plain bikini, or unrelated pattern. Top is a modest covered cropped swim top in the same pattern family. Pose should be full body head-to-toe standing, front or slight three-quarter fashion pose, covered and non-explicit. Classy silky closet or pool cabana dressing room, premium realistic fashion game art, polished and non-explicit.",
+    "input_images": [
+      "[adult lucy data-uri omitted]",
+      "[item data-uri omitted]"
+    ],
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/lucy/lucy-scarlet-pin-dot-bikini-tryon.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/lucy/lucy-scarlet-pin-dot-bikini-tryon.webp"
+}

@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.270Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "black-lace-high-waist",
+    "title": "Black Lace High-Waist",
+    "set": "Black Lace",
+    "cut": "high-waisted brief",
+    "pattern": "black floral lace overlay on nude blush lining",
+    "detail": "scalloped black lace, no bow, tiny gold charm",
+    "backdrop": "black silk mirror tray with gold perfume cap"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Black Lace High-Waist panty-slot collectible. Cut: high-waisted brief, clearly distinct silhouette, clean front product view. Fabric pattern: black floral lace overlay on nude blush lining. Details: scalloped black lace, no bow, tiny gold charm. Bows must be tiny, subtle, and refined; never oversized. Background: black silk mirror tray with gold perfume cap, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-black-lace-high-waist-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-black-lace-high-waist-card.webp"
+}

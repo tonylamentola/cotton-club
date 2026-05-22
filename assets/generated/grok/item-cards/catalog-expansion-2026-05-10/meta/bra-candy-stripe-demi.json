@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-11T01:04:23.030Z",
+  "index": 7,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "bra-candy-stripe-demi",
+    "title": "Candy Stripe Demi Bra",
+    "slot": "bra",
+    "collection": "Boudoir Angel Era",
+    "tags": [
+      "boudoir",
+      "angel-era",
+      "bra",
+      "demi",
+      "stripe",
+      "pink",
+      "white",
+      "light"
+    ],
+    "addPrompt": [
+      "pink and white candy-stripe demi bra, light cotton-satin fabric, opaque cups, tiny crystal bow, playful mid-2000s runway sweetness"
+    ],
+    "boostLabel": "Candy demi +7",
+    "boosts": {
+      "love": 4,
+      "fame": 3
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only adult bra product for \"Candy Stripe Demi Bra\". Exact design: pink and white candy-stripe demi bra, light cotton-satin fabric, opaque cups, tiny crystal bow, playful mid-2000s runway sweetness. Tags to preserve visually: boudoir, angel-era, bra, demi, stripe, pink, white, light. No person, no model, no mannequin, no body, no skin, no torso, no legs, no crotch, no butt, no cleavage. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: deep intimate-velvet boutique world, dark plum silk, champagne highlights, runway-lingerie fantasy, early-2000s angel runway energy without copying any brand, luxurious boudoir product styling. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-candy-stripe-demi.png"
+}

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:15:38.745Z",
+  "index": 13,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "denim-cutoff-shorts",
+    "title": "Denim Cutoff Shorts",
+    "slot": "pants",
+    "group": "pants",
+    "cut": "denim cutoff shorts",
+    "pattern": "light blue frayed denim",
+    "detail": "short cutoff shape, raw hem, tiny cherry patch on back pocket",
+    "backdrop": "summer pink dressing room with sunglasses and lip oil"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only pants / bottoms product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Denim Cutoff Shorts pants-slot collectible. Silhouette/type: denim cutoff shorts, clean full product flat-lay view. Material/pattern: light blue frayed denim. Details: short cutoff shape, raw hem, tiny cherry patch on back pocket. Background world: summer pink dressing room with sunglasses and lip oil. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium girly mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-denim-cutoff-shorts-card.png"
+}

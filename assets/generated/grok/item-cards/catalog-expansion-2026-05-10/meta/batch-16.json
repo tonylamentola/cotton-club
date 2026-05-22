@@ -1,0 +1,79 @@
+{
+  "generatedAt": "2026-05-11T00:59:52.814Z",
+  "batchIndex": 16,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "accessory-witch-hat-velvet",
+      "title": "Velvet Witch Hat",
+      "slot": "accessory",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "witch hat",
+        "black",
+        "purple",
+        "hat"
+      ],
+      "addPrompt": [
+        "black velvet witch hat with purple satin band, tiny gold moon charm, face still visible when worn"
+      ],
+      "boostLabel": "Witch hat +4",
+      "boosts": {
+        "fame": 3,
+        "adventureLuck": 1
+      }
+    },
+    {
+      "id": "accessory-bat-wing-choker",
+      "title": "Bat Wing Choker",
+      "slot": "accessory",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "choker",
+        "black",
+        "bat"
+      ],
+      "addPrompt": [
+        "black satin choker with tiny bat-wing charm, gothic Halloween neck accessory, glossy ribbon detail"
+      ],
+      "boostLabel": "Bat choker +4",
+      "boosts": {
+        "fame": 3,
+        "love": 1
+      }
+    },
+    {
+      "id": "shoes-black-witch-boots",
+      "title": "Black Witch Boots",
+      "slot": "shoes",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "boots",
+        "black",
+        "witch"
+      ],
+      "addPrompt": [
+        "black pointed ankle witch boots, modest heel, silver buckle, glossy Halloween costume footwear"
+      ],
+      "boostLabel": "Witch boots +5",
+      "boosts": {
+        "fame": 4,
+        "reputation": 1
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-16.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/accessory-witch-hat-velvet.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/accessory-bat-wing-choker.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/shoes-black-witch-boots.png"
+  ]
+}

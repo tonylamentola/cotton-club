@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:59:36.776Z",
+  "index": 52,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "makeup-doll-pink-blush",
+    "title": "Doll Pink Blush",
+    "slot": "makeup",
+    "collection": "Doll Studio Beauty",
+    "tags": [
+      "makeup",
+      "pink",
+      "blush",
+      "soft glam"
+    ],
+    "addPrompt": "bright doll-pink blush, soft mascara, glossy pink lips, cute fresh face",
+    "boostLabel": "Cute +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game beauty unlock item-card art. Use Lucy as the adult reference vibe: beautiful brunette woman with soft fair skin, natural facial features, close-up beauty portrait. Doll Pink Blush makeup look applied on her face. Exact makeup cue: bright doll-pink blush, soft mascara, glossy pink lips, cute fresh face. Close-up head-and-shoulders portrait, face centered, eyes sharp, lips and cheeks visible, makeup details clear. Cotton Club pink-and-white vanity background with subtle polka dots, lace trim, compact mirror, soft boutique light. Elegant tasteful beauty styling, fashionable but not explicit. Vertical 3:4 collectible beauty card, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/makeup/makeup-doll-pink-blush.png"
+}

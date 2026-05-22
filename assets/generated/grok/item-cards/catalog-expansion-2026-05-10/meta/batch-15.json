@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-05-11T00:59:52.674Z",
+  "batchIndex": 15,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "costume-fairy-moonlit-tutu",
+      "title": "Moonlit Fairy Tutu",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "fairy",
+        "tutu",
+        "lavender",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: lavender moonlit fairy tutu dress, sheer wing cape, opaque bodice, star wand accessory, pastel fantasy styling; full-attire rule, only this appears"
+      ],
+      "boostLabel": "Fairy +8",
+      "boosts": {
+        "love": 4,
+        "fame": 4
+      }
+    },
+    {
+      "id": "costume-retro-devil-red",
+      "title": "Retro Devil Costume",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "devil",
+        "red",
+        "retro",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: retro red devil mini dress with heart-tail belt, small horn headband, gloves, glossy boots; full-attire rule, this costume is the only visible wardrobe"
+      ],
+      "boostLabel": "Devil +8",
+      "boosts": {
+        "fame": 6,
+        "love": 2
+      }
+    },
+    {
+      "id": "costume-skeleton-bodysuit",
+      "title": "Cute Skeleton Bodysuit",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "skeleton",
+        "black",
+        "white",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: black opaque skeleton-print bodysuit with white bone graphic, matching gloves and boots, cute not scary styling; full-attire rule, replaces wardrobe"
+      ],
+      "boostLabel": "Skeleton +7",
+      "boosts": {
+        "fame": 5,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "costume-cowgirl-glitter",
+      "title": "Glitter Cowgirl Costume",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "cowgirl",
+        "pink",
+        "glitter",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: pink glitter cowgirl vest and skirt set, white fringe, rhinestone belt, matching cowboy hat and boots; full-attire rule, only this appears"
+      ],
+      "boostLabel": "Cowgirl +8",
+      "boosts": {
+        "fame": 6,
+        "love": 2
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-15.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-fairy-moonlit-tutu.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-retro-devil-red.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-skeleton-bodysuit.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-cowgirl-glitter.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:26:54.889Z",
+  "index": 43,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "hoodie-black-zip",
+    "title": "Black Zip Hoodie",
+    "slot": "outfit",
+    "collection": "Everyday America Hoodies",
+    "tags": [
+      "hoodie",
+      "black",
+      "zip",
+      "fall",
+      "casual",
+      "jacket"
+    ],
+    "addPrompt": "black zip-front hoodie worn zipped or over a visible fitted shirt, casual streetwear layer",
+    "boostLabel": "Street +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Black Zip Hoodie collectible for the outfit slot. Exact design cue: black zip-front hoodie worn zipped or over a visible fitted shirt, casual streetwear layer. Collection mood: Everyday America Hoodies. Tags: hoodie, black, zip, fall, casual, jacket. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/hoodie-black-zip.png"
+}

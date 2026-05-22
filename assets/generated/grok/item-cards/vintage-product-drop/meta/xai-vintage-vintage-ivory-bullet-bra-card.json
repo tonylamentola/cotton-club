@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:03:16.142Z",
+  "index": 1,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "vintage-ivory-bullet-bra",
+    "title": "Vintage Ivory Bullet Bra",
+    "slot": "bra",
+    "group": "bras",
+    "cut": "bullet bra",
+    "pattern": "ivory satin with spiral stitched cups",
+    "detail": "1950s inspired pointed cup silhouette, cream picot trim, tiny blush rosette",
+    "backdrop": "aged ivory vanity paper, pearl hat pins, soft lace catalogue sheet"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Vintage Ivory Bullet Bra bra-slot collectible. Silhouette/type: bullet bra, clean full product flat-lay view. Material/pattern: ivory satin with spiral stitched cups. Details: 1950s inspired pointed cup silhouette, cream picot trim, tiny blush rosette. Vintage styling world: aged ivory vanity paper, pearl hat pins, soft lace catalogue sheet. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-vintage-ivory-bullet-bra-card.png"
+}

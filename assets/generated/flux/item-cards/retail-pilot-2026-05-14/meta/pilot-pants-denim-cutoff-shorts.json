@@ -1,0 +1,27 @@
+{
+  "id": "pilot-pants-denim-cutoff-shorts",
+  "name": "Denim Cutoff Shorts",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "shorts",
+    "denim",
+    "palette-denim",
+    "fabric-denim",
+    "vibe-casual",
+    "occasion-summer"
+  ],
+  "addPrompt": [
+    "light wash denim cutoff shorts, frayed hem, high-rise waist, summer casual styling"
+  ],
+  "boostLabel": "Cutoffs +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Denim Cutoff Shorts\". Exact design: light wash denim cutoff shorts, frayed hem, high-rise waist, summer casual styling. Match metadata to express visually: shorts, denim, palette-denim, fabric-denim, vibe-casual, occasion-summer. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "w6rwp7f5h5rmy0cy4kaa7jh4yr",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-denim-cutoff-shorts.png"
+}

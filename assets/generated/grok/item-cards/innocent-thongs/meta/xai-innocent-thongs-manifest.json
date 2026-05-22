@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-05-08T05:58:18.313Z",
+  "provider": "xAI",
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "elapsedSeconds": 43,
+  "count": 10,
+  "assets": [
+    {
+      "id": "xai-item-cloudberry-dream-thong-card",
+      "title": "Cloudberry Dream Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "cloudberry-dream",
+      "setName": "Cloudberry Dream",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "powder blue satin with tiny white cloud puffs and tiny strawberry dots",
+      "signatureDetails": [
+        "thin white lace trim, tiny pale blue bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-cloudberry-dream-thong-card.png"
+    },
+    {
+      "id": "xai-item-daisy-diary-thong-card",
+      "title": "Daisy Diary Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "daisy-diary",
+      "setName": "Daisy Diary",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "white cotton-satin with tiny yellow daisies and lavender dot accents",
+      "signatureDetails": [
+        "thin lavender picot edge, tiny yellow bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-daisy-diary-thong-card.png"
+    },
+    {
+      "id": "xai-item-duckling-bubble-thong-card",
+      "title": "Duckling Bubble Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "duckling-bubble",
+      "setName": "Duckling Bubble",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "baby yellow satin with tiny white bubble dots and tiny duckling icons",
+      "signatureDetails": [
+        "white elastic trim, tiny duck-yellow bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-duckling-bubble-thong-card.png"
+    },
+    {
+      "id": "xai-item-butterfly-sticker-thong-card",
+      "title": "Butterfly Sticker Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "butterfly-sticker",
+      "setName": "Butterfly Sticker",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "soft pink satin with tiny pastel butterfly sticker icons",
+      "signatureDetails": [
+        "thin mint lace edge, tiny mint bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-butterfly-sticker-thong-card.png"
+    },
+    {
+      "id": "xai-item-moon-milk-thong-card",
+      "title": "Moon Milk Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "moon-milk",
+      "setName": "Moon Milk",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "cream satin with tiny sleepy moons and pale blue star specks",
+      "signatureDetails": [
+        "thin blue satin binding, tiny pearl moon charm"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-moon-milk-thong-card.png"
+    },
+    {
+      "id": "xai-item-cherry-soda-thong-card",
+      "title": "Cherry Soda Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "cherry-soda",
+      "setName": "Cherry Soda",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "white satin with tiny red cherry pairs and pink fizz dots",
+      "signatureDetails": [
+        "thin pink lace trim, tiny red bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-cherry-soda-thong-card.png"
+    },
+    {
+      "id": "xai-item-mint-checker-thong-card",
+      "title": "Mint Checker Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "mint-checker",
+      "setName": "Mint Checker",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "mint and white micro checkerboard satin",
+      "signatureDetails": [
+        "thin white trim, tiny mint bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-mint-checker-thong-card.png"
+    },
+    {
+      "id": "xai-item-ladybug-luck-thong-card",
+      "title": "Ladybug Luck Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "ladybug-luck",
+      "setName": "Ladybug Luck",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "pale green satin with tiny red ladybug icons and white pin dots",
+      "signatureDetails": [
+        "thin red picot trim, tiny red bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-ladybug-luck-thong-card.png"
+    },
+    {
+      "id": "xai-item-cotton-candy-ribbon-thong-card",
+      "title": "Cotton Candy Ribbon Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "cotton-candy-ribbon",
+      "setName": "Cotton Candy Ribbon",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "cotton candy pink and sky blue soft diagonal ribbon stripes",
+      "signatureDetails": [
+        "thin white lace edge, tiny white bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-cotton-candy-ribbon-thong-card.png"
+    },
+    {
+      "id": "xai-item-peach-puppy-thong-card",
+      "title": "Peach Puppy Thong Item Card",
+      "kind": "xai-innocent-thong-item-card",
+      "setId": "peach-puppy",
+      "setName": "Peach Puppy",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "peach satin with tiny cream puppy paw prints and heart dots",
+      "signatureDetails": [
+        "thin cream elastic trim, tiny peach bow only"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/innocent-thongs/xai-item-peach-puppy-thong-card.png"
+    }
+  ]
+}

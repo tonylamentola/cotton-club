@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-05-08T07:08:08.219Z",
+  "index": 38,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "raspberry-mesh-cheeky",
+    "title": "Raspberry Mesh Cheeky",
+    "cut": "cheeky",
+    "pattern": "raspberry mesh over satin",
+    "detail": "tonal lace waistband, semi-sheer glam texture",
+    "backdrop": "raspberry silk lounge with crystal candy beads"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only lingerie fashion product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Raspberry Mesh Cheeky panty-slot collectible. Silhouette: cheeky underwear collectible, clear garment cut, clean product flat-lay view. Fabric pattern and material: raspberry mesh over satin. Details: tonal lace waistband, semi-sheer glam texture. Bows must be tiny and refined when present, never oversized. Background world: raspberry silk lounge with crystal candy beads. Make the background classy, silky, thematic, premium, and built around the garment. Realistic fabric texture, strong material fidelity, centered full garment, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/panty-drop-50/xai-drop50-raspberry-mesh-cheeky-card.png"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pilot-top-black-blazer",
+  "name": "Black Soft Blazer",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "blazer",
+    "jacket",
+    "palette-black",
+    "fabric-woven",
+    "vibe-office",
+    "occasion-office"
+  ],
+  "addPrompt": [
+    "black soft tailored blazer, single button, clean lapel, polished casual office layer"
+  ],
+  "boostLabel": "Blazer +6",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Black Soft Blazer\". Exact design: black soft tailored blazer, single button, clean lapel, polished casual office layer. Match metadata to express visually: blazer, jacket, palette-black, fabric-woven, vibe-office, occasion-office. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "jdr5pqp1y1rmr0cy4k9bqvj9v4",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-black-blazer.png"
+}

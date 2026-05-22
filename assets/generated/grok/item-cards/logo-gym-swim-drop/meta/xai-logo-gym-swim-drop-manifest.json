@@ -1,0 +1,1229 @@
+{
+  "generatedAt": "2026-05-09T10:48:35.775Z",
+  "provider": "xai",
+  "model": "grok-imagine-image-quality",
+  "elapsedSeconds": 5188,
+  "count": 58,
+  "assets": [
+    {
+      "id": "swim-black-one-piece",
+      "title": "Black One-Piece Swimsuit Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "black",
+        "beach"
+      ],
+      "signatureDetails": [
+        "classic black one-piece swimsuit worn as outer swim layer, sleek scoop neck, high-cut leg"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-black-one-piece.png"
+    },
+    {
+      "id": "swim-white-triangle-bikini",
+      "title": "White Triangle Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "white",
+        "beach"
+      ],
+      "signatureDetails": [
+        "white triangle bikini set, tie-side bikini bottom, clean beachwear styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-white-triangle-bikini.png"
+    },
+    {
+      "id": "swim-pink-sarong-set",
+      "title": "Pink Sarong Bikini Set Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "sarong",
+        "pink"
+      ],
+      "signatureDetails": [
+        "pink bikini with matching sheer pink sarong cover-up tied at hip, beach resort styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-pink-sarong-set.png"
+    },
+    {
+      "id": "swim-red-high-cut",
+      "title": "Red High-Cut Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "red",
+        "high cut"
+      ],
+      "signatureDetails": [
+        "red high-cut bikini, sporty triangle top, glossy poolside styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-red-high-cut.png"
+    },
+    {
+      "id": "swim-blue-string-bikini",
+      "title": "Blue String Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "blue",
+        "string"
+      ],
+      "signatureDetails": [
+        "aqua blue string bikini, tiny tie sides, tropical beach styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-blue-string-bikini.png"
+    },
+    {
+      "id": "swim-crochet-coverup",
+      "title": "Crochet Beach Cover-Up Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "cover-up",
+        "crochet",
+        "white"
+      ],
+      "signatureDetails": [
+        "white crochet beach cover-up dress worn over swimwear, sheer knit texture, resort accessory styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-crochet-coverup.png"
+    },
+    {
+      "id": "swim-yacht-gold-bikini",
+      "title": "Gold Yacht Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "gold",
+        "rare",
+        "yacht"
+      ],
+      "signatureDetails": [
+        "metallic gold bikini set, luxury yacht photoshoot styling, glossy resort glamour"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-yacht-gold-bikini.png"
+    },
+    {
+      "id": "swim-floral-ruffle-bikini",
+      "title": "Floral Ruffle Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "floral",
+        "ruffle",
+        "pink"
+      ],
+      "signatureDetails": [
+        "pink floral ruffle bikini, tiny flower print, sweet beach cabana styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-floral-ruffle-bikini.png"
+    },
+    {
+      "id": "swim-black-bandeau-bikini",
+      "title": "Black Bandeau Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "black",
+        "bandeau"
+      ],
+      "signatureDetails": [
+        "black bandeau bikini set, clean strapless top, matching mid-rise bottom, editorial pool styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-black-bandeau-bikini.png"
+    },
+    {
+      "id": "swim-white-ruched-one-piece",
+      "title": "White Ruched One-Piece Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "white",
+        "ruched"
+      ],
+      "signatureDetails": [
+        "white ruched one-piece swimsuit, sculpted waist texture, square neckline, luxury resort styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-white-ruched-one-piece.png"
+    },
+    {
+      "id": "swim-red-string-bikini",
+      "title": "Red String Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "red",
+        "string"
+      ],
+      "signatureDetails": [
+        "red string bikini set, tie-side bottoms, minimal but tasteful adult beachwear styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-red-string-bikini.png"
+    },
+    {
+      "id": "swim-navy-sport-one-piece",
+      "title": "Navy Sport One-Piece Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "navy",
+        "sport",
+        "athletic"
+      ],
+      "signatureDetails": [
+        "navy athletic one-piece swimsuit, white racing stripe trim, sporty pool lane styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-navy-sport-one-piece.png"
+    },
+    {
+      "id": "swim-pastel-lilac-triangle",
+      "title": "Pastel Lilac Triangle Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "lilac",
+        "pastel",
+        "purple"
+      ],
+      "signatureDetails": [
+        "pastel lilac triangle bikini, soft matte fabric, delicate tie sides, sunny beach styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-pastel-lilac-triangle.png"
+    },
+    {
+      "id": "swim-mint-high-waist-bikini",
+      "title": "Mint High-Waist Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "mint",
+        "green",
+        "high waist"
+      ],
+      "signatureDetails": [
+        "mint green high-waist bikini set, retro bottom coverage, sweetheart swim top, poolside styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-mint-high-waist-bikini.png"
+    },
+    {
+      "id": "swim-yellow-retro-halter",
+      "title": "Yellow Retro Halter Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "yellow",
+        "retro",
+        "halter"
+      ],
+      "signatureDetails": [
+        "butter yellow retro halter bikini, high-waist bottom, tiny white piping, vintage beach postcard styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-yellow-retro-halter.png"
+    },
+    {
+      "id": "swim-black-cutout-one-piece",
+      "title": "Black Cutout One-Piece Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "black",
+        "cutout"
+      ],
+      "signatureDetails": [
+        "black cutout one-piece swimsuit, tasteful side cutouts, sleek glossy pool editorial styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-black-cutout-one-piece.png"
+    },
+    {
+      "id": "swim-blue-surf-rashguard-set",
+      "title": "Blue Surf Rashguard Set Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "cover-up",
+        "blue",
+        "sport",
+        "rashguard"
+      ],
+      "signatureDetails": [
+        "ice blue cropped rashguard swim set with matching bikini bottom, sporty surf styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-blue-surf-rashguard-set.png"
+    },
+    {
+      "id": "swim-pink-metallic-bikini",
+      "title": "Pink Metallic Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "pink",
+        "metallic",
+        "shine"
+      ],
+      "signatureDetails": [
+        "metallic pink bikini set, glossy foil fabric, pool party fashion styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-pink-metallic-bikini.png"
+    },
+    {
+      "id": "swim-green-tropical-bikini",
+      "title": "Green Tropical Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "green",
+        "tropical",
+        "floral"
+      ],
+      "signatureDetails": [
+        "green tropical leaf print bikini, hibiscus accents, island cabana styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-green-tropical-bikini.png"
+    },
+    {
+      "id": "swim-orange-strapless-bikini",
+      "title": "Orange Strapless Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "orange",
+        "strapless"
+      ],
+      "signatureDetails": [
+        "papaya orange strapless bikini, smooth bandeau top, matching cheeky swim bottom, sunset beach styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-orange-strapless-bikini.png"
+    },
+    {
+      "id": "swim-purple-pinstripe-bikini",
+      "title": "Purple Pinstripe Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "purple",
+        "pinstripe",
+        "retro"
+      ],
+      "signatureDetails": [
+        "purple and white pinstripe bikini set, thin vertical stripes, small bow detail, boutique swim styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-purple-pinstripe-bikini.png"
+    },
+    {
+      "id": "swim-gray-ribbed-bikini",
+      "title": "Gray Ribbed Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "gray",
+        "ribbed",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "soft gray ribbed bikini set, sporty cotton-look swim fabric, clean minimal styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-gray-ribbed-bikini.png"
+    },
+    {
+      "id": "swim-white-crochet-bikini",
+      "title": "White Crochet Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "white",
+        "crochet"
+      ],
+      "signatureDetails": [
+        "white crochet bikini set, handmade knit texture, resort marketplace styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-white-crochet-bikini.png"
+    },
+    {
+      "id": "swim-black-mesh-coverup-set",
+      "title": "Black Mesh Cover-Up Set Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "cover-up",
+        "black",
+        "mesh",
+        "sheer"
+      ],
+      "signatureDetails": [
+        "black mesh beach cover-up dress layered over a black bikini, tasteful adult resort styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-black-mesh-coverup-set.png"
+    },
+    {
+      "id": "swim-coral-sarong-bikini",
+      "title": "Coral Sarong Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "sarong",
+        "coral",
+        "orange"
+      ],
+      "signatureDetails": [
+        "coral bikini with matching tied sarong, breezy resort walk styling, soft sunset colors"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-coral-sarong-bikini.png"
+    },
+    {
+      "id": "swim-teal-one-shoulder-one-piece",
+      "title": "Teal One-Shoulder Suit Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "teal",
+        "blue",
+        "one shoulder"
+      ],
+      "signatureDetails": [
+        "teal one-shoulder one-piece swimsuit, asymmetric neckline, modern pool editorial styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-teal-one-shoulder-one-piece.png"
+    },
+    {
+      "id": "swim-cream-linen-coverup-set",
+      "title": "Cream Linen Cover-Up Set Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "cover-up",
+        "cream",
+        "linen",
+        "white"
+      ],
+      "signatureDetails": [
+        "cream linen beach shirt cover-up worn open over a neutral bikini, tasteful resort styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-cream-linen-coverup-set.png"
+    },
+    {
+      "id": "swim-zebra-bikini",
+      "title": "Zebra Print Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "zebra",
+        "black",
+        "white",
+        "animal print"
+      ],
+      "signatureDetails": [
+        "black and white zebra print bikini set, sharp contrast pattern, confident beach editorial styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-zebra-bikini.png"
+    },
+    {
+      "id": "swim-leopard-one-piece",
+      "title": "Leopard One-Piece Suit Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "leopard",
+        "brown",
+        "animal print"
+      ],
+      "signatureDetails": [
+        "leopard print one-piece swimsuit, high leg, glossy resort glam styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-leopard-one-piece.png"
+    },
+    {
+      "id": "swim-silver-chain-bikini",
+      "title": "Silver Chain Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "silver",
+        "shine",
+        "chain",
+        "rare"
+      ],
+      "signatureDetails": [
+        "silver bikini with delicate chain strap accents, metallic poolside luxury styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-silver-chain-bikini.png"
+    },
+    {
+      "id": "swim-brown-ribbed-bikini",
+      "title": "Brown Ribbed Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "brown",
+        "ribbed",
+        "neutral"
+      ],
+      "signatureDetails": [
+        "cocoa brown ribbed bikini set, warm neutral texture, minimalist beach styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-brown-ribbed-bikini.png"
+    },
+    {
+      "id": "swim-ice-blue-high-cut",
+      "title": "Ice Blue High-Cut Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "blue",
+        "high cut",
+        "pastel"
+      ],
+      "signatureDetails": [
+        "ice blue high-cut bikini, smooth matte fabric, clean pool fashion styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-ice-blue-high-cut.png"
+    },
+    {
+      "id": "swim-pink-gingham-bikini",
+      "title": "Pink Gingham Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "pink",
+        "gingham",
+        "retro"
+      ],
+      "signatureDetails": [
+        "pink gingham bikini set, tiny check pattern, sweet retro picnic beach styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-pink-gingham-bikini.png"
+    },
+    {
+      "id": "swim-black-minimal-triangle",
+      "title": "Black Minimal Triangle Bikini Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "black",
+        "string",
+        "minimal"
+      ],
+      "signatureDetails": [
+        "black minimal triangle bikini, thin ties, tasteful adult beachwear styling, clean silhouette"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-black-minimal-triangle.png"
+    },
+    {
+      "id": "swim-white-athletic-two-piece",
+      "title": "White Athletic Two-Piece Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "white",
+        "sport",
+        "athletic"
+      ],
+      "signatureDetails": [
+        "white athletic two-piece swimsuit, supportive crop top, matching swim brief, sporty beach volleyball styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-white-athletic-two-piece.png"
+    },
+    {
+      "id": "swim-blue-floral-one-piece",
+      "title": "Blue Floral One-Piece Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "blue",
+        "floral"
+      ],
+      "signatureDetails": [
+        "blue floral one-piece swimsuit, watercolor flower pattern, soft resort pool styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-blue-floral-one-piece.png"
+    },
+    {
+      "id": "swim-red-lifeguard-one-piece",
+      "title": "Red Lifeguard One-Piece Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "one-piece",
+        "red",
+        "sport",
+        "high cut"
+      ],
+      "signatureDetails": [
+        "red lifeguard-inspired one-piece swimsuit, sporty white trim, confident beach tower styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-red-lifeguard-one-piece.png"
+    },
+    {
+      "id": "swim-lavender-sheer-sarong-set",
+      "title": "Lavender Sheer Sarong Set Item Card",
+      "kind": "xai-logo-gym-swim-swim-item-card",
+      "setId": "doll-studio-swim",
+      "setName": "Doll Studio Swim",
+      "slot": "swim",
+      "tags": [
+        "swim",
+        "bikini",
+        "sarong",
+        "lavender",
+        "purple",
+        "sheer"
+      ],
+      "signatureDetails": [
+        "lavender bikini with matching sheer sarong wrap, soft purple resort styling, elegant beachwear"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-lavender-sheer-sarong-set.png"
+    },
+    {
+      "id": "tee-cotton-club-logo-white",
+      "title": "White Cotton Club Logo Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "white",
+        "wordmark",
+        "fashion"
+      ],
+      "signatureDetails": [
+        "white fitted Cotton Club wordmark t-shirt, clean boutique logo across chest, polished fashion-store styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-cotton-club-logo-white.png"
+    },
+    {
+      "id": "tee-iv-monogram-black",
+      "title": "Black IV Monogram Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "black",
+        "monogram",
+        "fashion"
+      ],
+      "signatureDetails": [
+        "black fitted tee with small Intimate Velvet monogram mark, premium boutique logo styling, worn over bra"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-iv-monogram-black.png"
+    },
+    {
+      "id": "tee-pink-boutique-logo-crop",
+      "title": "Pink Boutique Logo Crop Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "pink",
+        "crop top"
+      ],
+      "signatureDetails": [
+        "bubble pink cropped boutique logo t-shirt, neat centered script logo, cute shop-girl styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-pink-boutique-logo-crop.png"
+    },
+    {
+      "id": "tee-rhinestone-logo-baby",
+      "title": "Rhinestone Logo Baby Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "rhinestone",
+        "shine",
+        "crop top"
+      ],
+      "signatureDetails": [
+        "white baby tee with tiny rhinestone Cotton Club logo lettering, fitted cap sleeves, sparkle detail"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-rhinestone-logo-baby.png"
+    },
+    {
+      "id": "tee-navy-script-crop",
+      "title": "Navy Script Crop Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "navy",
+        "blue",
+        "crop top"
+      ],
+      "signatureDetails": [
+        "navy cropped t-shirt with cream cursive script boutique logo, clean hem, polished casual fashion styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-navy-script-crop.png"
+    },
+    {
+      "id": "tee-cream-designer-wordmark",
+      "title": "Cream Designer Wordmark Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "cream",
+        "wordmark",
+        "minimal"
+      ],
+      "signatureDetails": [
+        "cream designer-style wordmark t-shirt, minimal small chest logo, elevated basics styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-cream-designer-wordmark.png"
+    },
+    {
+      "id": "tee-gray-varsity-logo-crop",
+      "title": "Gray Varsity Logo Crop Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "gray",
+        "varsity",
+        "crop top"
+      ],
+      "signatureDetails": [
+        "heather gray varsity logo crop tee, collegiate block letters, sporty boutique styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-gray-varsity-logo-crop.png"
+    },
+    {
+      "id": "tee-black-metallic-logo",
+      "title": "Black Metallic Logo Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "black",
+        "metallic",
+        "shine"
+      ],
+      "signatureDetails": [
+        "black fitted tee with metallic silver boutique logo print, nightlife streetwear styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-black-metallic-logo.png"
+    },
+    {
+      "id": "tee-white-gallery-graphic",
+      "title": "White Gallery Graphic Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "graphic",
+        "white",
+        "fashion"
+      ],
+      "signatureDetails": [
+        "white art-gallery graphic t-shirt, abstract fashion illustration print, tucked styling over bra"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-white-gallery-graphic.png"
+    },
+    {
+      "id": "tee-purple-studio-crop",
+      "title": "Purple Studio Crop Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "purple",
+        "crop top"
+      ],
+      "signatureDetails": [
+        "lavender purple studio crop tee with tiny embroidered logo, soft boutique cotton, fitted shape"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-purple-studio-crop.png"
+    },
+    {
+      "id": "tee-red-ringer-logo",
+      "title": "Red Ringer Logo Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "red",
+        "ringer",
+        "retro"
+      ],
+      "signatureDetails": [
+        "white ringer tee with red collar trim and red retro boutique logo, fitted vintage styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-red-ringer-logo.png"
+    },
+    {
+      "id": "tee-sage-minimal-logo",
+      "title": "Sage Minimal Logo Tee Item Card",
+      "kind": "xai-logo-gym-swim-logo-tees-item-card",
+      "setId": "logo-tee-drop",
+      "setName": "Logo Tee Drop",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "logo",
+        "green",
+        "minimal"
+      ],
+      "signatureDetails": [
+        "sage green minimal logo tee, tiny tonal chest mark, soft fitted cotton, effortless casual styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/logo-tees/tee-sage-minimal-logo.png"
+    },
+    {
+      "id": "gym-black-compression-set",
+      "title": "Black Compression Gym Set Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "athletic",
+        "black",
+        "compression",
+        "sport"
+      ],
+      "signatureDetails": [
+        "black compression workout top with matching visible bike-short style gym set, sleek athletic fit"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-black-compression-set.png"
+    },
+    {
+      "id": "gym-pink-sports-crop",
+      "title": "Pink Sports Crop Top Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "athletic",
+        "pink",
+        "crop top",
+        "sport"
+      ],
+      "signatureDetails": [
+        "pink sports crop top, supportive athletic fabric, clean seams, worn as fitness outerwear"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-pink-sports-crop.png"
+    },
+    {
+      "id": "gym-white-tennis-tank",
+      "title": "White Tennis Tank Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "tennis",
+        "white",
+        "tank",
+        "sport"
+      ],
+      "signatureDetails": [
+        "white tennis tank top with tiny collar, breathable rib fabric, court-ready styling over sports bra"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-white-tennis-tank.png"
+    },
+    {
+      "id": "gym-blue-seamless-crop",
+      "title": "Blue Seamless Crop Top Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "blue",
+        "crop top",
+        "athletic"
+      ],
+      "signatureDetails": [
+        "ice blue seamless crop workout top, smooth stretch fabric, matching activewear mood"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-blue-seamless-crop.png"
+    },
+    {
+      "id": "gym-gray-oversized-pump-cover",
+      "title": "Gray Pump Cover Tee Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "tee",
+        "gray",
+        "oversized"
+      ],
+      "signatureDetails": [
+        "oversized gray gym pump-cover t-shirt, boxy sleeves, casual over-sports-bra workout styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-gray-oversized-pump-cover.png"
+    },
+    {
+      "id": "gym-green-zip-sports-top",
+      "title": "Green Zip Sports Top Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "green",
+        "zip",
+        "athletic"
+      ],
+      "signatureDetails": [
+        "sage green zip-front sports top, fitted long sleeves, zipper high enough, clean studio workout styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-green-zip-sports-top.png"
+    },
+    {
+      "id": "gym-lavender-yoga-wrap",
+      "title": "Lavender Yoga Wrap Top Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "yoga",
+        "lavender",
+        "purple",
+        "wrap"
+      ],
+      "signatureDetails": [
+        "lavender yoga wrap top, soft crossover front, studio-to-cafe activewear styling over sports bra"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-lavender-yoga-wrap.png"
+    },
+    {
+      "id": "gym-black-mesh-panel-top",
+      "title": "Black Mesh Panel Workout Top Item Card",
+      "kind": "xai-logo-gym-swim-gym-item-card",
+      "setId": "gym-gear-drop",
+      "setName": "Gym Gear Drop",
+      "slot": "outfit",
+      "tags": [
+        "gym",
+        "fitness",
+        "black",
+        "mesh",
+        "athletic"
+      ],
+      "signatureDetails": [
+        "black workout top with tasteful mesh shoulder panels, fitted performance fabric, sleek night-gym styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/logo-gym-swim-drop/gym/gym-black-mesh-panel-top.png"
+    }
+  ]
+}

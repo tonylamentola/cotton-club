@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:59:29.738Z",
+  "index": 50,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "makeup-lilac-shimmer-gloss",
+    "title": "Lilac Shimmer Gloss",
+    "slot": "makeup",
+    "collection": "Doll Studio Beauty",
+    "tags": [
+      "makeup",
+      "lilac",
+      "gloss",
+      "soft glam",
+      "purple"
+    ],
+    "addPrompt": "lilac shimmer lip gloss, lavender inner-corner highlight, soft lashes, fresh blush",
+    "boostLabel": "Soft sparkle +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game beauty unlock item-card art. Use Lucy as the adult reference vibe: beautiful brunette woman with soft fair skin, natural facial features, close-up beauty portrait. Lilac Shimmer Gloss makeup look applied on her face. Exact makeup cue: lilac shimmer lip gloss, lavender inner-corner highlight, soft lashes, fresh blush. Close-up head-and-shoulders portrait, face centered, eyes sharp, lips and cheeks visible, makeup details clear. Cotton Club pink-and-white vanity background with subtle polka dots, lace trim, compact mirror, soft boutique light. Elegant tasteful beauty styling, fashionable but not explicit. Vertical 3:4 collectible beauty card, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/makeup/makeup-lilac-shimmer-gloss.png"
+}

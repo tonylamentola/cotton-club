@@ -1,0 +1,1397 @@
+{
+  "generatedAt": "2026-05-11T01:07:56.987Z",
+  "provider": "xAI",
+  "model": "grok-imagine-image-quality",
+  "count": 63,
+  "elapsedSeconds": 243,
+  "assets": [
+    {
+      "id": "bra-cloudwalk-light-demi",
+      "title": "Cloudwalk Light Demi Bra Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "demi",
+        "light",
+        "sheer",
+        "pink",
+        "chiffon"
+      ],
+      "signatureDetails": [
+        "pale blush pink light demi bra, lightly sheer chiffon overlay, opaque satin cup lining, tiny pearl straps, soft mid-2000s runway boudoir mood"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-cloudwalk-light-demi.png"
+    },
+    {
+      "id": "panty-cloudwalk-light-cheeky",
+      "title": "Cloudwalk Light Cheeky Panty Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "cheeky",
+        "light",
+        "sheer",
+        "pink",
+        "chiffon"
+      ],
+      "signatureDetails": [
+        "pale blush pink light cheeky panty, lightly sheer chiffon side panels, opaque center lining, pearl waistband detail, soft cloudlike runway drawer styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-cloudwalk-light-cheeky.png"
+    },
+    {
+      "id": "bra-champagne-halo-balconette",
+      "title": "Champagne Halo Balconette Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "balconette",
+        "champagne",
+        "satin",
+        "opaque",
+        "gold"
+      ],
+      "signatureDetails": [
+        "champagne satin balconette bra, opaque molded cups, tiny gold halo rings at straps, ivory lace edge, glossy angel-runway styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-champagne-halo-balconette.png"
+    },
+    {
+      "id": "panty-champagne-halo-tanga",
+      "title": "Champagne Halo Tanga Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "tanga",
+        "champagne",
+        "satin",
+        "opaque",
+        "gold"
+      ],
+      "signatureDetails": [
+        "champagne satin tanga panty, opaque front, high-leg side straps with tiny gold halo rings, ivory lace trim, polished runway lingerie drawer look"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-champagne-halo-tanga.png"
+    },
+    {
+      "id": "bra-peacock-plume-bustier",
+      "title": "Peacock Plume Bustier Bra Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "bustier",
+        "teal",
+        "peacock",
+        "pattern",
+        "rare"
+      ],
+      "signatureDetails": [
+        "teal peacock-feather patterned bustier bra, structured longline shape, jewel green satin panels, tiny gold piping, theatrical boudoir energy"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-peacock-plume-bustier.png"
+    },
+    {
+      "id": "panty-peacock-plume-thong",
+      "title": "Peacock Plume Thong Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "thong",
+        "teal",
+        "peacock",
+        "pattern",
+        "rare"
+      ],
+      "signatureDetails": [
+        "teal peacock-feather patterned thong, narrow back coverage, jewel satin front, gold elastic, bold runway drawer styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-peacock-plume-thong.png"
+    },
+    {
+      "id": "bra-candy-stripe-demi",
+      "title": "Candy Stripe Demi Bra Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "demi",
+        "stripe",
+        "pink",
+        "white",
+        "light"
+      ],
+      "signatureDetails": [
+        "pink and white candy-stripe demi bra, light cotton-satin fabric, opaque cups, tiny crystal bow, playful mid-2000s runway sweetness"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-candy-stripe-demi.png"
+    },
+    {
+      "id": "panty-candy-stripe-v-string",
+      "title": "Candy Stripe V-String Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "v-string",
+        "stripe",
+        "pink",
+        "white",
+        "light"
+      ],
+      "signatureDetails": [
+        "pink and white candy-stripe v-string panty, light cotton-satin front, narrow string sides, tiny crystal bow, playful sweet runway styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-candy-stripe-v-string.png"
+    },
+    {
+      "id": "bra-midnight-wing-longline",
+      "title": "Midnight Wing Longline Bra Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "longline",
+        "midnight",
+        "star",
+        "dark",
+        "rare"
+      ],
+      "signatureDetails": [
+        "midnight navy longline bra with tiny silver wing-and-star pattern, lightly sheer mesh upper edge, opaque satin lower cups, moonlit runway styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-midnight-wing-longline.png"
+    },
+    {
+      "id": "panty-midnight-wing-bikini",
+      "title": "Midnight Wing Bikini Panty Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "bikini",
+        "midnight",
+        "star",
+        "dark",
+        "rare"
+      ],
+      "signatureDetails": [
+        "midnight navy bikini panty with tiny silver wing-and-star pattern, opaque satin center, lightly sheer mesh hips, moonlit boudoir drawer styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-midnight-wing-bikini.png"
+    },
+    {
+      "id": "bra-orchid-lace-triangle",
+      "title": "Orchid Lace Triangle Bra Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "triangle",
+        "orchid",
+        "floral",
+        "lace",
+        "light"
+      ],
+      "signatureDetails": [
+        "orchid lavender triangle bra, light floral lace over opaque lining, tiny satin straps, botanical boudoir runway softness"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-orchid-lace-triangle.png"
+    },
+    {
+      "id": "panty-orchid-lace-string",
+      "title": "Orchid Lace String Panty Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "string",
+        "orchid",
+        "floral",
+        "lace",
+        "light"
+      ],
+      "signatureDetails": [
+        "orchid lavender string panty, light floral lace front over opaque lining, narrow satin side strings, botanical boudoir runway softness"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-orchid-lace-string.png"
+    },
+    {
+      "id": "bra-snowlight-sequin-demi",
+      "title": "Snowlight Sequin Demi Bra Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "bra",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "demi",
+        "white",
+        "sequin",
+        "light",
+        "winter"
+      ],
+      "signatureDetails": [
+        "snow white demi bra with tiny iridescent sequin scatter, light sheer tulle overlay, opaque satin cups, frosted runway angel styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-snowlight-sequin-demi.png"
+    },
+    {
+      "id": "panty-snowlight-sequin-boyshort",
+      "title": "Snowlight Sequin Boyshort Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "panty",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "boyshort",
+        "white",
+        "sequin",
+        "light",
+        "winter"
+      ],
+      "signatureDetails": [
+        "snow white boyshort panty with tiny iridescent sequin scatter, light sheer tulle edge, opaque center, frosted runway drawer styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-snowlight-sequin-boyshort.png"
+    },
+    {
+      "id": "lingerie-kit-velvet-curtain-angel",
+      "title": "Velvet Curtain Angel Kit Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "outfit",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "lingerie",
+        "full-attire",
+        "velvet",
+        "plum",
+        "rare"
+      ],
+      "signatureDetails": [
+        "full lingerie kit: deep plum velvet balconette bra, matching high-waist panty, sheer theatre-curtain capelet, tiny gold wing charm; full-attire rule, this complete kit is the only visible wardrobe"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-velvet-curtain-angel.png"
+    },
+    {
+      "id": "lingerie-kit-champagne-runway",
+      "title": "Champagne Runway Kit Generated Item Card",
+      "kind": "xai-catalog-expansion-boudoir",
+      "setId": "boudoir-angel-era",
+      "setName": "Boudoir Angel Era",
+      "slot": "outfit",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "lingerie",
+        "full-attire",
+        "champagne",
+        "satin",
+        "rare"
+      ],
+      "signatureDetails": [
+        "full lingerie kit: champagne satin demi bra, matching tanga, pearl garter straps, soft ivory shrug; full-attire rule, this complete kit is the only visible wardrobe"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-champagne-runway.png"
+    },
+    {
+      "id": "tee-ivory-baby-rib",
+      "title": "Ivory Baby Rib Tee Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "ivory",
+        "ribbed",
+        "casual",
+        "basic"
+      ],
+      "signatureDetails": [
+        "ivory baby rib fitted t-shirt, soft cotton stretch, tiny scoop neck, everyday mall-basics styling worn over bra"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-ivory-baby-rib.png"
+    },
+    {
+      "id": "tee-pastel-butterfly-graphic",
+      "title": "Pastel Butterfly Graphic Tee Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "graphic",
+        "pastel",
+        "butterfly",
+        "casual"
+      ],
+      "signatureDetails": [
+        "white cotton graphic tee with pastel butterfly print, slightly shrunken fit, soft sleeve cap, casual mall-store styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-pastel-butterfly-graphic.png"
+    },
+    {
+      "id": "tee-blue-varsity-ringer",
+      "title": "Blue Varsity Ringer Tee Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "blue",
+        "ringer",
+        "varsity",
+        "casual"
+      ],
+      "signatureDetails": [
+        "white ringer tee with powder blue collar and sleeve trim, tiny varsity-style chest mark, fitted casual cotton"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-blue-varsity-ringer.png"
+    },
+    {
+      "id": "tee-black-cropped-logo",
+      "title": "Black Cropped Logo Tee Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "tee",
+        "black",
+        "cropped",
+        "logo",
+        "casual"
+      ],
+      "signatureDetails": [
+        "black cropped cotton logo tee with tiny pink boutique wordmark, fitted short sleeves, casual street mall styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-black-cropped-logo.png"
+    },
+    {
+      "id": "top-white-eyelet-cami",
+      "title": "White Eyelet Cami Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "top",
+        "cami",
+        "white",
+        "eyelet",
+        "summer",
+        "light"
+      ],
+      "signatureDetails": [
+        "white cotton eyelet camisole, light airy fabric, opaque lining, tiny scalloped straps, sweet summer mall styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-white-eyelet-cami.png"
+    },
+    {
+      "id": "top-coral-smocked-tube",
+      "title": "Coral Smocked Tube Top Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "top",
+        "tube top",
+        "coral",
+        "smocked",
+        "summer"
+      ],
+      "signatureDetails": [
+        "coral smocked tube top, stretchy gathered fabric, cropped summer silhouette, worn over bra or swim layer"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-coral-smocked-tube.png"
+    },
+    {
+      "id": "top-green-floral-babydoll",
+      "title": "Green Floral Babydoll Top Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "top",
+        "floral",
+        "green",
+        "babydoll",
+        "spring"
+      ],
+      "signatureDetails": [
+        "sage green floral babydoll top, empire seam, flutter sleeves, soft cotton voile with opaque lining"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-green-floral-babydoll.png"
+    },
+    {
+      "id": "top-gray-thermal-long-sleeve",
+      "title": "Gray Thermal Long Sleeve Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "shirt",
+        "thermal",
+        "gray",
+        "long sleeve",
+        "fall"
+      ],
+      "signatureDetails": [
+        "heather gray waffle thermal long sleeve shirt, fitted body, tiny buttons at neckline, casual fall layering"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-gray-thermal-long-sleeve.png"
+    },
+    {
+      "id": "hoodie-navy-zip-fleece",
+      "title": "Navy Zip Fleece Hoodie Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "hoodie",
+        "navy",
+        "zip",
+        "fleece",
+        "casual"
+      ],
+      "signatureDetails": [
+        "navy fleece zip hoodie, zipper worn closed enough over a white tank, kangaroo pockets, soft everyday mall basic"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-navy-zip-fleece.png"
+    },
+    {
+      "id": "hoodie-pink-cropped-pullover",
+      "title": "Pink Cropped Pullover Hoodie Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "hoodie",
+        "pink",
+        "cropped",
+        "fleece",
+        "casual"
+      ],
+      "signatureDetails": [
+        "baby pink cropped pullover hoodie, soft fleece, drawstrings, rib hem, playful casual styling worn over a tank"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-pink-cropped-pullover.png"
+    },
+    {
+      "id": "sweater-lilac-open-cardigan",
+      "title": "Lilac Open Cardigan Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "sweater",
+        "cardigan",
+        "lilac",
+        "spring",
+        "casual"
+      ],
+      "signatureDetails": [
+        "lilac open-front cardigan worn over a fitted white cami, pearl buttons, soft lightweight knit"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-lilac-open-cardigan.png"
+    },
+    {
+      "id": "sweater-cream-quarter-zip",
+      "title": "Cream Quarter-Zip Sweater Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-clothes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "outfit",
+      "tags": [
+        "sweater",
+        "cream",
+        "quarter zip",
+        "fall",
+        "casual"
+      ],
+      "signatureDetails": [
+        "cream quarter-zip sweater, ribbed collar, relaxed old-navy-style fleece-knit basic, zipper pulled modestly high"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-cream-quarter-zip.png"
+    },
+    {
+      "id": "jeans-light-wash-bootcut",
+      "title": "Light Wash Bootcut Jeans Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "jeans",
+        "denim",
+        "light wash",
+        "bootcut",
+        "casual"
+      ],
+      "signatureDetails": [
+        "light wash bootcut jeans, mid-rise waist, soft worn denim, classic pocket stitching, everyday mall denim styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-light-wash-bootcut.png"
+    },
+    {
+      "id": "jeans-dark-skinny",
+      "title": "Dark Skinny Jeans Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "jeans",
+        "denim",
+        "dark wash",
+        "skinny",
+        "casual"
+      ],
+      "signatureDetails": [
+        "dark indigo skinny jeans, clean ankle length, minimal distressing, polished everyday denim"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-dark-skinny.png"
+    },
+    {
+      "id": "pants-khaki-wide-leg-chino",
+      "title": "Khaki Wide-Leg Chinos Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "pants",
+        "khaki",
+        "chino",
+        "wide leg",
+        "casual"
+      ],
+      "signatureDetails": [
+        "khaki wide-leg chino pants, high waist, clean pleats, casual old-navy-inspired cotton twill"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-khaki-wide-leg-chino.png"
+    },
+    {
+      "id": "pants-olive-cargo-pocket",
+      "title": "Olive Cargo Pocket Pants Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "pants",
+        "cargo",
+        "olive",
+        "pockets",
+        "casual"
+      ],
+      "signatureDetails": [
+        "olive cargo pants, roomy straight leg, flap pockets, cotton twill, casual utility mall styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-olive-cargo-pocket.png"
+    },
+    {
+      "id": "shorts-denim-cutoff-light",
+      "title": "Light Denim Cutoff Shorts Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "shorts",
+        "denim",
+        "cutoff",
+        "light wash",
+        "summer"
+      ],
+      "signatureDetails": [
+        "light wash denim cutoff shorts, frayed hem, mid-rise waist, classic five-pocket summer styling worn over underwear"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-denim-cutoff-light.png"
+    },
+    {
+      "id": "shorts-pink-sweat",
+      "title": "Pink Sweat Shorts Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "shorts",
+        "pink",
+        "sweatshorts",
+        "fleece",
+        "casual"
+      ],
+      "signatureDetails": [
+        "baby pink fleece sweat shorts, drawstring waist, soft rounded hem, cozy casual lounge styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-pink-sweat.png"
+    },
+    {
+      "id": "skirt-cream-cargo-mini",
+      "title": "Cream Cargo Mini Skirt Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "skirt",
+        "cream",
+        "cargo",
+        "mini",
+        "casual"
+      ],
+      "signatureDetails": [
+        "cream cargo mini skirt, flap pockets, cotton twill, short structured mall-fashion silhouette worn over underwear"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/skirt-cream-cargo-mini.png"
+    },
+    {
+      "id": "leggings-black-flare-yoga",
+      "title": "Black Flare Yoga Leggings Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-bottoms",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "pants",
+      "tags": [
+        "leggings",
+        "black",
+        "flare",
+        "yoga",
+        "casual"
+      ],
+      "signatureDetails": [
+        "black flare yoga leggings, high waist, smooth matte stretch fabric, everyday studio-to-mall styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/leggings-black-flare-yoga.png"
+    },
+    {
+      "id": "shoes-white-slip-on-canvas",
+      "title": "White Slip-On Canvas Shoes Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-shoes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "shoes",
+      "tags": [
+        "shoes",
+        "white",
+        "canvas",
+        "slip-on",
+        "casual"
+      ],
+      "signatureDetails": [
+        "white canvas slip-on sneakers, rubber sole, clean everyday mall basic footwear"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-white-slip-on-canvas.png"
+    },
+    {
+      "id": "shoes-brown-ankle-boots",
+      "title": "Brown Ankle Boots Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-shoes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "shoes",
+      "tags": [
+        "shoes",
+        "brown",
+        "boots",
+        "ankle",
+        "fall"
+      ],
+      "signatureDetails": [
+        "brown faux-suede ankle boots, low stacked heel, almond toe, fall mall outfit staple"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-brown-ankle-boots.png"
+    },
+    {
+      "id": "shoes-silver-party-heels",
+      "title": "Silver Party Heels Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-shoes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "shoes",
+      "tags": [
+        "shoes",
+        "silver",
+        "heels",
+        "party",
+        "shine"
+      ],
+      "signatureDetails": [
+        "silver strappy party heels, slim heel, metallic shine, date-night mall boutique styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-silver-party-heels.png"
+    },
+    {
+      "id": "shoes-pink-platform-flipflops",
+      "title": "Pink Platform Flip-Flops Generated Item Card",
+      "kind": "xai-catalog-expansion-mall-shoes",
+      "setId": "mall-closet-basics",
+      "setName": "Mall Closet Basics",
+      "slot": "shoes",
+      "tags": [
+        "shoes",
+        "pink",
+        "platform",
+        "flip flops",
+        "summer"
+      ],
+      "signatureDetails": [
+        "pink platform flip-flops, glossy strap, chunky foam sole, playful summer mall accessory"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-pink-platform-flipflops.png"
+    },
+    {
+      "id": "socks-white-lace-crew",
+      "title": "White Lace Crew Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "white",
+        "lace",
+        "crew",
+        "light"
+      ],
+      "signatureDetails": [
+        "white cotton crew socks with light lace cuff, opaque ribbed knit, tiny satin bow, sweet closet detail"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-white-lace-crew.png"
+    },
+    {
+      "id": "socks-gray-varsity-stripe",
+      "title": "Gray Varsity Stripe Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "gray",
+        "varsity",
+        "stripe",
+        "crew"
+      ],
+      "signatureDetails": [
+        "heather gray crew socks with navy varsity stripes, opaque athletic cotton, casual sneaker styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-gray-varsity-stripe.png"
+    },
+    {
+      "id": "socks-pastel-check-anklet",
+      "title": "Pastel Checker Anklets Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "pastel",
+        "checker",
+        "ankle",
+        "pattern"
+      ],
+      "signatureDetails": [
+        "pastel pink and mint checkerboard anklet socks, soft cotton, white rib cuff, playful pattern"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-pastel-check-anklet.png"
+    },
+    {
+      "id": "socks-black-star-mesh",
+      "title": "Black Star Mesh Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "black",
+        "mesh",
+        "star",
+        "sheer"
+      ],
+      "signatureDetails": [
+        "black sheer mesh ankle socks with tiny silver stars, light transparency, scalloped cuff"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-black-star-mesh.png"
+    },
+    {
+      "id": "socks-pumpkin-crew",
+      "title": "Pumpkin Crew Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "orange",
+        "pumpkin",
+        "halloween",
+        "crew"
+      ],
+      "signatureDetails": [
+        "cream crew socks with tiny orange pumpkin pattern, opaque cotton, orange cuff stripe, Halloween drawer detail"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-pumpkin-crew.png"
+    },
+    {
+      "id": "socks-candy-corn-knee",
+      "title": "Candy Corn Knee Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "knee socks",
+        "candy corn",
+        "halloween",
+        "stripe"
+      ],
+      "signatureDetails": [
+        "white knee socks with orange and yellow candy-corn stripes, opaque cotton, playful Halloween pattern"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-candy-corn-knee.png"
+    },
+    {
+      "id": "socks-lavender-ribbed-thigh",
+      "title": "Lavender Ribbed Thigh Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "thigh-high",
+        "lavender",
+        "ribbed",
+        "cozy"
+      ],
+      "signatureDetails": [
+        "lavender ribbed thigh-high socks, opaque soft knit, gentle stretch cuff, cozy closet staple"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-lavender-ribbed-thigh.png"
+    },
+    {
+      "id": "socks-blue-cloud-crew",
+      "title": "Blue Cloud Crew Socks Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "socks",
+        "blue",
+        "cloud",
+        "crew",
+        "cute"
+      ],
+      "signatureDetails": [
+        "powder blue crew socks with tiny white cloud pattern, opaque cotton, white cuff stripes"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-blue-cloud-crew.png"
+    },
+    {
+      "id": "tights-spiderweb-sheer",
+      "title": "Spiderweb Sheer Tights Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "tights",
+        "black",
+        "spiderweb",
+        "halloween",
+        "sheer"
+      ],
+      "signatureDetails": [
+        "black sheer tights with subtle spiderweb pattern, light 20-denier transparency, Halloween fashion texture"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/tights-spiderweb-sheer.png"
+    },
+    {
+      "id": "tights-pink-heart-fishnet",
+      "title": "Pink Heart Fishnet Tights Generated Item Card",
+      "kind": "xai-catalog-expansion-socks",
+      "setId": "sock-drawer-patterns",
+      "setName": "Sock Drawer Patterns",
+      "slot": "hosiery",
+      "tags": [
+        "tights",
+        "pink",
+        "fishnet",
+        "heart",
+        "pattern"
+      ],
+      "signatureDetails": [
+        "pink fishnet tights with tiny heart-shaped mesh rhythm, playful patterned hosiery, high waist band"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/tights-pink-heart-fishnet.png"
+    },
+    {
+      "id": "costume-glitter-witch-dress",
+      "title": "Glitter Witch Dress Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "witch",
+        "black",
+        "purple",
+        "dress",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: black glitter witch mini dress, purple corset waist, moon-star sleeves, matching witch hat and boots; full-attire rule, this costume is the only visible wardrobe"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-glitter-witch-dress.png"
+    },
+    {
+      "id": "costume-pumpkin-spice-romper",
+      "title": "Pumpkin Spice Romper Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "pumpkin",
+        "orange",
+        "romper",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: orange pumpkin-spice romper with puff sleeves, green vine belt, opaque shorts, playful autumn costume styling; full-attire rule, hides other clothing"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-pumpkin-spice-romper.png"
+    },
+    {
+      "id": "costume-vampire-velvet-cape",
+      "title": "Velvet Vampire Cape Dress Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "vampire",
+        "red",
+        "black",
+        "velvet",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: black velvet vampire mini dress with red satin-lined cape, lace collar, opaque bodice, gothic theatre styling; full-attire rule, only this appears"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-vampire-velvet-cape.png"
+    },
+    {
+      "id": "costume-black-cat-velvet-set",
+      "title": "Black Cat Velvet Set Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "cat",
+        "black",
+        "velvet",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: black velvet cat bodysuit with tail, cat-ear headband, gloves, and boots integrated; full-attire rule, replaces all separate visible wardrobe"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-black-cat-velvet-set.png"
+    },
+    {
+      "id": "costume-space-cadet-silver",
+      "title": "Silver Space Cadet Costume Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "space",
+        "silver",
+        "metallic",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: silver metallic space cadet mini dress, white go-go boots, star belt, opaque futuristic styling; full-attire rule, hides other clothing"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-space-cadet-silver.png"
+    },
+    {
+      "id": "costume-pirate-corset-dress",
+      "title": "Pirate Corset Dress Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "pirate",
+        "corset",
+        "brown",
+        "cream",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: brown pirate corset dress with cream poet sleeves, striped sash, boots, and tiny tricorn hat; full-attire rule, only this appears"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-pirate-corset-dress.png"
+    },
+    {
+      "id": "costume-fairy-moonlit-tutu",
+      "title": "Moonlit Fairy Tutu Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "fairy",
+        "tutu",
+        "lavender",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: lavender moonlit fairy tutu dress, sheer wing cape, opaque bodice, star wand accessory, pastel fantasy styling; full-attire rule, only this appears"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-fairy-moonlit-tutu.png"
+    },
+    {
+      "id": "costume-retro-devil-red",
+      "title": "Retro Devil Costume Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "devil",
+        "red",
+        "retro",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: retro red devil mini dress with heart-tail belt, small horn headband, gloves, glossy boots; full-attire rule, this costume is the only visible wardrobe"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-retro-devil-red.png"
+    },
+    {
+      "id": "costume-skeleton-bodysuit",
+      "title": "Cute Skeleton Bodysuit Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "skeleton",
+        "black",
+        "white",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: black opaque skeleton-print bodysuit with white bone graphic, matching gloves and boots, cute not scary styling; full-attire rule, replaces wardrobe"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-skeleton-bodysuit.png"
+    },
+    {
+      "id": "costume-cowgirl-glitter",
+      "title": "Glitter Cowgirl Costume Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "outfit",
+      "tags": [
+        "costume",
+        "halloween",
+        "cowgirl",
+        "pink",
+        "glitter",
+        "full-attire"
+      ],
+      "signatureDetails": [
+        "full Halloween costume: pink glitter cowgirl vest and skirt set, white fringe, rhinestone belt, matching cowboy hat and boots; full-attire rule, only this appears"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-cowgirl-glitter.png"
+    },
+    {
+      "id": "accessory-witch-hat-velvet",
+      "title": "Velvet Witch Hat Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "accessory",
+      "tags": [
+        "costume",
+        "halloween",
+        "witch hat",
+        "black",
+        "purple",
+        "hat"
+      ],
+      "signatureDetails": [
+        "black velvet witch hat with purple satin band, tiny gold moon charm, face still visible when worn"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/accessory-witch-hat-velvet.png"
+    },
+    {
+      "id": "accessory-bat-wing-choker",
+      "title": "Bat Wing Choker Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "accessory",
+      "tags": [
+        "costume",
+        "halloween",
+        "choker",
+        "black",
+        "bat"
+      ],
+      "signatureDetails": [
+        "black satin choker with tiny bat-wing charm, gothic Halloween neck accessory, glossy ribbon detail"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/accessory-bat-wing-choker.png"
+    },
+    {
+      "id": "shoes-black-witch-boots",
+      "title": "Black Witch Boots Generated Item Card",
+      "kind": "xai-catalog-expansion-halloween",
+      "setId": "halloween-costume-rack",
+      "setName": "Halloween Costume Rack",
+      "slot": "shoes",
+      "tags": [
+        "costume",
+        "halloween",
+        "boots",
+        "black",
+        "witch"
+      ],
+      "signatureDetails": [
+        "black pointed ankle witch boots, modest heel, silver buckle, glossy Halloween costume footwear"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/shoes-black-witch-boots.png"
+    }
+  ]
+}

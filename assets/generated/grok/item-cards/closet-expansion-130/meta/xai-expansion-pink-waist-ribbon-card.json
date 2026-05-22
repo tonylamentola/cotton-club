@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:34:37.180Z",
+  "index": 112,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "accessories",
+    "slug": "pink-waist-ribbon",
+    "title": "Pink Waist Ribbon",
+    "slot": "accessory",
+    "cut": "waist ribbon",
+    "pattern": "pink satin waist ribbon",
+    "detail": "small bow front, soft glossy drape",
+    "backdrop": "pink silk drawer"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only fashion accessory product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Pink Waist Ribbon accessory-slot collectible. Silhouette/type: waist ribbon, clean full product flat-lay view. Material/pattern: pink satin waist ribbon. Details: small bow front, soft glossy drape. Background world: pink silk drawer. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-waist-ribbon-card.png"
+}

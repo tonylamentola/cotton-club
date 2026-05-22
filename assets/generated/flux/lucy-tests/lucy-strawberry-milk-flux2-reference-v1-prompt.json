@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-05-08T02:49:22.592Z",
+  "model": "black-forest-labs/flux-2-dev",
+  "sources": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-breakup-starter-card.webp",
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/strawberry-milk-brief.webp"
+  ],
+  "input": {
+    "prompt": "Create one new premium mobile game avatar card for Glow Streak. Reference image 1 defines Lucy character identity: same fictional adult woman, similar face, long brown hair, glow-up game style. Reference image 2 defines the unlocked clothing item and is more important than fashion creativity. Lucy wears a matching pastel Strawberry Milk two-piece swim set. Preserve reference image 2 exactly: pastel pink/white strawberry milk color, repeated tiny red strawberry icons, cream dots, thin lace edging, and one small bow detail. The lower piece must be a high-waisted full-coverage brief swim bottom, with waistband near the navel and rounded leg openings. It must not become shorts, boyshorts, skirt, side-tie bikini, thong, or low-rise bottom. The top is a modest covered cropped swim top in the same exact Strawberry Milk pattern. Full body head-to-toe standing pose, classy pool cabana dressing room, collectible vertical 3:4 character card, no text, no logo.",
+    "input_images": [
+      "[lucy data-uri omitted]",
+      "[item data-uri omitted]"
+    ],
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "prompt": "Create one new premium mobile game avatar card for Glow Streak. Reference image 1 defines Lucy character identity: same fictional adult woman, similar face, long brown hair, glow-up game style. Reference image 2 defines the unlocked clothing item and is more important than fashion creativity. Lucy wears a matching pastel Strawberry Milk two-piece swim set. Preserve reference image 2 exactly: pastel pink/white strawberry milk color, repeated tiny red strawberry icons, cream dots, thin lace edging, and one small bow detail. The lower piece must be a high-waisted full-coverage brief swim bottom, with waistband near the navel and rounded leg openings. It must not become shorts, boyshorts, skirt, side-tie bikini, thong, or low-rise bottom. The top is a modest covered cropped swim top in the same exact Strawberry Milk pattern. Full body head-to-toe standing pose, classy pool cabana dressing room, collectible vertical 3:4 character card, no text, no logo.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-tests/lucy-strawberry-milk-flux2-reference-v1.webp",
+  "predictionId": "smsn2g931srnt0cy0nysvgsxpm"
+}

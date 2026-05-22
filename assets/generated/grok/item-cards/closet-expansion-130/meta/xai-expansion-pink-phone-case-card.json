@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:35:19.521Z",
+  "index": 122,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "accessories",
+    "slug": "pink-phone-case",
+    "title": "Pink Heart Phone Case",
+    "slot": "accessory",
+    "cut": "phone case",
+    "pattern": "pink phone case with tiny hearts",
+    "detail": "glossy finish, rhinestone camera ring",
+    "backdrop": "pink tech vanity tray"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only fashion accessory product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Pink Heart Phone Case accessory-slot collectible. Silhouette/type: phone case, clean full product flat-lay view. Material/pattern: pink phone case with tiny hearts. Details: glossy finish, rhinestone camera ring. Background world: pink tech vanity tray. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-phone-case-card.png"
+}

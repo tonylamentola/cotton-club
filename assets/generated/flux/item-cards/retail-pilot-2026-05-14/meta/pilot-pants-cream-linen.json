@@ -1,0 +1,27 @@
+{
+  "id": "pilot-pants-cream-linen",
+  "name": "Cream Linen Pants",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "pants",
+    "linen",
+    "palette-cream",
+    "fabric-linen",
+    "vibe-resort",
+    "occasion-summer"
+  ],
+  "addPrompt": [
+    "cream linen drawstring pants, relaxed wide leg, airy resort texture, soft waistband"
+  ],
+  "boostLabel": "Linen +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Cream Linen Pants\". Exact design: cream linen drawstring pants, relaxed wide leg, airy resort texture, soft waistband. Match metadata to express visually: pants, linen, palette-cream, fabric-linen, vibe-resort, occasion-summer. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "mq6t66vpwdrmr0cy4kara4cxe8",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-cream-linen.png"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pilot-pants-gray-joggers",
+  "name": "Gray Fleece Joggers",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "joggers",
+    "sweatpants",
+    "palette-gray",
+    "fabric-fleece",
+    "vibe-lounge",
+    "occasion-lounge"
+  ],
+  "addPrompt": [
+    "heather gray fleece joggers, elastic cuffs, white drawstring, soft lounge fit"
+  ],
+  "boostLabel": "Joggers +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Gray Fleece Joggers\". Exact design: heather gray fleece joggers, elastic cuffs, white drawstring, soft lounge fit. Match metadata to express visually: joggers, sweatpants, palette-gray, fabric-fleece, vibe-lounge, occasion-lounge. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "asm2jnags1rmy0cy4ka97rxrsm",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-gray-joggers.png"
+}

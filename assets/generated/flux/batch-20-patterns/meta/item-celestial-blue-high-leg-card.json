@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.103Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "celestial-blue-high-leg",
+    "title": "Celestial Blue High-Leg",
+    "set": "Celestial Blue",
+    "cut": "high-leg brief",
+    "pattern": "powder blue satin with tiny gold moons and white star dots",
+    "detail": "scalloped white lace trim, no bow, tiny moon charm",
+    "backdrop": "moonlit blue silk vanity with pearl star pins"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Celestial Blue High-Leg panty-slot collectible. Cut: high-leg brief, clearly distinct silhouette, clean front product view. Fabric pattern: powder blue satin with tiny gold moons and white star dots. Details: scalloped white lace trim, no bow, tiny moon charm. Bows must be tiny, subtle, and refined; never oversized. Background: moonlit blue silk vanity with pearl star pins, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-celestial-blue-high-leg-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-celestial-blue-high-leg-card.webp"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pilot-bra-mint-seamless",
+  "name": "Mint Seamless Wireless Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-mint-seamless",
+    "palette-mint",
+    "palette-green",
+    "fabric-seamless",
+    "fabric-smooth",
+    "vibe-basic",
+    "vibe-soft",
+    "occasion-everyday",
+    "cut-wireless-bra"
+  ],
+  "addPrompt": [
+    "mint seamless wireless bra, smooth soft cups, invisible under-shirt finish"
+  ],
+  "boostLabel": "Mint Seamless +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in a soft pink fashion closet-card visual system. Subject: item-only support-top garment for \"Mint Seamless Wireless support top\". Exact retail design notes: mint seamless wireless support top, smooth soft cups, invisible under-shirt finish. Visual metadata: pilot-100, set-mint-seamless, palette-mint, palette-green, fabric-seamless, fabric-smooth, vibe-basic, vibe-soft, occasion-everyday, cut-wireless-support top. Flat lay product card. No person, no model, no mannequin, no face. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows. Centered garment, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "zhmkgtahf9rmt0cy4k6sjb9384",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-mint-seamless.png"
+}

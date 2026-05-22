@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:58:04.363Z",
+  "index": 28,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sleep-robe-black-satin-kimono",
+    "title": "Black Satin Kimono Robe",
+    "slot": "outfit",
+    "collection": "Pajama Drawer",
+    "tags": [
+      "pajama",
+      "sleepwear",
+      "robe",
+      "black",
+      "satin",
+      "kimono"
+    ],
+    "addPrompt": "black satin kimono robe with blush piping, tied waist, glossy dramatic sleepwear layer worn closed",
+    "boostLabel": "Noir robe +6"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Black Satin Kimono Robe collectible for the outfit slot. Exact design cue: black satin kimono robe with blush piping, tied waist, glossy dramatic sleepwear layer worn closed. Collection mood: Pajama Drawer. Tags: pajama, sleepwear, robe, black, satin, kimono. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/sleep-robe-black-satin-kimono.png"
+}

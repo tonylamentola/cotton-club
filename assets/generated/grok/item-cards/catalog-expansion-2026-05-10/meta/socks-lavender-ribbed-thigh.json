@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-05-11T01:06:51.340Z",
+  "index": 47,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "socks-lavender-ribbed-thigh",
+    "title": "Lavender Ribbed Thigh Socks",
+    "slot": "hosiery",
+    "collection": "Sock Drawer Patterns",
+    "tags": [
+      "socks",
+      "thigh-high",
+      "lavender",
+      "ribbed",
+      "cozy"
+    ],
+    "addPrompt": [
+      "lavender ribbed thigh-high socks, opaque soft knit, gentle stretch cuff, cozy closet staple"
+    ],
+    "boostLabel": "Lavender thigh +5",
+    "boosts": {
+      "comfort": 4,
+      "love": 1
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only sock / hosiery / tights product for \"Lavender Ribbed Thigh Socks\". Exact design: lavender ribbed thigh-high socks, opaque soft knit, gentle stretch cuff, cozy closet staple. Tags to preserve visually: socks, thigh-high, lavender, ribbed, cozy. No person, no model, no body, no face, no skin. Use a hanger, premium flat lay, boutique display form, or product-display styling only. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: Cotton Club sock drawer, pink-and-white boutique styling, lace trim, folded cotton, playful pattern-forward product table. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-lavender-ribbed-thigh.png"
+}

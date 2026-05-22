@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-05-11T00:59:51.790Z",
+  "batchIndex": 10,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "shoes-white-slip-on-canvas",
+      "title": "White Slip-On Canvas Shoes",
+      "slot": "shoes",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shoes",
+        "white",
+        "canvas",
+        "slip-on",
+        "casual"
+      ],
+      "addPrompt": [
+        "white canvas slip-on sneakers, rubber sole, clean everyday mall basic footwear"
+      ],
+      "boostLabel": "Slip-ons +4",
+      "boosts": {
+        "comfort": 4
+      }
+    },
+    {
+      "id": "shoes-brown-ankle-boots",
+      "title": "Brown Ankle Boots",
+      "slot": "shoes",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shoes",
+        "brown",
+        "boots",
+        "ankle",
+        "fall"
+      ],
+      "addPrompt": [
+        "brown faux-suede ankle boots, low stacked heel, almond toe, fall mall outfit staple"
+      ],
+      "boostLabel": "Boots +5",
+      "boosts": {
+        "reputation": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "shoes-silver-party-heels",
+      "title": "Silver Party Heels",
+      "slot": "shoes",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shoes",
+        "silver",
+        "heels",
+        "party",
+        "shine"
+      ],
+      "addPrompt": [
+        "silver strappy party heels, slim heel, metallic shine, date-night mall boutique styling"
+      ],
+      "boostLabel": "Party heels +6",
+      "boosts": {
+        "fame": 5,
+        "love": 1
+      }
+    },
+    {
+      "id": "shoes-pink-platform-flipflops",
+      "title": "Pink Platform Flip-Flops",
+      "slot": "shoes",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shoes",
+        "pink",
+        "platform",
+        "flip flops",
+        "summer"
+      ],
+      "addPrompt": [
+        "pink platform flip-flops, glossy strap, chunky foam sole, playful summer mall accessory"
+      ],
+      "boostLabel": "Flip-flop +4",
+      "boosts": {
+        "comfort": 3,
+        "love": 1
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-10.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-white-slip-on-canvas.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-brown-ankle-boots.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-silver-party-heels.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-pink-platform-flipflops.png"
+  ]
+}

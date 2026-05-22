@@ -1,0 +1,28 @@
+{
+  "id": "pilot-top-white-baby-tee",
+  "name": "White Baby Tee",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "shirt",
+    "tee",
+    "baby tee",
+    "palette-white",
+    "fabric-cotton",
+    "vibe-basic",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "fitted white cotton baby tee, short sleeves, tiny ribbed collar, clean mall basic silhouette"
+  ],
+  "boostLabel": "Basic tee +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"White Baby Tee\". Exact design: fitted white cotton baby tee, short sleeves, tiny ribbed collar, clean mall basic silhouette. Match metadata to express visually: shirt, tee, baby tee, palette-white, fabric-cotton, vibe-basic, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "axnh537ywdrmy0cy4k8b8xhwer",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-white-baby-tee.png"
+}

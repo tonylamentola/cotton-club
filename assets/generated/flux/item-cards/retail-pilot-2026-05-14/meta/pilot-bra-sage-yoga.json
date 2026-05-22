@@ -1,0 +1,31 @@
+{
+  "id": "pilot-bra-sage-yoga",
+  "name": "Sage Yoga Longline Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-sage-yoga",
+    "palette-sage",
+    "palette-green",
+    "fabric-ribbed",
+    "fabric-performance",
+    "vibe-athletic",
+    "vibe-soft",
+    "occasion-yoga",
+    "cut-longline-bra"
+  ],
+  "addPrompt": [
+    "sage green longline sports bra, ribbed yoga fabric, scoop neck support"
+  ],
+  "boostLabel": "Sage Yoga +5",
+  "boosts": {
+    "comfort": 5,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Sage Yoga Longline Bra\". Exact design: sage green longline sports bra, ribbed yoga fabric, scoop neck support. Match metadata to express visually: bra, set-sage-yoga, palette-sage, palette-green, fabric-ribbed, fabric-performance, vibe-athletic, vibe-soft, occasion-yoga, cut-longline-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "2tf9asdbydrmy0cy4k4tcg75vg",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-sage-yoga.png"
+}

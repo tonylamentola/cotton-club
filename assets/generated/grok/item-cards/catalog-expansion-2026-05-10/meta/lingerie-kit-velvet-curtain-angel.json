@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-05-11T01:04:55.823Z",
+  "index": 15,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "lingerie-kit-velvet-curtain-angel",
+    "title": "Velvet Curtain Angel Kit",
+    "slot": "outfit",
+    "collection": "Boudoir Angel Era",
+    "tags": [
+      "boudoir",
+      "angel-era",
+      "lingerie",
+      "full-attire",
+      "velvet",
+      "plum",
+      "rare"
+    ],
+    "addPrompt": [
+      "full lingerie kit: deep plum velvet balconette bra, matching high-waist panty, sheer theatre-curtain capelet, tiny gold wing charm; full-attire rule, this complete kit is the only visible wardrobe"
+    ],
+    "boostLabel": "Curtain kit +10",
+    "boosts": {
+      "fame": 7,
+      "reputation": 3
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only complete costume or lingerie kit product for \"Velvet Curtain Angel Kit\". Exact design: full lingerie kit: deep plum velvet balconette bra, matching high-waist panty, sheer theatre-curtain capelet, tiny gold wing charm; full-attire rule, this complete kit is the only visible wardrobe. Tags to preserve visually: boudoir, angel-era, lingerie, full-attire, velvet, plum, rare. No person, no model, no body, no face, no skin. Use a hanger, premium flat lay, boutique display form, or product-display styling only. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: deep intimate-velvet boutique world, dark plum silk, champagne highlights, runway-lingerie fantasy, early-2000s angel runway energy without copying any brand, luxurious boudoir product styling. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-velvet-curtain-angel.png"
+}

@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:57:52.077Z",
+  "index": 25,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sleep-shirt-waffle-cream-henley",
+    "title": "Cream Waffle Sleep Henley",
+    "slot": "outfit",
+    "collection": "Pajama Drawer",
+    "tags": [
+      "pajama",
+      "sleepwear",
+      "henley",
+      "cream",
+      "waffle",
+      "long sleeve"
+    ],
+    "addPrompt": "cream waffle-knit sleep henley top, tiny shell buttons, long sleeves, cozy fitted lounge texture",
+    "boostLabel": "Waffle cozy +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Cream Waffle Sleep Henley collectible for the outfit slot. Exact design cue: cream waffle-knit sleep henley top, tiny shell buttons, long sleeves, cozy fitted lounge texture. Collection mood: Pajama Drawer. Tags: pajama, sleepwear, henley, cream, waffle, long sleeve. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/sleep-shirt-waffle-cream-henley.png"
+}

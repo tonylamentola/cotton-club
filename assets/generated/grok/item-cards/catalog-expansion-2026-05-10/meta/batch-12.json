@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-05-11T00:59:52.143Z",
+  "batchIndex": 12,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "socks-pumpkin-crew",
+      "title": "Pumpkin Crew Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "orange",
+        "pumpkin",
+        "halloween",
+        "crew"
+      ],
+      "addPrompt": [
+        "cream crew socks with tiny orange pumpkin pattern, opaque cotton, orange cuff stripe, Halloween drawer detail"
+      ],
+      "boostLabel": "Pumpkin socks +4",
+      "boosts": {
+        "comfort": 3,
+        "fame": 1
+      }
+    },
+    {
+      "id": "socks-candy-corn-knee",
+      "title": "Candy Corn Knee Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "knee socks",
+        "candy corn",
+        "halloween",
+        "stripe"
+      ],
+      "addPrompt": [
+        "white knee socks with orange and yellow candy-corn stripes, opaque cotton, playful Halloween pattern"
+      ],
+      "boostLabel": "Candy corn +5",
+      "boosts": {
+        "fame": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "socks-lavender-ribbed-thigh",
+      "title": "Lavender Ribbed Thigh Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "thigh-high",
+        "lavender",
+        "ribbed",
+        "cozy"
+      ],
+      "addPrompt": [
+        "lavender ribbed thigh-high socks, opaque soft knit, gentle stretch cuff, cozy closet staple"
+      ],
+      "boostLabel": "Lavender thigh +5",
+      "boosts": {
+        "comfort": 4,
+        "love": 1
+      }
+    },
+    {
+      "id": "socks-blue-cloud-crew",
+      "title": "Blue Cloud Crew Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "blue",
+        "cloud",
+        "crew",
+        "cute"
+      ],
+      "addPrompt": [
+        "powder blue crew socks with tiny white cloud pattern, opaque cotton, white cuff stripes"
+      ],
+      "boostLabel": "Cloud socks +4",
+      "boosts": {
+        "love": 2,
+        "comfort": 2
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-12.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-pumpkin-crew.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-candy-corn-knee.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-lavender-ribbed-thigh.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-blue-cloud-crew.png"
+  ]
+}

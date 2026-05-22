@@ -1,0 +1,26 @@
+{
+  "id": "pilot-hosiery-pearl-gray-pantyhose",
+  "name": "Pearl Gray Pantyhose",
+  "slot": "hosiery",
+  "collection": "Retail Pilot Hosiery",
+  "tags": [
+    "pilot-100",
+    "pantyhose",
+    "palette-gray",
+    "fabric-sheer",
+    "vibe-office",
+    "occasion-office"
+  ],
+  "addPrompt": [
+    "pearl gray sheer pantyhose, smooth control waistband, classic polished legwear"
+  ],
+  "boostLabel": "Pantyhose +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only hosiery product for \"Pearl Gray Pantyhose\". Exact design: pearl gray sheer pantyhose, smooth control waistband, classic polished legwear. Match metadata to express visually: pantyhose, palette-gray, fabric-sheer, vibe-office, occasion-office. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "0vtpma08exrmw0cy4kbrcfke50",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-pearl-gray-pantyhose.png"
+}

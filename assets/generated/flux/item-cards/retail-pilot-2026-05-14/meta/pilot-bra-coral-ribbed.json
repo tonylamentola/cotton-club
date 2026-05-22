@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-coral-ribbed",
+  "name": "Coral Ribbed Bandeau Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-coral-ribbed",
+    "palette-coral",
+    "fabric-ribbed",
+    "fabric-cotton",
+    "vibe-cute",
+    "vibe-summer",
+    "occasion-summer",
+    "cut-bandeau-bra"
+  ],
+  "addPrompt": [
+    "coral ribbed bandeau bra, strapless soft cotton knit, clean elastic edge"
+  ],
+  "boostLabel": "Coral Ribbed +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Coral Ribbed Bandeau Bra\". Exact design: coral ribbed bandeau bra, strapless soft cotton knit, clean elastic edge. Match metadata to express visually: bra, set-coral-ribbed, palette-coral, fabric-ribbed, fabric-cotton, vibe-cute, vibe-summer, occasion-summer, cut-bandeau-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "w4x8ys60rdrmw0cy4k68ydf4rg",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-coral-ribbed.png"
+}

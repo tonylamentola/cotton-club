@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:30:04.680Z",
+  "index": 90,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-skirt-denim-leggings",
+    "title": "Denim Skirt + Leggings",
+    "slot": "pants",
+    "collection": "Everyday America Skirts",
+    "tags": [
+      "skirt",
+      "denim",
+      "leggings",
+      "casual"
+    ],
+    "addPrompt": "blue denim mini skirt worn over black leggings, practical casual layered outfit",
+    "boostLabel": "Denim layer +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women skirt or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Denim Skirt + Leggings collectible for the pants slot. Exact design cue: blue denim mini skirt worn over black leggings, practical casual layered outfit. Collection mood: Everyday America Skirts. Tags: skirt, denim, leggings, casual. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-skirt-denim-leggings.png"
+}

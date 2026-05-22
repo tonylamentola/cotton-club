@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:30:50.647Z",
+  "index": 41,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "ribbon-pigtails",
+    "title": "Ribbon Pigtails",
+    "slot": "hair",
+    "group": "hair",
+    "cut": "side-profile hairstyle portrait",
+    "pattern": "low pigtails tied with small satin ribbons",
+    "detail": "cute symmetrical styling, curled ends",
+    "backdrop": "Cotton Club pink-and-white salon backdrop with soft polka dots and lace mirror edge"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock card art. Adult Lucy, age 24, clothed shoulders-up side-profile portrait used only to model hair. No nudity, no lingerie focus, no childlike styling. Ribbon Pigtails hair-slot collectible. Hair focus: low pigtails tied with small satin ribbons. Details: cute symmetrical styling, curled ends. Background world: Cotton Club pink-and-white salon backdrop with soft polka dots and lace mirror edge. Realistic attractive adult woman, consistent soft Lucy face, side-ish 3/4 profile, clean salon lighting, hair silhouette fully visible. Vertical 3:4 collectible card art, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/hair/xai-hair-clothes-ribbon-pigtails-card.png"
+}

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:32:44.513Z",
+  "index": 69,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "big-pageant-curls",
+    "title": "Big Pageant Curls",
+    "slot": "hair",
+    "group": "hair",
+    "cut": "side-profile hairstyle portrait",
+    "pattern": "big glossy pageant curls with lifted crown",
+    "detail": "high-volume glam, polished ringlets",
+    "backdrop": "Cotton Club pink-and-white salon backdrop with soft polka dots and lace mirror edge"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock card art. Adult Lucy, age 24, clothed shoulders-up side-profile portrait used only to model hair. No nudity, no lingerie focus, no childlike styling. Big Pageant Curls hair-slot collectible. Hair focus: big glossy pageant curls with lifted crown. Details: high-volume glam, polished ringlets. Background world: Cotton Club pink-and-white salon backdrop with soft polka dots and lace mirror edge. Realistic attractive adult woman, consistent soft Lucy face, side-ish 3/4 profile, clean salon lighting, hair silhouette fully visible. Vertical 3:4 collectible card art, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/hair/xai-hair-clothes-big-pageant-curls-card.png"
+}

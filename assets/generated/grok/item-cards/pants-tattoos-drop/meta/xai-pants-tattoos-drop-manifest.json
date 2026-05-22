@@ -1,0 +1,417 @@
+{
+  "generatedAt": "2026-05-08T08:16:27.207Z",
+  "provider": "xai",
+  "model": "grok-imagine-image-quality",
+  "elapsedSeconds": 107,
+  "count": 24,
+  "assets": [
+    {
+      "id": "xai-pants-tattoos-broken-in-blue-jeans-card",
+      "title": "Broken-In Blue Jeans Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "broken-in-blue-jeans",
+      "setName": "Broken-In Blue Jeans",
+      "slot": "pants",
+      "cut": "straight-leg jeans",
+      "pattern": "medium blue denim with soft fading and whisker marks",
+      "signatureDetails": [
+        "classic five-pocket jeans, silver button, casual worn-in cotton texture"
+      ],
+      "backgroundWorld": "pink closet floor, folded white tank, tiny heart sticker on mirror",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-broken-in-blue-jeans-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-low-rise-light-wash-jeans-card",
+      "title": "Low Rise Light Wash Jeans Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "low-rise-light-wash-jeans",
+      "setName": "Low Rise Light Wash Jeans",
+      "slot": "pants",
+      "cut": "low-rise jeans",
+      "pattern": "light wash denim with subtle hip fading",
+      "signatureDetails": [
+        "low waistband, slim bootcut leg, glossy pink button detail"
+      ],
+      "backgroundWorld": "cotton-candy denim drawer with satin hanger and lip gloss",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-low-rise-light-wash-jeans-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-black-skinny-jeans-card",
+      "title": "Black Skinny Jeans Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "black-skinny-jeans",
+      "setName": "Black Skinny Jeans",
+      "slot": "pants",
+      "cut": "skinny jeans",
+      "pattern": "matte black stretch denim",
+      "signatureDetails": [
+        "clean narrow silhouette, black button, tiny silver rivets"
+      ],
+      "backgroundWorld": "black-and-pink boutique rack with perfume bottle and folded scarf",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-black-skinny-jeans-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-white-cropped-jeans-card",
+      "title": "White Cropped Jeans Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "white-cropped-jeans",
+      "setName": "White Cropped Jeans",
+      "slot": "pants",
+      "cut": "cropped jeans",
+      "pattern": "white denim with pink contrast stitching",
+      "signatureDetails": [
+        "ankle crop, slim leg, tiny pink heart rivet"
+      ],
+      "backgroundWorld": "white vanity rug with pink shoe clips and lace trim",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-white-cropped-jeans-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-grey-smile-pajama-pants-card",
+      "title": "Grey Smile Pajama Pants Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "grey-smile-pajama-pants",
+      "setName": "Grey Smile Pajama Pants",
+      "slot": "pants",
+      "cut": "pajama pants",
+      "pattern": "soft heather grey jersey with tiny smile print",
+      "signatureDetails": [
+        "drawstring waist, relaxed wide leg, cozy lounge texture"
+      ],
+      "backgroundWorld": "messy breakup bedroom vibe with ice cream spoon and pink blanket",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-grey-smile-pajama-pants-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-pink-cloud-pajama-pants-card",
+      "title": "Pink Cloud Pajama Pants Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "pink-cloud-pajama-pants",
+      "setName": "Pink Cloud Pajama Pants",
+      "slot": "pants",
+      "cut": "pajama pants",
+      "pattern": "baby pink cotton with tiny white clouds",
+      "signatureDetails": [
+        "elastic waist, soft straight leg, satin bow drawstring"
+      ],
+      "backgroundWorld": "pink bedtime drawer with plush slippers and moon lamp glow",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-pink-cloud-pajama-pants-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-old-grey-pajama-shorts-card",
+      "title": "Old Grey Pajama Shorts Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "old-grey-pajama-shorts",
+      "setName": "Old Grey Pajama Shorts",
+      "slot": "pants",
+      "cut": "pajama shorts",
+      "pattern": "washed grey cotton with faded white smile logo",
+      "signatureDetails": [
+        "short loose lounge cut, rolled hem, stretched drawstring waist"
+      ],
+      "backgroundWorld": "rumpled pink sheets, tissue box, breakup-night comfort styling",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-old-grey-pajama-shorts-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-cherry-satin-lounge-shorts-card",
+      "title": "Cherry Satin Lounge Shorts Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "cherry-satin-lounge-shorts",
+      "setName": "Cherry Satin Lounge Shorts",
+      "slot": "pants",
+      "cut": "lounge shorts",
+      "pattern": "cherry red satin with tiny ivory dots",
+      "signatureDetails": [
+        "short boxer-inspired cut, white piping, glossy soft drape"
+      ],
+      "backgroundWorld": "red silk pillow with cherry lip balm and vintage compact",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-cherry-satin-lounge-shorts-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-black-yoga-pants-card",
+      "title": "Black Yoga Pants Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "black-yoga-pants",
+      "setName": "Black Yoga Pants",
+      "slot": "pants",
+      "cut": "yoga pants",
+      "pattern": "black brushed performance fabric",
+      "signatureDetails": [
+        "high waist, subtle flare leg, smooth matte stretch"
+      ],
+      "backgroundWorld": "boutique studio mat with pink water bottle and white sneakers",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-black-yoga-pants-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-pink-flare-yoga-pants-card",
+      "title": "Pink Flare Yoga Pants Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "pink-flare-yoga-pants",
+      "setName": "Pink Flare Yoga Pants",
+      "slot": "pants",
+      "cut": "flare yoga pants",
+      "pattern": "dusty pink ribbed stretch fabric",
+      "signatureDetails": [
+        "foldover waist, soft flare leg, tonal seam lines"
+      ],
+      "backgroundWorld": "pink studio corner with ballet barre and satin scrunchie",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-pink-flare-yoga-pants-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-cream-knit-lounge-pants-card",
+      "title": "Cream Knit Lounge Pants Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "cream-knit-lounge-pants",
+      "setName": "Cream Knit Lounge Pants",
+      "slot": "pants",
+      "cut": "lounge pants",
+      "pattern": "cream ribbed knit lounge fabric",
+      "signatureDetails": [
+        "wide-leg drape, ivory drawstring, cozy premium texture"
+      ],
+      "backgroundWorld": "cream sweater drawer with pearl hair clip and candle glow",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-cream-knit-lounge-pants-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-leopard-silk-pajama-pants-card",
+      "title": "Leopard Silk Pajama Pants Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "leopard-silk-pajama-pants",
+      "setName": "Leopard Silk Pajama Pants",
+      "slot": "pants",
+      "cut": "silk pajama pants",
+      "pattern": "champagne silk with black leopard spots",
+      "signatureDetails": [
+        "wide-leg pajama cut, black piping, glossy dramatic sheen"
+      ],
+      "backgroundWorld": "leopard vanity tray with black satin eye mask",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-leopard-silk-pajama-pants-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-denim-cutoff-shorts-card",
+      "title": "Denim Cutoff Shorts Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "denim-cutoff-shorts",
+      "setName": "Denim Cutoff Shorts",
+      "slot": "pants",
+      "cut": "denim cutoff shorts",
+      "pattern": "light blue frayed denim",
+      "signatureDetails": [
+        "short cutoff shape, raw hem, tiny cherry patch on back pocket"
+      ],
+      "backgroundWorld": "summer pink dressing room with sunglasses and lip oil",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-denim-cutoff-shorts-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-plaid-sleep-shorts-card",
+      "title": "Plaid Sleep Shorts Item Card",
+      "kind": "xai-pants-tattoos-pants-item-card",
+      "setId": "plaid-sleep-shorts",
+      "setName": "Plaid Sleep Shorts",
+      "slot": "pants",
+      "cut": "sleep shorts",
+      "pattern": "pink and white plaid cotton flannel",
+      "signatureDetails": [
+        "boxer short cut, soft elastic waist, tiny satin bow"
+      ],
+      "backgroundWorld": "cozy pajama drawer with pink mug and folded socks",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-plaid-sleep-shorts-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-tiny-heart-tattoo-sheet-card",
+      "title": "Tiny Heart Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "tiny-heart-tattoo-sheet",
+      "setName": "Tiny Heart Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "temporary tattoo sheet with tiny red hearts and pink sparkle accents",
+      "signatureDetails": [
+        "peel-off sheet layout, delicate mini icons, glossy transfer-paper finish"
+      ],
+      "backgroundWorld": "pink vanity tray with cotton pads and rosewater bottle",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-tiny-heart-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-butterfly-hip-tattoo-sheet-card",
+      "title": "Butterfly Hip Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "butterfly-hip-tattoo-sheet",
+      "setName": "Butterfly Hip Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "temporary tattoo sheet with lavender butterflies and tiny starbursts",
+      "signatureDetails": [
+        "dainty hip-style motifs, soft purple ink, glossy backing paper"
+      ],
+      "backgroundWorld": "lavender silk drawer with pearl tweezers and body shimmer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-butterfly-hip-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-ankle-star-tattoo-sheet-card",
+      "title": "Ankle Star Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "ankle-star-tattoo-sheet",
+      "setName": "Ankle Star Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "silver star and moon temporary tattoo sheet",
+      "signatureDetails": [
+        "tiny ankle-chain motifs, metallic ink look, delicate constellation details"
+      ],
+      "backgroundWorld": "moonlit vanity with silver anklet and satin pouch",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-ankle-star-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-rose-vine-tattoo-sheet-card",
+      "title": "Rose Vine Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "rose-vine-tattoo-sheet",
+      "setName": "Rose Vine Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "soft black rose-vine temporary tattoo strip",
+      "signatureDetails": [
+        "thin linework, red rosebud accents, long curve for ribs or hip styling"
+      ],
+      "backgroundWorld": "rose silk tray with compact mirror and lace gloves",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-rose-vine-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-cherry-stamp-tattoo-sheet-card",
+      "title": "Cherry Stamp Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "cherry-stamp-tattoo-sheet",
+      "setName": "Cherry Stamp Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "tiny cherry stamp temporary tattoo sheet",
+      "signatureDetails": [
+        "red cherry icons, little lip prints, playful glossy transfer sheet"
+      ],
+      "backgroundWorld": "cherry soda vanity with red ribbon and lip gloss",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-cherry-stamp-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-angel-number-tattoo-sheet-card",
+      "title": "Angel Number Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "angel-number-tattoo-sheet",
+      "setName": "Angel Number Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "minimal angel number temporary tattoos in black ink",
+      "signatureDetails": [
+        "111, 222, 777 inspired micro marks, clean fine-line transfer sheet"
+      ],
+      "backgroundWorld": "white vanity paper with gold pen and pearl clips",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-angel-number-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-lower-back-bow-tattoo-sheet-card",
+      "title": "Lower Back Bow Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "lower-back-bow-tattoo-sheet",
+      "setName": "Lower Back Bow Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "small black bow and ribbon temporary tattoo sheet",
+      "signatureDetails": [
+        "symmetrical lower-back style motif, fine linework, tiny sparkle marks"
+      ],
+      "backgroundWorld": "black lace vanity tray with pink powder puff",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-lower-back-bow-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-lipstick-kiss-tattoo-sheet-card",
+      "title": "Lipstick Kiss Tattoo Sheet Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "lipstick-kiss-tattoo-sheet",
+      "setName": "Lipstick Kiss Tattoo Sheet",
+      "slot": "accessory",
+      "cut": "temporary tattoo sheet",
+      "pattern": "pink and red lipstick kiss temporary tattoos",
+      "signatureDetails": [
+        "glossy kiss marks, tiny hearts, playful transfer paper"
+      ],
+      "backgroundWorld": "makeup vanity with lipstick tube and heart sunglasses",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-lipstick-kiss-tattoo-sheet-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-whale-tail-jeans-accessory-card",
+      "title": "Whale Tail Styling Kit Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "whale-tail-styling-kit",
+      "setName": "Whale Tail Styling Kit",
+      "slot": "accessory",
+      "cut": "styling accessory",
+      "pattern": "folded low-rise denim waistband with a pink satin thong waistband peeking above it",
+      "signatureDetails": [
+        "item-only styling kit, no body, clean flat lay, cheeky early-2000s fashion joke"
+      ],
+      "backgroundWorld": "pink Y2K closet tray with rhinestone phone charm and lip gloss",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-whale-tail-jeans-accessory-card.png"
+    },
+    {
+      "id": "xai-pants-tattoos-rhinestone-belt-chain-card",
+      "title": "Rhinestone Belt Chain Item Card",
+      "kind": "xai-pants-tattoos-accessories-item-card",
+      "setId": "rhinestone-belt-chain",
+      "setName": "Rhinestone Belt Chain",
+      "slot": "accessory",
+      "cut": "belt chain",
+      "pattern": "silver rhinestone hip chain with tiny heart charms",
+      "signatureDetails": [
+        "clips onto jeans or pajama shorts, bright crystal shine, delicate drape"
+      ],
+      "backgroundWorld": "white denim drawer with rhinestone compact and pink silk ribbon",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/pants-tattoos-drop/accessories/xai-pants-tattoos-rhinestone-belt-chain-card.png"
+    }
+  ]
+}

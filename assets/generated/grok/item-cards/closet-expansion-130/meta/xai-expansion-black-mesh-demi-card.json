@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:26:33.533Z",
+  "index": 2,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "bras",
+    "slug": "black-mesh-demi",
+    "title": "Black Mesh Demi Bra",
+    "slot": "bra",
+    "cut": "demi",
+    "pattern": "black sheer mesh with satin cup panels",
+    "detail": "thin black piping, subtle transparency, clean boutique edge",
+    "backdrop": "black silk tray with chrome clips and smoky perfume"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Black Mesh Demi Bra bra-slot collectible. Silhouette/type: demi, clean full product flat-lay view. Material/pattern: black sheer mesh with satin cup panels. Details: thin black piping, subtle transparency, clean boutique edge. Background world: black silk tray with chrome clips and smoky perfume. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-black-mesh-demi-card.png"
+}

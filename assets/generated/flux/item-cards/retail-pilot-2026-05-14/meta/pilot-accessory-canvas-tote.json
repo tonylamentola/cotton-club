@@ -1,0 +1,27 @@
+{
+  "id": "pilot-accessory-canvas-tote",
+  "name": "Canvas Market Tote",
+  "slot": "accessory",
+  "collection": "Retail Pilot Accessories",
+  "tags": [
+    "pilot-100",
+    "bag",
+    "tote",
+    "palette-cream",
+    "fabric-canvas",
+    "vibe-casual",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "cream canvas market tote bag, simple handles, tiny pink bow charm, everyday carry accessory"
+  ],
+  "boostLabel": "Tote +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Canvas Market Tote\". Exact design: cream canvas market tote bag, simple handles, tiny pink bow charm, everyday carry accessory. Match metadata to express visually: bag, tote, palette-cream, fabric-canvas, vibe-casual, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "f9e26j9npdrmr0cy4kcapfrtb0",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-canvas-tote.png"
+}

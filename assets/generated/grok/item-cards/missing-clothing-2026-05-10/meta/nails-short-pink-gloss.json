@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:56:48.253Z",
+  "index": 9,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "nails-short-pink-gloss",
+    "title": "Short Pink Gloss Nails",
+    "slot": "nails",
+    "collection": "Doll Studio Nails",
+    "tags": [
+      "nails",
+      "short",
+      "pink",
+      "manicure"
+    ],
+    "addPrompt": "short natural fingernails painted glossy baby pink, matching neat pink pedicure",
+    "boostLabel": "Clean detail +3"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game nail unlock item-card art. Close-up manicure and pedicure styling for Short Pink Gloss Nails. Exact nail cue: short natural fingernails painted glossy baby pink, matching neat pink pedicure. Beautiful adult hands posed over a pink-and-white vanity tray; if toes are visible, show matching pedicure neatly at the bottom edge. Realistic nail length, polish color, glossy finish, clean cuticle detail, jewelry-light fashion hand pose. Cotton Club pink silk, tiny polka dots, lace edge, pearl detail, premium collectible mobile-game asset. Tasteful beauty close-up, hands and nails are the focus. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/nails/nails-short-pink-gloss.png"
+}

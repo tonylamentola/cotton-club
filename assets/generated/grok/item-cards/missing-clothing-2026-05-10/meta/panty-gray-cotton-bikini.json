@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-05-10T17:32:55.325Z",
+  "index": 134,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "panty-gray-cotton-bikini",
+    "title": "Gray Cotton Bikini",
+    "slot": "panty",
+    "collection": "Classic Cotton Panty Pack",
+    "tags": [
+      "panty",
+      "panties",
+      "gray",
+      "grey",
+      "cotton",
+      "bikini",
+      "classic"
+    ],
+    "addPrompt": "medium gray cotton bikini panty, classic bikini cut, smooth elastic trim, everyday cotton drawer style",
+    "boostLabel": "Cotton basic +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only adult panty or swim-bottom style product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Gray Cotton Bikini collectible for the panty slot. Exact design cue: medium gray cotton bikini panty, classic bikini cut, smooth elastic trim, everyday cotton drawer style. Collection mood: Classic Cotton Panty Pack. Tags: panty, panties, gray, grey, cotton, bikini, classic. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/panty/panty-gray-cotton-bikini.png"
+}

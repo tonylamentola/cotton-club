@@ -1,0 +1,27 @@
+{
+  "id": "pilot-top-cream-button-down",
+  "name": "Cream Button-Down Shirt",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "shirt",
+    "button down",
+    "palette-cream",
+    "fabric-poplin",
+    "vibe-office",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "cream poplin button-down shirt, relaxed tucked-friendly cut, crisp collar, rolled sleeves"
+  ],
+  "boostLabel": "Button-down +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Cream Button-Down Shirt\". Exact design: cream poplin button-down shirt, relaxed tucked-friendly cut, crisp collar, rolled sleeves. Match metadata to express visually: shirt, button down, palette-cream, fabric-poplin, vibe-office, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "1hzx6eh4b5rmt0cy4k9s08q8b0",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-cream-button-down.png"
+}

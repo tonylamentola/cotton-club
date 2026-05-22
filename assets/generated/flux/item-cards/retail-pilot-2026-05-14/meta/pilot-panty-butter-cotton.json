@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-butter-cotton",
+  "name": "Butter Cotton Hipster",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-butter-cotton",
+    "palette-yellow",
+    "fabric-cotton",
+    "fabric-jersey",
+    "vibe-cute",
+    "vibe-basic",
+    "occasion-everyday",
+    "cut-hipster"
+  ],
+  "addPrompt": [
+    "butter yellow cotton hipster panty, soft jersey, white elastic trim"
+  ],
+  "boostLabel": "Butter Cotton +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Butter Cotton Hipster\". Exact design: butter yellow cotton hipster panty, soft jersey, white elastic trim. Match metadata to express visually: panty, panties, set-butter-cotton, palette-yellow, fabric-cotton, fabric-jersey, vibe-cute, vibe-basic, occasion-everyday, cut-hipster. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "4gtj5cd85srmy0cy4k7thzxy94",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-butter-cotton.png"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-baby-blue-stripe",
+  "name": "Baby Blue Stripe Stripe Bralette",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-baby-blue-stripe",
+    "palette-blue",
+    "fabric-cotton",
+    "fabric-stripe",
+    "vibe-cute",
+    "vibe-everyday",
+    "occasion-everyday",
+    "cut-stripe-bralette"
+  ],
+  "addPrompt": [
+    "baby blue and white striped cotton bralette, soft triangle shape, tiny bow"
+  ],
+  "boostLabel": "Baby Blue Stripe +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Baby Blue Stripe Stripe Bralette\". Exact design: baby blue and white striped cotton bralette, soft triangle shape, tiny bow. Match metadata to express visually: bra, set-baby-blue-stripe, palette-blue, fabric-cotton, fabric-stripe, vibe-cute, vibe-everyday, occasion-everyday, cut-stripe-bralette. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "kpdeqcsrq5rmt0cy4k89c226kw",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-baby-blue-stripe.png"
+}

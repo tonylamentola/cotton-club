@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-05-08T03:51:21.410Z",
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "prompt": "Photorealistic premium swimwear editorial photo, not illustration, not cartoon, not digital painting, not anime. Fictional adult woman Lucy age 24, mature adult proportions, long brown hair, soft glam makeup, confident over-the-shoulder expression. Pink Cloud unlock look: baby pink satin-inspired two-piece swimwear, tiny white cloud icons, thin white trim, tiny cloud charm, no oversized bow. Bottom is a thong-style swim bottom: narrow back strap silhouette, high-leg sides, minimal but covered, visible from rear three-quarter angle, tasteful and non-explicit. Pose: rear three-quarter over-the-shoulder catalog pose, full body visible, classy glamour swimwear campaign, no nudity. Classy pink satin closet and pool cabana setting, realistic skin texture, real camera look, editorial lighting, shallow depth of field, no text, no logo, no frame. Avoid: cheeky brief, full coverage bikini, cartoon, plastic doll skin, painted look, exaggerated anatomy.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/tryon-tests/grok-text-lucy-pink-cloud-thong-v2.png",
+  "responseId": null
+}

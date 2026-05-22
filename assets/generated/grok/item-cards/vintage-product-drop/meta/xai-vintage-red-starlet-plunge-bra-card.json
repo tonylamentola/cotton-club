@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:03:43.832Z",
+  "index": 7,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "red-starlet-plunge-bra",
+    "title": "Red Starlet Plunge Bra",
+    "slot": "bra",
+    "group": "bras",
+    "cut": "plunge bra",
+    "pattern": "ruby red liquid satin",
+    "detail": "old-Hollywood plunge line, black lace edging, tiny rhinestone charm",
+    "backdrop": "red velvet theatre seat, gold compact, vintage lipstick tube"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Red Starlet Plunge Bra bra-slot collectible. Silhouette/type: plunge bra, clean full product flat-lay view. Material/pattern: ruby red liquid satin. Details: old-Hollywood plunge line, black lace edging, tiny rhinestone charm. Vintage styling world: red velvet theatre seat, gold compact, vintage lipstick tube. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-red-starlet-plunge-bra-card.png"
+}

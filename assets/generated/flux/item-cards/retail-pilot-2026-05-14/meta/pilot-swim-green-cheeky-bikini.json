@@ -1,0 +1,27 @@
+{
+  "id": "pilot-swim-green-cheeky-bikini",
+  "name": "Green Cheeky Bikini",
+  "slot": "swim",
+  "collection": "Retail Pilot Swim",
+  "tags": [
+    "pilot-100",
+    "swim",
+    "bikini",
+    "palette-green",
+    "fabric-swim",
+    "vibe-resort",
+    "occasion-beach"
+  ],
+  "addPrompt": [
+    "emerald green cheeky bikini set, triangle top, tie-side swim bottom, tropical resort styling"
+  ],
+  "boostLabel": "Green swim +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only swimwear product for \"Green Cheeky Bikini\". Exact design: emerald green cheeky bikini set, triangle top, tie-side swim bottom, tropical resort styling. Match metadata to express visually: swim, bikini, palette-green, fabric-swim, vibe-resort, occasion-beach. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "c8fefrscynrmw0cy4kda81nwkm",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-green-cheeky-bikini.png"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-baby-blue-stripe",
+  "name": "Baby Blue Stripe Stripe Bikini",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-baby-blue-stripe",
+    "palette-blue",
+    "fabric-cotton",
+    "fabric-stripe",
+    "vibe-cute",
+    "vibe-everyday",
+    "occasion-everyday",
+    "cut-stripe-bikini"
+  ],
+  "addPrompt": [
+    "baby blue and white striped bikini panty, soft cotton, matching stripe waistband"
+  ],
+  "boostLabel": "Baby Blue Stripe +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Baby Blue Stripe Stripe Bikini\". Exact design: baby blue and white striped bikini panty, soft cotton, matching stripe waistband. Match metadata to express visually: panty, panties, set-baby-blue-stripe, palette-blue, fabric-cotton, fabric-stripe, vibe-cute, vibe-everyday, occasion-everyday, cut-stripe-bikini. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "k1veefbanhrmw0cy4k8bkna334",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-baby-blue-stripe.png"
+}

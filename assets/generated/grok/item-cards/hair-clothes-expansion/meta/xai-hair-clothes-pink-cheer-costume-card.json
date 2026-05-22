@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:36:39.391Z",
+  "index": 125,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "pink-cheer-costume",
+    "title": "Pink Cheer Costume",
+    "slot": "outfit",
+    "group": "outfits",
+    "cut": "costume set",
+    "pattern": "pink cheer-inspired crop shell and pleated skirt set",
+    "detail": "sporty costume styling, white stripe trim, satin bow accent",
+    "backdrop": "pink locker room tray with pom-poms"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top / outfit / costume garment flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Pink Cheer Costume outfit-slot collectible. Silhouette/type: costume set, clean full product flat-lay view. Material/pattern: pink cheer-inspired crop shell and pleated skirt set. Details: sporty costume styling, white stripe trim, satin bow accent. Background world: pink locker room tray with pom-poms. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/outfits/xai-hair-clothes-pink-cheer-costume-card.png"
+}

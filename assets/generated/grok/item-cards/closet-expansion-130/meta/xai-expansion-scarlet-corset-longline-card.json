@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:26:45.651Z",
+  "index": 5,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "bras",
+    "slug": "scarlet-corset-longline",
+    "title": "Scarlet Corset Longline Bra",
+    "slot": "bra",
+    "cut": "longline",
+    "pattern": "scarlet satin with corset seam lines",
+    "detail": "front lace-up motif, black lace trim, dramatic structure",
+    "backdrop": "scarlet velvet corset atelier"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Scarlet Corset Longline Bra bra-slot collectible. Silhouette/type: longline, clean full product flat-lay view. Material/pattern: scarlet satin with corset seam lines. Details: front lace-up motif, black lace trim, dramatic structure. Background world: scarlet velvet corset atelier. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-scarlet-corset-longline-card.png"
+}

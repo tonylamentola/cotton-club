@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-05-11T00:59:52.320Z",
+  "batchIndex": 13,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "tights-spiderweb-sheer",
+      "title": "Spiderweb Sheer Tights",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "tights",
+        "black",
+        "spiderweb",
+        "halloween",
+        "sheer"
+      ],
+      "addPrompt": [
+        "black sheer tights with subtle spiderweb pattern, light 20-denier transparency, Halloween fashion texture"
+      ],
+      "boostLabel": "Web tights +6",
+      "boosts": {
+        "fame": 5,
+        "reputation": 1
+      }
+    },
+    {
+      "id": "tights-pink-heart-fishnet",
+      "title": "Pink Heart Fishnet Tights",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "tights",
+        "pink",
+        "fishnet",
+        "heart",
+        "pattern"
+      ],
+      "addPrompt": [
+        "pink fishnet tights with tiny heart-shaped mesh rhythm, playful patterned hosiery, high waist band"
+      ],
+      "boostLabel": "Heart net +6",
+      "boosts": {
+        "fame": 4,
+        "love": 2
+      }
+    },
+    {
+      "id": "costume-glitter-witch-dress",
+      "title": "Glitter Witch Dress",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "witch",
+        "black",
+        "purple",
+        "dress",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: black glitter witch mini dress, purple corset waist, moon-star sleeves, matching witch hat and boots; full-attire rule, this costume is the only visible wardrobe"
+      ],
+      "boostLabel": "Witch +8",
+      "boosts": {
+        "fame": 6,
+        "adventureLuck": 2
+      }
+    },
+    {
+      "id": "costume-pumpkin-spice-romper",
+      "title": "Pumpkin Spice Romper",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "pumpkin",
+        "orange",
+        "romper",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: orange pumpkin-spice romper with puff sleeves, green vine belt, opaque shorts, playful autumn costume styling; full-attire rule, hides other clothing"
+      ],
+      "boostLabel": "Pumpkin +7",
+      "boosts": {
+        "love": 3,
+        "fame": 4
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-13.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/tights-spiderweb-sheer.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/tights-pink-heart-fishnet.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-glitter-witch-dress.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-pumpkin-spice-romper.png"
+  ]
+}

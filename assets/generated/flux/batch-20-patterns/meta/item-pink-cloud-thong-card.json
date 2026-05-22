@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-08T03:34:45.555Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "pink-cloud-thong",
+    "title": "Pink Cloud Thong",
+    "set": "Pink Cloud",
+    "cut": "thong",
+    "pattern": "baby pink satin with tiny white cloud icons",
+    "detail": "thin white trim, tiny cloud charm, no big bow",
+    "backdrop": "dreamy pink silk cloud vanity"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock product card art, item-only flat lay, no person, no mannequin, no body. Pink Cloud Thong covered swim-bottom collectible, displayed as a tasteful fashion accessory. Cut inspiration: thong, but keep it conservative and covered in a clean front product view. Fabric pattern: baby pink satin with tiny white cloud icons. Details: thin white trim, tiny cloud charm, no big bow. Bows must be tiny, subtle, and refined; never oversized. Background: dreamy pink silk cloud vanity, silky premium closet reward styling. Realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.2,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "generated",
+    "predictionId": "8rerrm6s41rmr0cy0pk96pt9sw",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-pink-cloud-thong-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-pink-cloud-thong-card.webp"
+}

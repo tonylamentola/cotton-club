@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-05-08T01:59:32.719Z",
+  "model": "black-forest-labs/flux-dev",
+  "results": [
+    {
+      "file": "lucy-breakup-starter-card.webp",
+      "title": "Lucy starter breakup avatar card",
+      "prompt": "premium mobile game asset for Glow Streak, fictional adult woman age 24 named Lucy, fashion drama roguelite, photoreal editorial style, vertical 3:4 composition, polished social media game art, natural skin texture, tasteful styling, no nudity, no explicit sexual pose, no minors, no teen, no child, no watermark, no text, no logo, single subject, sharp detail, Lucy sitting on an unmade bed after a breakup, cute but rough around the edges, frizzy long brown hair, tired eyes from crying, oversized old gray sweater and old pajama shorts, ice cream carton nearby, full body visible, cinematic bedroom lighting, Reigns-style character card focus",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-breakup-starter-card.webp",
+      "sourceUrlHash": "ae069ea72a4c"
+    },
+    {
+      "file": "lucy-gym-revenge-card.webp",
+      "title": "Lucy gym revenge body avatar card",
+      "prompt": "premium mobile game asset for Glow Streak, fictional adult woman age 24 named Lucy, fashion drama roguelite, photoreal editorial style, vertical 3:4 composition, polished social media game art, natural skin texture, tasteful styling, no nudity, no explicit sexual pose, no minors, no teen, no child, no watermark, no text, no logo, single subject, sharp detail, Lucy in a gym mirror selfie, basic black sports bra layered with tasteful high-waisted workout leggings, white starter sneakers visible, slightly more confident posture, phone in hand, full body head to toe, realistic gym lighting, aspirational but still early glow-up",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-gym-revenge-card.webp",
+      "sourceUrlHash": "510448b82971"
+    },
+    {
+      "file": "lucy-soft-glam-card.webp",
+      "title": "Lucy soft glam avatar card",
+      "prompt": "premium mobile game asset for Glow Streak, fictional adult woman age 24 named Lucy, fashion drama roguelite, photoreal editorial style, vertical 3:4 composition, polished social media game art, natural skin texture, tasteful styling, no nudity, no explicit sexual pose, no minors, no teen, no child, no watermark, no text, no logo, single subject, sharp detail, Lucy after unlocking light pink makeup, smoother hair, subtle lip gloss, casual fitted going-out top with jeans, bedroom mirror photo, more confident expression, full body head to toe, warm premium editorial lighting",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-soft-glam-card.webp",
+      "sourceUrlHash": "885ecacd090d"
+    },
+    {
+      "file": "lucy-nightlife-card.webp",
+      "title": "Lucy nightlife drama avatar card",
+      "prompt": "premium mobile game asset for Glow Streak, fictional adult woman age 24 named Lucy, fashion drama roguelite, photoreal editorial style, vertical 3:4 composition, polished social media game art, natural skin texture, tasteful styling, no nudity, no explicit sexual pose, no minors, no teen, no child, no watermark, no text, no logo, single subject, sharp detail, Lucy ready for nightlife drama, tasteful black fitted dress, gold body chain worn as fashion accessory, confident stance outside a club entrance, cinematic city night lighting, full body head to toe, premium character card art",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-nightlife-card.webp",
+      "sourceUrlHash": "fad6a41602fb"
+    },
+    {
+      "file": "item-leopard-print-thong-card.webp",
+      "title": "Leopard print thong unlock card",
+      "prompt": "premium mobile game cosmetic unlock card, leopard print thong laid flat as a fashion item on glossy dark rose satin, tasteful product photography, no person wearing it, no body, collectible loot reveal, gold rim lighting, no text, no watermark, square-ish centered item inside vertical 3:4 frame",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-leopard-print-thong-card.webp",
+      "sourceUrlHash": "6e77e4960f01"
+    },
+    {
+      "file": "item-pink-heart-set-card.webp",
+      "title": "Pink heart lingerie set unlock card",
+      "prompt": "premium mobile game cosmetic unlock card, pink heart print bra and matching panty set laid flat as fashion items on clean white and blush fabric, tasteful product photography, no person wearing it, no body, collectible loot reveal, soft luxe lighting, no text, no watermark, centered inside vertical 3:4 frame",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-pink-heart-set-card.webp",
+      "sourceUrlHash": "29c2c1398d89"
+    },
+    {
+      "file": "item-red-bottom-heels-card.webp",
+      "title": "Red bottom heels unlock card",
+      "prompt": "premium mobile game cosmetic unlock card, glamorous red bottom high heels as fictional fashion item, placed on black lacquer floor with rose and gold reflections, collectible rare loot reveal, no brand logo, no text, no watermark, centered product photography in vertical 3:4 frame",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-red-bottom-heels-card.webp",
+      "sourceUrlHash": "4bf16f1c04be"
+    },
+    {
+      "file": "item-gold-body-chain-card.webp",
+      "title": "Gold body chain unlock card",
+      "prompt": "premium mobile game cosmetic unlock card, delicate gold body chain jewelry displayed on a matte black mannequin form crop with no face and no explicit body detail, fashion accessory focus, luxury product lighting, collectible loot reveal, no text, no watermark, vertical 3:4",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-gold-body-chain-card.webp",
+      "sourceUrlHash": "e1178f9de03b"
+    },
+    {
+      "file": "reward-wheel-premium.webp",
+      "title": "Premium reward wheel art",
+      "prompt": "premium mobile game reward wheel graphic for fashion drama roguelite, circular prize wheel with glossy black, rose, gold, and mint segments, cosmetic item silhouettes, cinematic sparkles, clean centered composition, no readable text, no logo, no watermark, vertical 3:4 game UI promo art",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/reward-wheel-premium.webp",
+      "sourceUrlHash": "e8b910f618c0"
+    },
+    {
+      "file": "cancelled-comeback-splash.webp",
+      "title": "Cancelled comeback splash art",
+      "prompt": "premium mobile game splash art, dramatic social media comeback mood, fashionable adult woman silhouette looking at glowing phone notifications, breakup-to-fame story, rose gold and black cinematic lighting, emotional but playful, no readable text, no logo, no watermark, vertical 3:4",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cancelled-comeback-splash.webp",
+      "sourceUrlHash": "73438cda6bc5"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:28:23.851Z",
+  "index": 64,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-low-rise-bootcut-jeans",
+    "title": "Low-Rise Bootcut Jeans",
+    "slot": "pants",
+    "collection": "Everyday America Denim",
+    "tags": [
+      "jeans",
+      "denim",
+      "low rise",
+      "bootcut",
+      "y2k"
+    ],
+    "addPrompt": "light wash low-rise bootcut jeans, fitted hip, slight flare over shoes, Y2K casual styling",
+    "boostLabel": "Y2K denim +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women pants, shorts, or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Low-Rise Bootcut Jeans collectible for the pants slot. Exact design cue: light wash low-rise bootcut jeans, fitted hip, slight flare over shoes, Y2K casual styling. Collection mood: Everyday America Denim. Tags: jeans, denim, low rise, bootcut, y2k. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-low-rise-bootcut-jeans.png"
+}

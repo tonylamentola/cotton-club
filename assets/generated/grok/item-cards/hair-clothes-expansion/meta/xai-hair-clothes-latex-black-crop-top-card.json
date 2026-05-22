@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:35:10.082Z",
+  "index": 104,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "latex-black-crop-top",
+    "title": "Black Latex Crop Top",
+    "slot": "outfit",
+    "group": "outfits",
+    "cut": "latex crop top",
+    "pattern": "glossy black latex crop top",
+    "detail": "short fitted cut, shine highlights, minimal seams",
+    "backdrop": "black latex boutique tray with pink neon reflections"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top / outfit / costume garment flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Black Latex Crop Top outfit-slot collectible. Silhouette/type: latex crop top, clean full product flat-lay view. Material/pattern: glossy black latex crop top. Details: short fitted cut, shine highlights, minimal seams. Background world: black latex boutique tray with pink neon reflections. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/outfits/xai-hair-clothes-latex-black-crop-top-card.png"
+}

@@ -1,0 +1,867 @@
+{
+  "generatedAt": "2026-05-08T03:36:12.210Z",
+  "count": 20,
+  "note": "20 new panty patterns. Each has an item-only card and a clearly adult fictional Lucy 24 modeled try-on.",
+  "results": [
+    {
+      "spec": {
+        "id": "celestial-blue-high-leg",
+        "title": "Celestial Blue High-Leg",
+        "set": "Celestial Blue",
+        "cut": "high-leg brief",
+        "pattern": "powder blue satin with tiny gold moons and white star dots",
+        "detail": "scalloped white lace trim, no bow, tiny moon charm",
+        "backdrop": "moonlit blue silk vanity with pearl star pins"
+      },
+      "itemAsset": {
+        "id": "item-celestial-blue-high-leg-card",
+        "title": "Celestial Blue High-Leg Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "celestial-blue",
+        "setName": "Celestial Blue",
+        "slot": "panty",
+        "cut": "high-leg brief",
+        "pattern": "powder blue satin with tiny gold moons and white star dots",
+        "signatureDetails": [
+          "scalloped white lace trim, no bow, tiny moon charm"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-celestial-blue-high-leg-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-celestial-blue-high-leg-tryon",
+        "title": "Lucy Modeling Celestial Blue High-Leg",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "celestial-blue",
+        "setName": "Celestial Blue",
+        "sourceAssetId": "item-celestial-blue-high-leg-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "high-leg brief",
+        "pattern": "powder blue satin with tiny gold moons and white star dots",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-celestial-blue-high-leg-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "lemon-gingham-cheeky",
+        "title": "Lemon Gingham Cheeky",
+        "set": "Lemon Gingham",
+        "cut": "cheeky",
+        "pattern": "butter yellow gingham with tiny lemon icons",
+        "detail": "thin white picot trim, tiny lemon-yellow stitch bow",
+        "backdrop": "sunny yellow satin picnic tray with lemon slices"
+      },
+      "itemAsset": {
+        "id": "item-lemon-gingham-cheeky-card",
+        "title": "Lemon Gingham Cheeky Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "lemon-gingham",
+        "setName": "Lemon Gingham",
+        "slot": "panty",
+        "cut": "cheeky",
+        "pattern": "butter yellow gingham with tiny lemon icons",
+        "signatureDetails": [
+          "thin white picot trim, tiny lemon-yellow stitch bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-lemon-gingham-cheeky-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-lemon-gingham-cheeky-tryon",
+        "title": "Lucy Modeling Lemon Gingham Cheeky",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "lemon-gingham",
+        "setName": "Lemon Gingham",
+        "sourceAssetId": "item-lemon-gingham-cheeky-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "cheeky",
+        "pattern": "butter yellow gingham with tiny lemon icons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-lemon-gingham-cheeky-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "black-cherry-tanga",
+        "title": "Black Cherry Tanga",
+        "set": "Black Cherry",
+        "cut": "tanga",
+        "pattern": "black satin with tiny red cherry icons",
+        "detail": "thin red satin straps, tiny black bow only",
+        "backdrop": "black silk cocktail vanity with cherry gloss"
+      },
+      "itemAsset": {
+        "id": "item-black-cherry-tanga-card",
+        "title": "Black Cherry Tanga Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "black-cherry",
+        "setName": "Black Cherry",
+        "slot": "panty",
+        "cut": "tanga",
+        "pattern": "black satin with tiny red cherry icons",
+        "signatureDetails": [
+          "thin red satin straps, tiny black bow only"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-black-cherry-tanga-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-black-cherry-tanga-tryon",
+        "title": "Lucy Modeling Black Cherry Tanga",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "black-cherry",
+        "setName": "Black Cherry",
+        "sourceAssetId": "item-black-cherry-tanga-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "tanga",
+        "pattern": "black satin with tiny red cherry icons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-black-cherry-tanga-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "pearl-script-bikini",
+        "title": "Pearl Script Bikini",
+        "set": "Pearl Script",
+        "cut": "bikini",
+        "pattern": "ivory satin with faint handwritten script and pearl dots",
+        "detail": "soft pearl lace trim, tiny pearl charm, no oversized bow",
+        "backdrop": "cream letter tray with pearls and folded silk"
+      },
+      "itemAsset": {
+        "id": "item-pearl-script-bikini-card",
+        "title": "Pearl Script Bikini Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "pearl-script",
+        "setName": "Pearl Script",
+        "slot": "panty",
+        "cut": "bikini",
+        "pattern": "ivory satin with faint handwritten script and pearl dots",
+        "signatureDetails": [
+          "soft pearl lace trim, tiny pearl charm, no oversized bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-pearl-script-bikini-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-pearl-script-bikini-tryon",
+        "title": "Lucy Modeling Pearl Script Bikini",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "pearl-script",
+        "setName": "Pearl Script",
+        "sourceAssetId": "item-pearl-script-bikini-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "bikini",
+        "pattern": "ivory satin with faint handwritten script and pearl dots",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-pearl-script-bikini-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "mint-clover-hipster",
+        "title": "Mint Clover Hipster",
+        "set": "Mint Clover",
+        "cut": "hipster",
+        "pattern": "fresh mint fabric with tiny white clovers",
+        "detail": "white elastic waistband, tiny green stitch bow",
+        "backdrop": "mint silk morning drawer with clover charm"
+      },
+      "itemAsset": {
+        "id": "item-mint-clover-hipster-card",
+        "title": "Mint Clover Hipster Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "mint-clover",
+        "setName": "Mint Clover",
+        "slot": "panty",
+        "cut": "hipster",
+        "pattern": "fresh mint fabric with tiny white clovers",
+        "signatureDetails": [
+          "white elastic waistband, tiny green stitch bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-mint-clover-hipster-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-mint-clover-hipster-tryon",
+        "title": "Lucy Modeling Mint Clover Hipster",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "mint-clover",
+        "setName": "Mint Clover",
+        "sourceAssetId": "item-mint-clover-hipster-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "hipster",
+        "pattern": "fresh mint fabric with tiny white clovers",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-mint-clover-hipster-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "rose-ribbon-v-cut",
+        "title": "Rose Ribbon V-Cut",
+        "set": "Rose Ribbon",
+        "cut": "V-cut",
+        "pattern": "soft rose pink satin with tiny ribbon icons",
+        "detail": "sharp V waistline, thin rose lace, one tiny center bow",
+        "backdrop": "pink ribbon vanity on glossy satin"
+      },
+      "itemAsset": {
+        "id": "item-rose-ribbon-v-cut-card",
+        "title": "Rose Ribbon V-Cut Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "rose-ribbon",
+        "setName": "Rose Ribbon",
+        "slot": "panty",
+        "cut": "V-cut",
+        "pattern": "soft rose pink satin with tiny ribbon icons",
+        "signatureDetails": [
+          "sharp V waistline, thin rose lace, one tiny center bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-rose-ribbon-v-cut-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-rose-ribbon-v-cut-tryon",
+        "title": "Lucy Modeling Rose Ribbon V-Cut",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "rose-ribbon",
+        "setName": "Rose Ribbon",
+        "sourceAssetId": "item-rose-ribbon-v-cut-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "V-cut",
+        "pattern": "soft rose pink satin with tiny ribbon icons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-rose-ribbon-v-cut-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "aqua-dolphin-sporty",
+        "title": "Aqua Dolphin Sporty",
+        "set": "Aqua Dolphin",
+        "cut": "sporty brief",
+        "pattern": "aqua performance fabric with tiny white dolphin icons",
+        "detail": "clean white sport waistband, no bow",
+        "backdrop": "pool-blue silk with water shimmer and shell charm"
+      },
+      "itemAsset": {
+        "id": "item-aqua-dolphin-sporty-card",
+        "title": "Aqua Dolphin Sporty Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "aqua-dolphin",
+        "setName": "Aqua Dolphin",
+        "slot": "panty",
+        "cut": "sporty brief",
+        "pattern": "aqua performance fabric with tiny white dolphin icons",
+        "signatureDetails": [
+          "clean white sport waistband, no bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-aqua-dolphin-sporty-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-aqua-dolphin-sporty-tryon",
+        "title": "Lucy Modeling Aqua Dolphin Sporty",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "aqua-dolphin",
+        "setName": "Aqua Dolphin",
+        "sourceAssetId": "item-aqua-dolphin-sporty-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "sporty brief",
+        "pattern": "aqua performance fabric with tiny white dolphin icons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-aqua-dolphin-sporty-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "vanilla-lace-ruffle",
+        "title": "Vanilla Lace Ruffle",
+        "set": "Vanilla Lace",
+        "cut": "ruffle bikini",
+        "pattern": "warm vanilla satin with subtle cream dots",
+        "detail": "small ruffle edge, tiny ivory bow, pearl bead",
+        "backdrop": "vanilla satin dessert-box vanity"
+      },
+      "itemAsset": {
+        "id": "item-vanilla-lace-ruffle-card",
+        "title": "Vanilla Lace Ruffle Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "vanilla-lace",
+        "setName": "Vanilla Lace",
+        "slot": "panty",
+        "cut": "ruffle bikini",
+        "pattern": "warm vanilla satin with subtle cream dots",
+        "signatureDetails": [
+          "small ruffle edge, tiny ivory bow, pearl bead"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-vanilla-lace-ruffle-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-vanilla-lace-ruffle-tryon",
+        "title": "Lucy Modeling Vanilla Lace Ruffle",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "vanilla-lace",
+        "setName": "Vanilla Lace",
+        "sourceAssetId": "item-vanilla-lace-ruffle-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "ruffle bikini",
+        "pattern": "warm vanilla satin with subtle cream dots",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-vanilla-lace-ruffle-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "neon-heart-thong",
+        "title": "Neon Heart Thong",
+        "set": "Neon Heart",
+        "cut": "thong",
+        "pattern": "deep charcoal mesh-look fabric with tiny neon pink hearts",
+        "detail": "thin neon pink edge, tiny stitch bow only",
+        "backdrop": "nightclub black satin with pink neon glow"
+      },
+      "itemAsset": {
+        "id": "item-neon-heart-thong-card",
+        "title": "Neon Heart Thong Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "neon-heart",
+        "setName": "Neon Heart",
+        "slot": "panty",
+        "cut": "thong",
+        "pattern": "deep charcoal mesh-look fabric with tiny neon pink hearts",
+        "signatureDetails": [
+          "thin neon pink edge, tiny stitch bow only"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-neon-heart-thong-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-neon-heart-thong-tryon",
+        "title": "Lucy Modeling Neon Heart Thong",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "neon-heart",
+        "setName": "Neon Heart",
+        "sourceAssetId": "item-neon-heart-thong-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "thong",
+        "pattern": "deep charcoal mesh-look fabric with tiny neon pink hearts",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-neon-heart-thong-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "lavender-butterfly-lace",
+        "title": "Lavender Butterfly Lace Trim",
+        "set": "Lavender Butterfly",
+        "cut": "lace trim brief",
+        "pattern": "lavender satin with tiny butterfly silhouettes",
+        "detail": "white scalloped lace trim, tiny lavender bow",
+        "backdrop": "lavender silk garden vanity with butterfly pins"
+      },
+      "itemAsset": {
+        "id": "item-lavender-butterfly-lace-card",
+        "title": "Lavender Butterfly Lace Trim Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "lavender-butterfly",
+        "setName": "Lavender Butterfly",
+        "slot": "panty",
+        "cut": "lace trim brief",
+        "pattern": "lavender satin with tiny butterfly silhouettes",
+        "signatureDetails": [
+          "white scalloped lace trim, tiny lavender bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-lavender-butterfly-lace-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-lavender-butterfly-lace-tryon",
+        "title": "Lucy Modeling Lavender Butterfly Lace Trim",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "lavender-butterfly",
+        "setName": "Lavender Butterfly",
+        "sourceAssetId": "item-lavender-butterfly-lace-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "lace trim brief",
+        "pattern": "lavender satin with tiny butterfly silhouettes",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-lavender-butterfly-lace-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "scarlet-pin-dot-bikini",
+        "title": "Scarlet Pin Dot Bikini",
+        "set": "Scarlet Pin Dot",
+        "cut": "bikini",
+        "pattern": "scarlet satin with tiny ivory pin dots",
+        "detail": "ivory lace edge, no bow, small gold charm",
+        "backdrop": "scarlet velvet and ivory pearls"
+      },
+      "itemAsset": {
+        "id": "item-scarlet-pin-dot-bikini-card",
+        "title": "Scarlet Pin Dot Bikini Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "scarlet-pin-dot",
+        "setName": "Scarlet Pin Dot",
+        "slot": "panty",
+        "cut": "bikini",
+        "pattern": "scarlet satin with tiny ivory pin dots",
+        "signatureDetails": [
+          "ivory lace edge, no bow, small gold charm"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-scarlet-pin-dot-bikini-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-scarlet-pin-dot-bikini-tryon",
+        "title": "Lucy Modeling Scarlet Pin Dot Bikini",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "scarlet-pin-dot",
+        "setName": "Scarlet Pin Dot",
+        "sourceAssetId": "item-scarlet-pin-dot-bikini-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "bikini",
+        "pattern": "scarlet satin with tiny ivory pin dots",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-scarlet-pin-dot-bikini-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "peach-satin-brief",
+        "title": "Peach Satin Brief",
+        "set": "Peach Satin",
+        "cut": "high-waisted brief",
+        "pattern": "peach satin with tiny peach blossom icons",
+        "detail": "cream lace waistband, tiny peach stitch bow",
+        "backdrop": "peach silk vanity with soft blossom petals"
+      },
+      "itemAsset": {
+        "id": "item-peach-satin-brief-card",
+        "title": "Peach Satin Brief Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "peach-satin",
+        "setName": "Peach Satin",
+        "slot": "panty",
+        "cut": "high-waisted brief",
+        "pattern": "peach satin with tiny peach blossom icons",
+        "signatureDetails": [
+          "cream lace waistband, tiny peach stitch bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-peach-satin-brief-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-peach-satin-brief-tryon",
+        "title": "Lucy Modeling Peach Satin Brief",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "peach-satin",
+        "setName": "Peach Satin",
+        "sourceAssetId": "item-peach-satin-brief-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "high-waisted brief",
+        "pattern": "peach satin with tiny peach blossom icons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-peach-satin-brief-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "blueberry-picnic-v-cut",
+        "title": "Blueberry Picnic V-Cut",
+        "set": "Blueberry Picnic",
+        "cut": "V-cut",
+        "pattern": "white satin with tiny blueberry clusters and pale blue dots",
+        "detail": "blue satin binding, sharp V waist, tiny blue bow",
+        "backdrop": "blue gingham silk picnic tray"
+      },
+      "itemAsset": {
+        "id": "item-blueberry-picnic-v-cut-card",
+        "title": "Blueberry Picnic V-Cut Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "blueberry-picnic",
+        "setName": "Blueberry Picnic",
+        "slot": "panty",
+        "cut": "V-cut",
+        "pattern": "white satin with tiny blueberry clusters and pale blue dots",
+        "signatureDetails": [
+          "blue satin binding, sharp V waist, tiny blue bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-blueberry-picnic-v-cut-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-blueberry-picnic-v-cut-tryon",
+        "title": "Lucy Modeling Blueberry Picnic V-Cut",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "blueberry-picnic",
+        "setName": "Blueberry Picnic",
+        "sourceAssetId": "item-blueberry-picnic-v-cut-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "V-cut",
+        "pattern": "white satin with tiny blueberry clusters and pale blue dots",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-blueberry-picnic-v-cut-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "black-lace-high-waist",
+        "title": "Black Lace High-Waist",
+        "set": "Black Lace",
+        "cut": "high-waisted brief",
+        "pattern": "black floral lace overlay on nude blush lining",
+        "detail": "scalloped black lace, no bow, tiny gold charm",
+        "backdrop": "black silk mirror tray with gold perfume cap"
+      },
+      "itemAsset": {
+        "id": "item-black-lace-high-waist-card",
+        "title": "Black Lace High-Waist Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "black-lace",
+        "setName": "Black Lace",
+        "slot": "panty",
+        "cut": "high-waisted brief",
+        "pattern": "black floral lace overlay on nude blush lining",
+        "signatureDetails": [
+          "scalloped black lace, no bow, tiny gold charm"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-black-lace-high-waist-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-black-lace-high-waist-tryon",
+        "title": "Lucy Modeling Black Lace High-Waist",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "black-lace",
+        "setName": "Black Lace",
+        "sourceAssetId": "item-black-lace-high-waist-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "high-waisted brief",
+        "pattern": "black floral lace overlay on nude blush lining",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-black-lace-high-waist-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "candy-stripe-cheeky",
+        "title": "Candy Stripe Cheeky",
+        "set": "Candy Stripe",
+        "cut": "cheeky",
+        "pattern": "pink and white diagonal candy stripes",
+        "detail": "white lace edge, tiny pink bow only",
+        "backdrop": "candy pink satin with wrapped sweets"
+      },
+      "itemAsset": {
+        "id": "item-candy-stripe-cheeky-card",
+        "title": "Candy Stripe Cheeky Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "candy-stripe",
+        "setName": "Candy Stripe",
+        "slot": "panty",
+        "cut": "cheeky",
+        "pattern": "pink and white diagonal candy stripes",
+        "signatureDetails": [
+          "white lace edge, tiny pink bow only"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-candy-stripe-cheeky-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-candy-stripe-cheeky-tryon",
+        "title": "Lucy Modeling Candy Stripe Cheeky",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "candy-stripe",
+        "setName": "Candy Stripe",
+        "sourceAssetId": "item-candy-stripe-cheeky-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "cheeky",
+        "pattern": "pink and white diagonal candy stripes",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-candy-stripe-cheeky-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "moon-pearl-tanga",
+        "title": "Moon Pearl Tanga",
+        "set": "Moon Pearl",
+        "cut": "tanga",
+        "pattern": "silver satin with tiny pearl moons",
+        "detail": "thin silver sides, tiny pearl bow only",
+        "backdrop": "silver moonlit satin with pearl strands"
+      },
+      "itemAsset": {
+        "id": "item-moon-pearl-tanga-card",
+        "title": "Moon Pearl Tanga Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "moon-pearl",
+        "setName": "Moon Pearl",
+        "slot": "panty",
+        "cut": "tanga",
+        "pattern": "silver satin with tiny pearl moons",
+        "signatureDetails": [
+          "thin silver sides, tiny pearl bow only"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-moon-pearl-tanga-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-moon-pearl-tanga-tryon",
+        "title": "Lucy Modeling Moon Pearl Tanga",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "moon-pearl",
+        "setName": "Moon Pearl",
+        "sourceAssetId": "item-moon-pearl-tanga-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "tanga",
+        "pattern": "silver satin with tiny pearl moons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-moon-pearl-tanga-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "emerald-bowless-hipster",
+        "title": "Emerald Bowless Hipster",
+        "set": "Emerald Bowless",
+        "cut": "hipster",
+        "pattern": "emerald satin with tiny art deco fan pattern",
+        "detail": "gold edge binding, no bow",
+        "backdrop": "emerald silk jewelry tray with gold accents"
+      },
+      "itemAsset": {
+        "id": "item-emerald-bowless-hipster-card",
+        "title": "Emerald Bowless Hipster Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "emerald-bowless",
+        "setName": "Emerald Bowless",
+        "slot": "panty",
+        "cut": "hipster",
+        "pattern": "emerald satin with tiny art deco fan pattern",
+        "signatureDetails": [
+          "gold edge binding, no bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-emerald-bowless-hipster-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-emerald-bowless-hipster-tryon",
+        "title": "Lucy Modeling Emerald Bowless Hipster",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "emerald-bowless",
+        "setName": "Emerald Bowless",
+        "sourceAssetId": "item-emerald-bowless-hipster-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "hipster",
+        "pattern": "emerald satin with tiny art deco fan pattern",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-emerald-bowless-hipster-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "white-eyelet-ruffle",
+        "title": "White Eyelet Ruffle",
+        "set": "White Eyelet",
+        "cut": "ruffle brief",
+        "pattern": "white eyelet cotton with tiny heart perforations",
+        "detail": "soft ruffled edge, no bow, clean starter-to-rare upgrade",
+        "backdrop": "fresh white linen and satin morning drawer"
+      },
+      "itemAsset": {
+        "id": "item-white-eyelet-ruffle-card",
+        "title": "White Eyelet Ruffle Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "white-eyelet",
+        "setName": "White Eyelet",
+        "slot": "panty",
+        "cut": "ruffle brief",
+        "pattern": "white eyelet cotton with tiny heart perforations",
+        "signatureDetails": [
+          "soft ruffled edge, no bow, clean starter-to-rare upgrade"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-white-eyelet-ruffle-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-white-eyelet-ruffle-tryon",
+        "title": "Lucy Modeling White Eyelet Ruffle",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "white-eyelet",
+        "setName": "White Eyelet",
+        "sourceAssetId": "item-white-eyelet-ruffle-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "ruffle brief",
+        "pattern": "white eyelet cotton with tiny heart perforations",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-white-eyelet-ruffle-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "pink-cloud-thong",
+        "title": "Pink Cloud Thong",
+        "set": "Pink Cloud",
+        "cut": "thong",
+        "pattern": "baby pink satin with tiny white cloud icons",
+        "detail": "thin white trim, tiny cloud charm, no big bow",
+        "backdrop": "dreamy pink silk cloud vanity"
+      },
+      "itemAsset": {
+        "id": "item-pink-cloud-thong-card",
+        "title": "Pink Cloud Thong Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "pink-cloud",
+        "setName": "Pink Cloud",
+        "slot": "panty",
+        "cut": "thong",
+        "pattern": "baby pink satin with tiny white cloud icons",
+        "signatureDetails": [
+          "thin white trim, tiny cloud charm, no big bow"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-pink-cloud-thong-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-pink-cloud-thong-tryon",
+        "title": "Lucy Modeling Pink Cloud Thong",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "pink-cloud",
+        "setName": "Pink Cloud",
+        "sourceAssetId": "item-pink-cloud-thong-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "thong",
+        "pattern": "baby pink satin with tiny white cloud icons",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-pink-cloud-thong-tryon.webp"
+      }
+    },
+    {
+      "spec": {
+        "id": "gold-star-high-leg",
+        "title": "Gold Star High-Leg",
+        "set": "Gold Star",
+        "cut": "high-leg bikini",
+        "pattern": "cream satin with tiny metallic gold stars",
+        "detail": "gold elastic edge, tiny gold bow only",
+        "backdrop": "champagne silk reward chest with star confetti"
+      },
+      "itemAsset": {
+        "id": "item-gold-star-high-leg-card",
+        "title": "Gold Star High-Leg Item Card",
+        "kind": "batch-20-panty-item-card",
+        "setId": "gold-star",
+        "setName": "Gold Star",
+        "slot": "panty",
+        "cut": "high-leg bikini",
+        "pattern": "cream satin with tiny metallic gold stars",
+        "signatureDetails": [
+          "gold elastic edge, tiny gold bow only"
+        ],
+        "generator": "replicate-black-forest-labs/flux-dev",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/items/item-gold-star-high-leg-card.webp"
+      },
+      "lucyAsset": {
+        "id": "lucy-gold-star-high-leg-tryon",
+        "title": "Lucy Modeling Gold Star High-Leg",
+        "kind": "batch-20-adult-lucy-tryon",
+        "setId": "gold-star",
+        "setName": "Gold Star",
+        "sourceAssetId": "item-gold-star-high-leg-card",
+        "identitySourceAssetId": "lucy-adult-cherry-picnic-v-cut-tryon-v1",
+        "slot": "panty",
+        "cut": "high-leg bikini",
+        "pattern": "cream satin with tiny metallic gold stars",
+        "generator": "replicate-black-forest-labs/flux-2-dev-multi-reference",
+        "agePolicy": "fictional adult Lucy 24",
+        "useInGame": true,
+        "path": "assets/generated/flux/batch-20-patterns/lucy/lucy-gold-star-high-leg-tryon.webp"
+      }
+    }
+  ]
+}

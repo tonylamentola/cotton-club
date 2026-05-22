@@ -1,0 +1,28 @@
+{
+  "id": "pilot-pants-khaki-wide-trouser",
+  "name": "Khaki Wide-Leg Trouser",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "trousers",
+    "pants",
+    "palette-khaki",
+    "palette-tan",
+    "fabric-woven",
+    "vibe-office",
+    "occasion-office"
+  ],
+  "addPrompt": [
+    "khaki high-waist wide-leg trouser, soft pleats, polished waistband, clean workwear drape"
+  ],
+  "boostLabel": "Trouser +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Khaki Wide-Leg Trouser\". Exact design: khaki high-waist wide-leg trouser, soft pleats, polished waistband, clean workwear drape. Match metadata to express visually: trousers, pants, palette-khaki, palette-tan, fabric-woven, vibe-office, occasion-office. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "es8tnd5m5drmr0cy4kaa7jqp6r",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-khaki-wide-trouser.png"
+}

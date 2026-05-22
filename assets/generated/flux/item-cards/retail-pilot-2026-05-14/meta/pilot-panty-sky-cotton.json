@@ -1,0 +1,32 @@
+{
+  "id": "pilot-panty-sky-cotton",
+  "name": "Sky Cotton Boyshort",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-sky-cotton",
+    "palette-sky",
+    "palette-blue",
+    "fabric-cotton",
+    "fabric-jersey",
+    "vibe-basic",
+    "vibe-cute",
+    "occasion-everyday",
+    "cut-boyshort"
+  ],
+  "addPrompt": [
+    "sky blue cotton boyshort panty, soft shortie cut, white trim waistband"
+  ],
+  "boostLabel": "Sky Cotton +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Sky Cotton Boyshort\". Exact design: sky blue cotton boyshort panty, soft shortie cut, white trim waistband. Match metadata to express visually: panty, panties, set-sky-cotton, palette-sky, palette-blue, fabric-cotton, fabric-jersey, vibe-basic, vibe-cute, occasion-everyday, cut-boyshort. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "g5f5dgcdj1rmw0cy4k6853h49r",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-sky-cotton.png"
+}

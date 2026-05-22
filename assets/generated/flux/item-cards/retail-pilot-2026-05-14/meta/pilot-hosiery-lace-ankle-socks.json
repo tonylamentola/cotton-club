@@ -1,0 +1,27 @@
+{
+  "id": "pilot-hosiery-lace-ankle-socks",
+  "name": "White Lace Ankle Socks",
+  "slot": "hosiery",
+  "collection": "Retail Pilot Hosiery",
+  "tags": [
+    "pilot-100",
+    "socks",
+    "ankle socks",
+    "palette-white",
+    "fabric-lace",
+    "vibe-romantic",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "white lace-trim ankle socks, cotton foot, scalloped lace cuff, sweet shoe detail"
+  ],
+  "boostLabel": "Lace socks +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only hosiery product for \"White Lace Ankle Socks\". Exact design: white lace-trim ankle socks, cotton foot, scalloped lace cuff, sweet shoe detail. Match metadata to express visually: socks, ankle socks, palette-white, fabric-lace, vibe-romantic, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "rj7ahhb9e1rmw0cy4kbv2n553w",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-lace-ankle-socks.png"
+}

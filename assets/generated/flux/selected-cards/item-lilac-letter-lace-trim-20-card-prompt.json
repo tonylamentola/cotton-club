@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-05-08T03:00:37.138Z",
+  "model": "black-forest-labs/flux-dev",
+  "sourceSelection": 20,
+  "sourceTitle": "Lilac Letter Lace Trim",
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Lilac Letter Lace Trim panty-slot collectible, epic rarity look. Soft lilac satin fabric with tiny romantic love-letter icons, tiny envelope seals, faint handwritten note motifs, pearl-white accents. Cut: lace trim panty, elegant scalloped white lace edging around waist and leg openings, classic flattering silhouette, clean front panel. Details: tiny ivory ribbon bow only, delicate pearl charm, classy sexy but tasteful, not explicit. Background: silky lilac love-letter vanity scene with folded satin, sealed envelopes, pearl pins, soft moonlit glow. Vertical 3:4 collectible item card, premium realistic product render, crisp fabric texture, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 34,
+    "guidance": 5,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Lilac Letter Lace Trim panty-slot collectible, epic rarity look. Soft lilac satin fabric with tiny romantic love-letter icons, tiny envelope seals, faint handwritten note motifs, pearl-white accents. Cut: lace trim panty, elegant scalloped white lace edging around waist and leg openings, classic flattering silhouette, clean front panel. Details: tiny ivory ribbon bow only, delicate pearl charm, classy sexy but tasteful, not explicit. Background: silky lilac love-letter vanity scene with folded satin, sealed envelopes, pearl pins, soft moonlit glow. Vertical 3:4 collectible item card, premium realistic product render, crisp fabric texture, no text, no logo, no watermark.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/selected-cards/item-lilac-letter-lace-trim-20-card.webp",
+  "predictionId": "mvazxpmf4nrmw0cy0p3rhw28zm"
+}

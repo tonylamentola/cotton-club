@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-05-10T17:28:02.091Z",
+  "index": 59,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sundress-blue-floral-wrap",
+    "title": "Blue Floral Wrap Sundress",
+    "slot": "outfit",
+    "collection": "Cotton Club Sundresses",
+    "tags": [
+      "dress",
+      "sundress",
+      "blue",
+      "floral",
+      "wrap",
+      "summer",
+      "top-layer"
+    ],
+    "addPrompt": "powder blue floral wrap sundress, tied waist, flutter sleeve, soft movement; final visible outer dress layer over bra and panties, accessories should not float over the fabric unless they are normal jewelry",
+    "boostLabel": "Soft summer +6"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Blue Floral Wrap Sundress collectible for the outfit slot. Exact design cue: powder blue floral wrap sundress, tied waist, flutter sleeve, soft movement; final visible outer dress layer over bra and panties, accessories should not float over the fabric unless they are normal jewelry. Collection mood: Cotton Club Sundresses. Tags: dress, sundress, blue, floral, wrap, summer, top-layer. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/sundress-blue-floral-wrap.png"
+}

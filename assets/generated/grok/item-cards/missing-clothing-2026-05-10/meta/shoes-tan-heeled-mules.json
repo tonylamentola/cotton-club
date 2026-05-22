@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:31:22.769Z",
+  "index": 110,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "shoes-tan-heeled-mules",
+    "title": "Tan Heeled Mules",
+    "slot": "shoes",
+    "collection": "Everyday America Shoes",
+    "tags": [
+      "shoes",
+      "heels",
+      "mules",
+      "tan",
+      "summer"
+    ],
+    "addPrompt": "tan heeled mule sandals, open back, clean neutral summer outfit styling",
+    "boostLabel": "Neutral heel +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women shoes or footwear product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Tan Heeled Mules collectible for the shoes slot. Exact design cue: tan heeled mule sandals, open back, clean neutral summer outfit styling. Collection mood: Everyday America Shoes. Tags: shoes, heels, mules, tan, summer. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/shoes/shoes-tan-heeled-mules.png"
+}

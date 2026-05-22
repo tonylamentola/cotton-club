@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Cotton Club",
+    "slug": "glowup-game",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "cottonclub",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tonylamentola.cottonclub"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-audio"
+    ]
+  }
+}

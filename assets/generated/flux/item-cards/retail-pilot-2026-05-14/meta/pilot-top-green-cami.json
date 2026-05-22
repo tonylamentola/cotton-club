@@ -1,0 +1,26 @@
+{
+  "id": "pilot-top-green-cami",
+  "name": "Green Satin Cami",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "cami",
+    "palette-green",
+    "fabric-satin",
+    "vibe-glam",
+    "occasion-date"
+  ],
+  "addPrompt": [
+    "deep green satin camisole, thin straps, soft cowl neckline, glossy going-out top"
+  ],
+  "boostLabel": "Cami +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Green Satin Cami\". Exact design: deep green satin camisole, thin straps, soft cowl neckline, glossy going-out top. Match metadata to express visually: cami, palette-green, fabric-satin, vibe-glam, occasion-date. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "8e52rw2m3drmt0cy4k9r0t3gc4",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-green-cami.png"
+}

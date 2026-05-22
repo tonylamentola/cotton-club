@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-05-11T00:59:50.743Z",
+  "batchIndex": 4,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "bra-snowlight-sequin-demi",
+      "title": "Snowlight Sequin Demi Bra",
+      "slot": "bra",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "demi",
+        "white",
+        "sequin",
+        "light",
+        "winter"
+      ],
+      "addPrompt": [
+        "snow white demi bra with tiny iridescent sequin scatter, light sheer tulle overlay, opaque satin cups, frosted runway angel styling"
+      ],
+      "boostLabel": "Snowlight +8",
+      "boosts": {
+        "fame": 5,
+        "reputation": 3
+      }
+    },
+    {
+      "id": "panty-snowlight-sequin-boyshort",
+      "title": "Snowlight Sequin Boyshort",
+      "slot": "panty",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "boyshort",
+        "white",
+        "sequin",
+        "light",
+        "winter"
+      ],
+      "addPrompt": [
+        "snow white boyshort panty with tiny iridescent sequin scatter, light sheer tulle edge, opaque center, frosted runway drawer styling"
+      ],
+      "boostLabel": "Snowlight short +8",
+      "boosts": {
+        "fame": 5,
+        "comfort": 3
+      }
+    },
+    {
+      "id": "lingerie-kit-velvet-curtain-angel",
+      "title": "Velvet Curtain Angel Kit",
+      "slot": "outfit",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "lingerie",
+        "full-attire",
+        "velvet",
+        "plum",
+        "rare"
+      ],
+      "addPrompt": [
+        "full lingerie kit: deep plum velvet balconette bra, matching high-waist panty, sheer theatre-curtain capelet, tiny gold wing charm; full-attire rule, this complete kit is the only visible wardrobe"
+      ],
+      "boostLabel": "Curtain kit +10",
+      "boosts": {
+        "fame": 7,
+        "reputation": 3
+      }
+    },
+    {
+      "id": "lingerie-kit-champagne-runway",
+      "title": "Champagne Runway Kit",
+      "slot": "outfit",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "lingerie",
+        "full-attire",
+        "champagne",
+        "satin",
+        "rare"
+      ],
+      "addPrompt": [
+        "full lingerie kit: champagne satin demi bra, matching tanga, pearl garter straps, soft ivory shrug; full-attire rule, this complete kit is the only visible wardrobe"
+      ],
+      "boostLabel": "Runway kit +10",
+      "boosts": {
+        "fame": 6,
+        "love": 4
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-04.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-snowlight-sequin-demi.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-snowlight-sequin-boyshort.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-velvet-curtain-angel.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-champagne-runway.png"
+  ]
+}

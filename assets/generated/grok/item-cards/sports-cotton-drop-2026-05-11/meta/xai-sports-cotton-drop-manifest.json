@@ -1,0 +1,807 @@
+{
+  "generatedAt": "2026-05-11T13:29:12.624Z",
+  "provider": "xai",
+  "model": "grok-imagine-image-quality",
+  "elapsedSeconds": 153,
+  "count": 34,
+  "assets": [
+    {
+      "id": "bra-sport-white-ribbed",
+      "title": "White Ribbed Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "white",
+        "ribbed",
+        "cotton",
+        "jersey"
+      ],
+      "signatureDetails": [
+        "white ribbed cotton sports bra, supportive crop shape, soft jersey texture, clean athletic underwear styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-white-ribbed.png"
+    },
+    {
+      "id": "bra-sport-heather-gray-jersey",
+      "title": "Heather Gray Jersey Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "heather",
+        "gray",
+        "grey",
+        "cotton",
+        "jersey"
+      ],
+      "signatureDetails": [
+        "heather gray t-shirt jersey sports bra, soft cotton texture, supportive crop shape, casual gym styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-heather-gray-jersey.png"
+    },
+    {
+      "id": "bra-sport-black-racerback",
+      "title": "Black Racerback Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "black",
+        "racerback",
+        "cotton",
+        "jersey"
+      ],
+      "signatureDetails": [
+        "black cotton racerback sports bra, clean elastic band, fitted athletic crop, matte jersey texture"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-black-racerback.png"
+    },
+    {
+      "id": "bra-sport-blush-seamless",
+      "title": "Blush Seamless Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "blush",
+        "pink",
+        "seamless",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "blush pink seamless sports bra, smooth soft cotton knit, wide straps, clean studio styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-blush-seamless.png"
+    },
+    {
+      "id": "bra-sport-sage-ribbed",
+      "title": "Sage Ribbed Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "sage",
+        "green",
+        "ribbed",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "sage green ribbed cotton sports bra, soft stretch knit, wide elastic band, yoga studio styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-sage-ribbed.png"
+    },
+    {
+      "id": "bra-sport-sky-varsity",
+      "title": "Sky Varsity Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "sky blue",
+        "blue",
+        "varsity",
+        "stripe"
+      ],
+      "signatureDetails": [
+        "sky blue sports bra with white varsity stripe band, smooth cotton jersey, energetic athletic styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-sky-varsity.png"
+    },
+    {
+      "id": "bra-sport-lilac-yoga",
+      "title": "Lilac Yoga Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "lilac",
+        "lavender",
+        "purple",
+        "yoga"
+      ],
+      "signatureDetails": [
+        "lilac yoga sports bra, soft matte jersey, scoop neckline, gentle supportive studio fit"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-lilac-yoga.png"
+    },
+    {
+      "id": "bra-sport-red-track",
+      "title": "Red Track Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "red",
+        "track",
+        "athletic"
+      ],
+      "signatureDetails": [
+        "red cotton sports bra with white track-stripe elastic, fitted athletic crop, confident gym styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-red-track.png"
+    },
+    {
+      "id": "bra-sport-navy-longline",
+      "title": "Navy Longline Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "navy",
+        "blue",
+        "longline",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "navy longline sports bra, matte cotton jersey, supportive underband, polished activewear styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-navy-longline.png"
+    },
+    {
+      "id": "bra-sport-pink-logo-band",
+      "title": "Pink Logo Band Sports Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "heather-cotton-sport-drop",
+      "setName": "Heather Cotton Sport Drop",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "sports bra",
+        "sport",
+        "pink",
+        "logo band",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "hot pink cotton sports bra with tonal boutique logo elastic band, supportive crop shape, playful gym styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-pink-logo-band.png"
+    },
+    {
+      "id": "bra-strapless-white-smooth",
+      "title": "White Smooth Strapless Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "strapless-soft-basics",
+      "setName": "Strapless Soft Basics",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "strapless",
+        "bandeau",
+        "white",
+        "smooth",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "white smooth strapless bandeau bra, clean seamless cups, soft cotton stretch, no visible straps"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-white-smooth.png"
+    },
+    {
+      "id": "bra-strapless-heather-gray-bandeau",
+      "title": "Heather Gray Bandeau Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "strapless-soft-basics",
+      "setName": "Strapless Soft Basics",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "strapless",
+        "bandeau",
+        "heather",
+        "gray",
+        "grey",
+        "cotton",
+        "jersey"
+      ],
+      "signatureDetails": [
+        "heather gray jersey bandeau bra, strapless soft t-shirt material, smooth elastic top edge"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-heather-gray-bandeau.png"
+    },
+    {
+      "id": "bra-strapless-black-satin",
+      "title": "Black Satin Strapless Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "strapless-soft-basics",
+      "setName": "Strapless Soft Basics",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "strapless",
+        "bandeau",
+        "black",
+        "satin",
+        "date night"
+      ],
+      "signatureDetails": [
+        "black satin strapless bra, smooth bandeau silhouette, subtle glossy shine, clean evening styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-black-satin.png"
+    },
+    {
+      "id": "bra-strapless-blush-ribbed",
+      "title": "Blush Ribbed Bandeau Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "strapless-soft-basics",
+      "setName": "Strapless Soft Basics",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "strapless",
+        "bandeau",
+        "blush",
+        "pink",
+        "ribbed",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "blush pink ribbed cotton bandeau bra, strapless soft knit, smooth upper edge, cute casual styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-blush-ribbed.png"
+    },
+    {
+      "id": "bra-strapless-sky-pinstripe",
+      "title": "Sky Pinstripe Strapless Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "strapless-soft-basics",
+      "setName": "Strapless Soft Basics",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "strapless",
+        "bandeau",
+        "sky blue",
+        "blue",
+        "pinstripe",
+        "stripe"
+      ],
+      "signatureDetails": [
+        "sky blue strapless bandeau bra with tiny white pinstripes, smooth cotton-satin fabric, polished summer styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-sky-pinstripe.png"
+    },
+    {
+      "id": "bra-strapless-lavender-soft",
+      "title": "Lavender Soft Strapless Bra Generated Item Card",
+      "kind": "xai-sports-cotton-drop-bras",
+      "setId": "strapless-soft-basics",
+      "setName": "Strapless Soft Basics",
+      "slot": "bra",
+      "tags": [
+        "bra",
+        "strapless",
+        "bandeau",
+        "lavender",
+        "lilac",
+        "purple",
+        "cotton"
+      ],
+      "signatureDetails": [
+        "lavender soft cotton strapless bra, gentle bandeau shape, smooth jersey texture, pastel closet styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-lavender-soft.png"
+    },
+    {
+      "id": "panty-cotton-thong-white-jersey",
+      "title": "White Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "white",
+        "white"
+      ],
+      "signatureDetails": [
+        "white heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-white-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-cream-jersey",
+      "title": "Cream Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "cream",
+        "cream"
+      ],
+      "signatureDetails": [
+        "cream heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-cream-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-heather-gray-jersey",
+      "title": "Heather Gray Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "heather gray",
+        "heather gray"
+      ],
+      "signatureDetails": [
+        "heather gray heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-heather-gray-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-charcoal-jersey",
+      "title": "Charcoal Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "charcoal",
+        "charcoal"
+      ],
+      "signatureDetails": [
+        "charcoal heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-charcoal-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-black-jersey",
+      "title": "Black Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "black",
+        "black"
+      ],
+      "signatureDetails": [
+        "black heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-black-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-blush-pink-jersey",
+      "title": "Blush Pink Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "blush pink",
+        "blush pink"
+      ],
+      "signatureDetails": [
+        "blush pink heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-blush-pink-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-hot-pink-jersey",
+      "title": "Hot Pink Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "hot pink",
+        "hot pink"
+      ],
+      "signatureDetails": [
+        "hot pink heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-hot-pink-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-red-jersey",
+      "title": "Red Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "red",
+        "red"
+      ],
+      "signatureDetails": [
+        "red heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-red-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-coral-jersey",
+      "title": "Coral Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "coral",
+        "coral"
+      ],
+      "signatureDetails": [
+        "coral heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-coral-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-peach-jersey",
+      "title": "Peach Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "peach",
+        "peach"
+      ],
+      "signatureDetails": [
+        "peach heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-peach-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-butter-yellow-jersey",
+      "title": "Butter Yellow Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "butter yellow",
+        "butter yellow"
+      ],
+      "signatureDetails": [
+        "butter yellow heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-butter-yellow-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-mint-jersey",
+      "title": "Mint Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "mint",
+        "mint"
+      ],
+      "signatureDetails": [
+        "mint heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-mint-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-sage-jersey",
+      "title": "Sage Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "sage",
+        "sage"
+      ],
+      "signatureDetails": [
+        "sage heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-sage-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-sky-blue-jersey",
+      "title": "Sky Blue Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "sky blue",
+        "sky blue"
+      ],
+      "signatureDetails": [
+        "sky blue heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-sky-blue-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-navy-jersey",
+      "title": "Navy Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "navy",
+        "navy"
+      ],
+      "signatureDetails": [
+        "navy heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-navy-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-lavender-jersey",
+      "title": "Lavender Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "lavender",
+        "lavender"
+      ],
+      "signatureDetails": [
+        "lavender heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-lavender-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-purple-jersey",
+      "title": "Purple Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "purple",
+        "purple"
+      ],
+      "signatureDetails": [
+        "purple heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-purple-jersey.png"
+    },
+    {
+      "id": "panty-cotton-thong-cocoa-jersey",
+      "title": "Cocoa Jersey Cotton Thong Generated Item Card",
+      "kind": "xai-sports-cotton-drop-panties",
+      "setId": "heather-cotton-thong-wall",
+      "setName": "Heather Cotton Thong Wall",
+      "slot": "panty",
+      "tags": [
+        "panty",
+        "panties",
+        "thong",
+        "cotton",
+        "jersey",
+        "heather",
+        "cocoa",
+        "cocoa"
+      ],
+      "signatureDetails": [
+        "cocoa heather t-shirt jersey cotton thong, soft matte fabric, narrow back coverage, clean elastic waistband, everyday comfortable thong styling"
+      ],
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/panties/panty-cotton-thong-cocoa-jersey.png"
+    }
+  ]
+}

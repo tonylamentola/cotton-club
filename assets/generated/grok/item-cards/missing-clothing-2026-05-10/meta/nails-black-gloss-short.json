@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:57:16.701Z",
+  "index": 16,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "nails-black-gloss-short",
+    "title": "Black Gloss Short Nails",
+    "slot": "nails",
+    "collection": "Doll Studio Nails",
+    "tags": [
+      "nails",
+      "black",
+      "short",
+      "gloss",
+      "manicure"
+    ],
+    "addPrompt": "short glossy black fingernails, matching black toe polish, clean rounded shape, editorial hand styling",
+    "boostLabel": "Noir clean +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game nail unlock item-card art. Close-up manicure and pedicure styling for Black Gloss Short Nails. Exact nail cue: short glossy black fingernails, matching black toe polish, clean rounded shape, editorial hand styling. Beautiful adult hands posed over a pink-and-white vanity tray; if toes are visible, show matching pedicure neatly at the bottom edge. Realistic nail length, polish color, glossy finish, clean cuticle detail, jewelry-light fashion hand pose. Cotton Club pink silk, tiny polka dots, lace edge, pearl detail, premium collectible mobile-game asset. Tasteful beauty close-up, hands and nails are the focus. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/nails/nails-black-gloss-short.png"
+}

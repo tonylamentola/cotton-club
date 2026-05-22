@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:26:22.967Z",
+  "index": 35,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "top-black-halter-knit",
+    "title": "Black Knit Halter Top",
+    "slot": "outfit",
+    "collection": "Everyday America Tops",
+    "tags": [
+      "halter",
+      "black",
+      "knit",
+      "date night",
+      "summer"
+    ],
+    "addPrompt": "black knit halter top, clean neckline, fitted torso, grown-up night-out styling over bra",
+    "boostLabel": "Halter +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Black Knit Halter Top collectible for the outfit slot. Exact design cue: black knit halter top, clean neckline, fitted torso, grown-up night-out styling over bra. Collection mood: Everyday America Tops. Tags: halter, black, knit, date night, summer. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/top-black-halter-knit.png"
+}

@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:33:37.710Z",
+  "index": 145,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "panty-baby-pink-hipster",
+    "title": "Baby Pink Hipster",
+    "slot": "panty",
+    "collection": "Pastel Panty Pack",
+    "tags": [
+      "panty",
+      "panties",
+      "pink",
+      "pastel",
+      "hipster",
+      "cotton"
+    ],
+    "addPrompt": "baby pink cotton hipster panty, smooth waistband, tiny tonal bow, clean soft everyday style",
+    "boostLabel": "Baby pink +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only adult panty or swim-bottom style product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Baby Pink Hipster collectible for the panty slot. Exact design cue: baby pink cotton hipster panty, smooth waistband, tiny tonal bow, clean soft everyday style. Collection mood: Pastel Panty Pack. Tags: panty, panties, pink, pastel, hipster, cotton. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/panty/panty-baby-pink-hipster.png"
+}

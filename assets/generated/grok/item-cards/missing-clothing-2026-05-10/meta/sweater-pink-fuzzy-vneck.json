@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:26:39.504Z",
+  "index": 39,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sweater-pink-fuzzy-vneck",
+    "title": "Pink Fuzzy V-Neck Sweater",
+    "slot": "outfit",
+    "collection": "Everyday America Sweaters",
+    "tags": [
+      "sweater",
+      "pink",
+      "fuzzy",
+      "winter",
+      "cozy"
+    ],
+    "addPrompt": "pink fuzzy v-neck sweater, plush texture, slightly oversized sleeves, cozy soft styling",
+    "boostLabel": "Fuzzy +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Pink Fuzzy V-Neck Sweater collectible for the outfit slot. Exact design cue: pink fuzzy v-neck sweater, plush texture, slightly oversized sleeves, cozy soft styling. Collection mood: Everyday America Sweaters. Tags: sweater, pink, fuzzy, winter, cozy. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/sweater-pink-fuzzy-vneck.png"
+}

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:05:59.501Z",
+  "index": 37,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "rose-cameo-brooch",
+    "title": "Rose Cameo Brooch",
+    "slot": "accessory",
+    "group": "accessories",
+    "cut": "brooch",
+    "pattern": "rose pink oval cameo brooch with gold rim",
+    "detail": "raised cameo portrait silhouette, antique pin clasp, glossy enamel",
+    "backdrop": "rose lace doily, old photograph, jewelry case"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage fashion accessory product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Rose Cameo Brooch accessory-slot collectible. Silhouette/type: brooch, clean full product flat-lay view. Material/pattern: rose pink oval cameo brooch with gold rim. Details: raised cameo portrait silhouette, antique pin clasp, glossy enamel. Vintage styling world: rose lace doily, old photograph, jewelry case. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-rose-cameo-brooch-card.png"
+}

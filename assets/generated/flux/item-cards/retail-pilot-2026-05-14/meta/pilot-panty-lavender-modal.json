@@ -1,0 +1,32 @@
+{
+  "id": "pilot-panty-lavender-modal",
+  "name": "Lavender Modal Hipster",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-lavender-modal",
+    "palette-lavender",
+    "palette-purple",
+    "fabric-modal",
+    "fabric-smooth",
+    "vibe-soft",
+    "vibe-lounge",
+    "occasion-lounge",
+    "cut-hipster"
+  ],
+  "addPrompt": [
+    "lavender modal hipster panty, soft waistband, moderate comfortable coverage"
+  ],
+  "boostLabel": "Lavender Modal +5",
+  "boosts": {
+    "comfort": 5,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Lavender Modal Hipster\". Exact design: lavender modal hipster panty, soft waistband, moderate comfortable coverage. Match metadata to express visually: panty, panties, set-lavender-modal, palette-lavender, palette-purple, fabric-modal, fabric-smooth, vibe-soft, vibe-lounge, occasion-lounge, cut-hipster. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "w0ppmz55bdrmr0cy4k59g2r66w",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-lavender-modal.png"
+}

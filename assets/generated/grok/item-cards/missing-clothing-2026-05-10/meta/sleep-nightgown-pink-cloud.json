@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:57:56.531Z",
+  "index": 26,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sleep-nightgown-pink-cloud",
+    "title": "Pink Cloud Nightgown",
+    "slot": "outfit",
+    "collection": "Pajama Drawer",
+    "tags": [
+      "pajama",
+      "sleepwear",
+      "nightgown",
+      "pink",
+      "cloud",
+      "dress"
+    ],
+    "addPrompt": "soft pink cotton nightgown with tiny white clouds, short sleeves, loose sleep dress silhouette",
+    "boostLabel": "Cloud night +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Pink Cloud Nightgown collectible for the outfit slot. Exact design cue: soft pink cotton nightgown with tiny white clouds, short sleeves, loose sleep dress silhouette. Collection mood: Pajama Drawer. Tags: pajama, sleepwear, nightgown, pink, cloud, dress. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/sleep-nightgown-pink-cloud.png"
+}

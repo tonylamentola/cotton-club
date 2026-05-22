@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:33:18.786Z",
+  "index": 140,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "panty-lavender-pinstripe-cheeky",
+    "title": "Lavender Pinstripe Cheeky",
+    "slot": "panty",
+    "collection": "Pinstripe Pastel Panty Pack",
+    "tags": [
+      "panty",
+      "panties",
+      "lavender",
+      "pinstripe",
+      "cheeky",
+      "pastel"
+    ],
+    "addPrompt": "lavender cheeky panty with very thin white pinstripes, soft lace edge, smooth cotton-modal fabric",
+    "boostLabel": "Lavender stripe +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only adult panty or swim-bottom style product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Lavender Pinstripe Cheeky collectible for the panty slot. Exact design cue: lavender cheeky panty with very thin white pinstripes, soft lace edge, smooth cotton-modal fabric. Collection mood: Pinstripe Pastel Panty Pack. Tags: panty, panties, lavender, pinstripe, cheeky, pastel. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/panty/panty-lavender-pinstripe-cheeky.png"
+}

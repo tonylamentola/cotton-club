@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:27:11.484Z",
+  "index": 47,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "cardigan-brown-grandpa",
+    "title": "Brown Grandpa Cardigan",
+    "slot": "outfit",
+    "collection": "Everyday America Sweaters",
+    "tags": [
+      "cardigan",
+      "brown",
+      "fall",
+      "cozy",
+      "casual"
+    ],
+    "addPrompt": "oversized brown grandpa cardigan buttoned over a white tank, chunky knit, cozy bookstore styling",
+    "boostLabel": "Bookstore +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Brown Grandpa Cardigan collectible for the outfit slot. Exact design cue: oversized brown grandpa cardigan buttoned over a white tank, chunky knit, cozy bookstore styling. Collection mood: Everyday America Sweaters. Tags: cardigan, brown, fall, cozy, casual. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/cardigan-brown-grandpa.png"
+}

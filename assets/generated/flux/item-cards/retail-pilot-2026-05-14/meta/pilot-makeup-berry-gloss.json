@@ -1,0 +1,25 @@
+{
+  "id": "pilot-makeup-berry-gloss",
+  "name": "Berry Gloss Glam",
+  "slot": "makeup",
+  "collection": "Retail Pilot Beauty",
+  "tags": [
+    "pilot-100",
+    "makeup",
+    "palette-berry",
+    "vibe-romantic",
+    "occasion-date"
+  ],
+  "addPrompt": [
+    "berry lip gloss makeup, soft rose blush, subtle mauve shimmer eyes, polished date-night glow"
+  ],
+  "boostLabel": "Berry +5",
+  "boosts": {
+    "reputation": 3,
+    "fame": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only makeup look product card for \"Berry Gloss Glam\". Exact design: berry lip gloss makeup, soft rose blush, subtle mauve shimmer eyes, polished date-night glow. Match metadata to express visually: makeup, palette-berry, vibe-romantic, occasion-date. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "b0tj364j9drmt0cy4kdawa4tg8",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/beauty/pilot-makeup-berry-gloss.png"
+}

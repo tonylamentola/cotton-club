@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:26:37.106Z",
+  "index": 3,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "bras",
+    "slug": "rose-satin-plunge",
+    "title": "Rose Satin Plunge Bra",
+    "slot": "bra",
+    "cut": "plunge",
+    "pattern": "rose pink liquid satin",
+    "detail": "deep plunge neckline, rose-gold ring detail, glossy shine",
+    "backdrop": "rose satin bed with jewelry glints"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Rose Satin Plunge Bra bra-slot collectible. Silhouette/type: plunge, clean full product flat-lay view. Material/pattern: rose pink liquid satin. Details: deep plunge neckline, rose-gold ring detail, glossy shine. Background world: rose satin bed with jewelry glints. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-rose-satin-plunge-card.png"
+}

@@ -1,0 +1,9 @@
+{
+  "createdAt": "2026-05-13T02:11:11.973Z",
+  "provider": "replicate",
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Adult fictional Cotton Club fashion model, age 24, tasteful non-explicit boutique catalog try-on. Full body vertical portrait in a bright pastel dressing room. She wears a heather gray cropped sweatshirt lifted just enough to show a coordinated heather gray sports bra waistband detail, light wash high-waist straight jeans, white low-top sneakers, small gold hoop earrings, soft pink claw clip, natural makeup. Fashion editorial, clean Instagram daylight, face fully visible, head to toe in frame, realistic fabric texture, no nudity, no explicit pose, no minors, no text, no watermark.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/comparisons/flux-schnell-trial-2026-05-13/flux-schnell-clean-fashion-trial.webp",
+  "predictionId": "st18kahfy5rmy0cy3wd92zxftw",
+  "status": "succeeded"
+}

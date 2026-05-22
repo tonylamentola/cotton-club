@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-navy-sport",
+  "name": "Navy Sport Racerback Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-navy-sport",
+    "palette-navy",
+    "palette-blue",
+    "fabric-jersey",
+    "fabric-performance",
+    "vibe-athletic",
+    "occasion-gym",
+    "cut-racerback-bra"
+  ],
+  "addPrompt": [
+    "navy racerback sports bra, matte performance jersey, supportive crop band"
+  ],
+  "boostLabel": "Navy Sport +5",
+  "boosts": {
+    "comfort": 5,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Navy Sport Racerback Bra\". Exact design: navy racerback sports bra, matte performance jersey, supportive crop band. Match metadata to express visually: bra, set-navy-sport, palette-navy, palette-blue, fabric-jersey, fabric-performance, vibe-athletic, occasion-gym, cut-racerback-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "45ec3gj991rmw0cy4k4vpsp3bc",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-navy-sport.png"
+}

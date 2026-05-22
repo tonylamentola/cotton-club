@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-05-08T07:06:57.109Z",
+  "index": 21,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "silver-moon-mesh-tanga",
+    "title": "Silver Moon Mesh Tanga",
+    "cut": "tanga",
+    "pattern": "silver-gray mesh with tiny crescent moons",
+    "detail": "silver satin binding, tiny moon charm, sheer shimmer",
+    "backdrop": "moonlit gray silk with star pins and pearl dust"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only lingerie fashion product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Silver Moon Mesh Tanga panty-slot collectible. Silhouette: tanga underwear collectible, clear garment cut, clean product flat-lay view. Fabric pattern and material: silver-gray mesh with tiny crescent moons. Details: silver satin binding, tiny moon charm, sheer shimmer. Bows must be tiny and refined when present, never oversized. Background world: moonlit gray silk with star pins and pearl dust. Make the background classy, silky, thematic, premium, and built around the garment. Realistic fabric texture, strong material fidelity, centered full garment, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/panty-drop-50/xai-drop50-silver-moon-mesh-tanga-card.png"
+}

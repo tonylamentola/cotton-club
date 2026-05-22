@@ -1,0 +1,27 @@
+{
+  "id": "pilot-pants-white-tennis-skirt",
+  "name": "White Tennis Skirt",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "skirt",
+    "tennis skirt",
+    "palette-white",
+    "fabric-pleated",
+    "vibe-athletic",
+    "occasion-summer"
+  ],
+  "addPrompt": [
+    "white pleated tennis skirt, high waist, built-in short lining, crisp sporty styling"
+  ],
+  "boostLabel": "Tennis +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"White Tennis Skirt\". Exact design: white pleated tennis skirt, high waist, built-in short lining, crisp sporty styling. Match metadata to express visually: skirt, tennis skirt, palette-white, fabric-pleated, vibe-athletic, occasion-summer. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "btsbjkj6pdrmy0cy4karpp3qk4",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-white-tennis-skirt.png"
+}

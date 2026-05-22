@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.176Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "rose-ribbon-v-cut",
+    "title": "Rose Ribbon V-Cut",
+    "set": "Rose Ribbon",
+    "cut": "V-cut",
+    "pattern": "soft rose pink satin with tiny ribbon icons",
+    "detail": "sharp V waistline, thin rose lace, one tiny center bow",
+    "backdrop": "pink ribbon vanity on glossy satin"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Rose Ribbon V-Cut panty-slot collectible. Cut: V-cut, clearly distinct silhouette, clean front product view. Fabric pattern: soft rose pink satin with tiny ribbon icons. Details: sharp V waistline, thin rose lace, one tiny center bow. Bows must be tiny, subtle, and refined; never oversized. Background: pink ribbon vanity on glossy satin, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-rose-ribbon-v-cut-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-rose-ribbon-v-cut-card.webp"
+}

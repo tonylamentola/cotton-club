@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:28:13.669Z",
+  "index": 25,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "bras",
+    "slug": "orange-marigold-softcup",
+    "title": "Orange Marigold Softcup Bra",
+    "slot": "bra",
+    "cut": "soft cup",
+    "pattern": "orange satin with tiny marigold floral print",
+    "detail": "yellow lace trim, soft cup cut, sunny shine",
+    "backdrop": "orange marigold silk garden tray"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only bra product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Orange Marigold Softcup Bra bra-slot collectible. Silhouette/type: soft cup, clean full product flat-lay view. Material/pattern: orange satin with tiny marigold floral print. Details: yellow lace trim, soft cup cut, sunny shine. Background world: orange marigold silk garden tray. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-orange-marigold-softcup-card.png"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "pilot-shoes-red-high-tops",
+  "name": "Red Canvas High-Tops",
+  "slot": "shoes",
+  "collection": "Retail Pilot Shoes",
+  "tags": [
+    "pilot-100",
+    "sneakers",
+    "high tops",
+    "palette-red",
+    "vibe-casual",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "red canvas high-top sneakers, white rubber toe cap, casual streetwear laces"
+  ],
+  "boostLabel": "High tops +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Red Canvas High-Tops\". Exact design: red canvas high-top sneakers, white rubber toe cap, casual streetwear laces. Match metadata to express visually: sneakers, high tops, palette-red, vibe-casual, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "hpgzjebh09rmr0cy4kbb2fy9e0",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/shoes/pilot-shoes-red-high-tops.png"
+}

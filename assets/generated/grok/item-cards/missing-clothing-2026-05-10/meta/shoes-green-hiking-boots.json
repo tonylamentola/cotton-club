@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:31:47.265Z",
+  "index": 117,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "shoes-green-hiking-boots",
+    "title": "Green Hiking Boots",
+    "slot": "shoes",
+    "collection": "Everyday America Shoes",
+    "tags": [
+      "shoes",
+      "boots",
+      "green",
+      "hiking",
+      "outdoors"
+    ],
+    "addPrompt": "olive green hiking boots, rugged sole, outdoorsy casual styling, visible on feet",
+    "boostLabel": "Trail +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women shoes or footwear product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Green Hiking Boots collectible for the shoes slot. Exact design cue: olive green hiking boots, rugged sole, outdoorsy casual styling, visible on feet. Collection mood: Everyday America Shoes. Tags: shoes, boots, green, hiking, outdoors. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/shoes/shoes-green-hiking-boots.png"
+}

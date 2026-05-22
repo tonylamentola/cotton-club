@@ -1,0 +1,2219 @@
+{
+  "generatedAt": "2026-05-08T07:35:52.317Z",
+  "provider": "xAI",
+  "model": "grok-imagine-image-quality",
+  "elapsedSeconds": 567,
+  "count": 130,
+  "assets": [
+    {
+      "id": "xai-expansion-ivory-balconette-lace-card",
+      "title": "Ivory Balconette Lace Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "ivory-balconette-lace-bra",
+      "setName": "Ivory Balconette Lace Bra",
+      "slot": "bra",
+      "cut": "balconette",
+      "pattern": "ivory floral lace over soft satin cups",
+      "signatureDetails": [
+        "scalloped lace edge, tiny pearl center, structured lift"
+      ],
+      "backgroundWorld": "ivory silk vanity with pearls and lace ribbon",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-ivory-balconette-lace-card.png"
+    },
+    {
+      "id": "xai-expansion-black-mesh-demi-card",
+      "title": "Black Mesh Demi Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "black-mesh-demi-bra",
+      "setName": "Black Mesh Demi Bra",
+      "slot": "bra",
+      "cut": "demi",
+      "pattern": "black sheer mesh with satin cup panels",
+      "signatureDetails": [
+        "thin black piping, subtle transparency, clean boutique edge"
+      ],
+      "backgroundWorld": "black silk tray with chrome clips and smoky perfume",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-black-mesh-demi-card.png"
+    },
+    {
+      "id": "xai-expansion-rose-satin-plunge-card",
+      "title": "Rose Satin Plunge Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "rose-satin-plunge-bra",
+      "setName": "Rose Satin Plunge Bra",
+      "slot": "bra",
+      "cut": "plunge",
+      "pattern": "rose pink liquid satin",
+      "signatureDetails": [
+        "deep plunge neckline, rose-gold ring detail, glossy shine"
+      ],
+      "backgroundWorld": "rose satin bed with jewelry glints",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-rose-satin-plunge-card.png"
+    },
+    {
+      "id": "xai-expansion-mint-soft-bralette-card",
+      "title": "Mint Soft Bralette Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "mint-soft-bralette",
+      "setName": "Mint Soft Bralette",
+      "slot": "bra",
+      "cut": "bralette",
+      "pattern": "mint ribbed modal cotton",
+      "signatureDetails": [
+        "wireless comfort, white picot elastic, tiny mint bow"
+      ],
+      "backgroundWorld": "mint drawer with white ribbons and pearl buttons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-mint-soft-bralette-card.png"
+    },
+    {
+      "id": "xai-expansion-scarlet-corset-longline-card",
+      "title": "Scarlet Corset Longline Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "scarlet-corset-longline-bra",
+      "setName": "Scarlet Corset Longline Bra",
+      "slot": "bra",
+      "cut": "longline",
+      "pattern": "scarlet satin with corset seam lines",
+      "signatureDetails": [
+        "front lace-up motif, black lace trim, dramatic structure"
+      ],
+      "backgroundWorld": "scarlet velvet corset atelier",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-scarlet-corset-longline-card.png"
+    },
+    {
+      "id": "xai-expansion-lavender-triangle-lace-card",
+      "title": "Lavender Triangle Lace Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "lavender-triangle-lace-bra",
+      "setName": "Lavender Triangle Lace Bra",
+      "slot": "bra",
+      "cut": "triangle",
+      "pattern": "lavender lace triangle cups",
+      "signatureDetails": [
+        "thin satin straps, tiny lavender bow, airy dainty look"
+      ],
+      "backgroundWorld": "lavender silk with pressed flowers",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-lavender-triangle-lace-card.png"
+    },
+    {
+      "id": "xai-expansion-champagne-pearl-demi-card",
+      "title": "Champagne Pearl Demi Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "champagne-pearl-demi-bra",
+      "setName": "Champagne Pearl Demi Bra",
+      "slot": "bra",
+      "cut": "demi",
+      "pattern": "champagne satin with pearl-dot shimmer",
+      "signatureDetails": [
+        "pearl trim, warm glow, refined cup shape"
+      ],
+      "backgroundWorld": "champagne vanity tray with pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-champagne-pearl-demi-card.png"
+    },
+    {
+      "id": "xai-expansion-emerald-sports-luxe-card",
+      "title": "Emerald Luxe Sports Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "emerald-luxe-sports-bra",
+      "setName": "Emerald Luxe Sports Bra",
+      "slot": "bra",
+      "cut": "sports bra",
+      "pattern": "emerald performance fabric with satin sheen",
+      "signatureDetails": [
+        "gold piping, racerback-inspired front, sleek support"
+      ],
+      "backgroundWorld": "emerald gym-boutique silk mat",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-emerald-sports-luxe-card.png"
+    },
+    {
+      "id": "xai-expansion-white-eyelet-cotton-card",
+      "title": "White Eyelet Cotton Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "white-eyelet-cotton-bra",
+      "setName": "White Eyelet Cotton Bra",
+      "slot": "bra",
+      "cut": "soft cup",
+      "pattern": "white eyelet cotton with tiny heart holes",
+      "signatureDetails": [
+        "soft cup shape, scalloped cotton edge, innocent texture"
+      ],
+      "backgroundWorld": "white cotton drawer with eyelet lace",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-white-eyelet-cotton-card.png"
+    },
+    {
+      "id": "xai-expansion-plum-velvet-bustier-card",
+      "title": "Plum Velvet Bustier Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "plum-velvet-bustier-bra",
+      "setName": "Plum Velvet Bustier Bra",
+      "slot": "bra",
+      "cut": "bustier",
+      "pattern": "deep plum crushed velvet",
+      "signatureDetails": [
+        "black satin boning lines, tiny amethyst charm, plush texture"
+      ],
+      "backgroundWorld": "plum velvet jewelry box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-plum-velvet-bustier-card.png"
+    },
+    {
+      "id": "xai-expansion-aqua-sheer-balconette-card",
+      "title": "Aqua Sheer Balconette Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "aqua-sheer-balconette-bra",
+      "setName": "Aqua Sheer Balconette Bra",
+      "slot": "bra",
+      "cut": "balconette",
+      "pattern": "aqua sheer mesh with satin binding",
+      "signatureDetails": [
+        "clear crystal center, airy transparency, clean lift"
+      ],
+      "backgroundWorld": "aqua glass vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-aqua-sheer-balconette-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-heart-demi-card",
+      "title": "Pink Heart Demi Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "pink-heart-demi-bra",
+      "setName": "Pink Heart Demi Bra",
+      "slot": "bra",
+      "cut": "demi",
+      "pattern": "baby pink satin with tiny red heart print",
+      "signatureDetails": [
+        "red picot trim, tiny red bow, glossy valentine finish"
+      ],
+      "backgroundWorld": "pink valentine silk with heart pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-pink-heart-demi-card.png"
+    },
+    {
+      "id": "xai-expansion-midnight-star-bralette-card",
+      "title": "Midnight Star Bralette Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "midnight-star-bralette",
+      "setName": "Midnight Star Bralette",
+      "slot": "bra",
+      "cut": "bralette",
+      "pattern": "midnight blue mesh with tiny silver stars",
+      "signatureDetails": [
+        "silver elastic, tiny moon charm, night shimmer"
+      ],
+      "backgroundWorld": "midnight silk with star pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-midnight-star-bralette-card.png"
+    },
+    {
+      "id": "xai-expansion-leopard-lace-plunge-card",
+      "title": "Leopard Lace Plunge Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "leopard-lace-plunge-bra",
+      "setName": "Leopard Lace Plunge Bra",
+      "slot": "bra",
+      "cut": "plunge",
+      "pattern": "pink leopard satin with black lace overlay",
+      "signatureDetails": [
+        "black lace straps, tiny black bow, wild glossy look"
+      ],
+      "backgroundWorld": "pink leopard silk and black ribbon",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-leopard-lace-plunge-card.png"
+    },
+    {
+      "id": "xai-expansion-buttercream-ribbed-cami-card",
+      "title": "Buttercream Ribbed Cami Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "buttercream-ribbed-cami-bra",
+      "setName": "Buttercream Ribbed Cami Bra",
+      "slot": "bra",
+      "cut": "cami bra",
+      "pattern": "buttercream ribbed knit",
+      "signatureDetails": [
+        "soft square neckline, cream piping, cozy opacity"
+      ],
+      "backgroundWorld": "buttercream sweater drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-buttercream-ribbed-cami-card.png"
+    },
+    {
+      "id": "xai-expansion-ruby-cage-balconette-card",
+      "title": "Ruby Cage Balconette Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "ruby-cage-balconette-bra",
+      "setName": "Ruby Cage Balconette Bra",
+      "slot": "bra",
+      "cut": "cage balconette",
+      "pattern": "ruby lace and satin paneling",
+      "signatureDetails": [
+        "decorative cage straps, gold ring center, dramatic shine"
+      ],
+      "backgroundWorld": "ruby velvet stage with gold chains",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-ruby-cage-balconette-card.png"
+    },
+    {
+      "id": "xai-expansion-blue-cloud-triangle-card",
+      "title": "Blue Cloud Triangle Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "blue-cloud-triangle-bra",
+      "setName": "Blue Cloud Triangle Bra",
+      "slot": "bra",
+      "cut": "triangle",
+      "pattern": "powder blue satin with tiny white cloud icons",
+      "signatureDetails": [
+        "white lace trim, tiny cloud charm, soft glossy finish"
+      ],
+      "backgroundWorld": "sky-blue silk pillow world",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-blue-cloud-triangle-card.png"
+    },
+    {
+      "id": "xai-expansion-black-satin-minimal-card",
+      "title": "Black Satin Minimal Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "black-satin-minimal-bra",
+      "setName": "Black Satin Minimal Bra",
+      "slot": "bra",
+      "cut": "minimal bra",
+      "pattern": "plain black liquid satin",
+      "signatureDetails": [
+        "no bow, razor-thin piping, sleek clean shine"
+      ],
+      "backgroundWorld": "minimal black silk and chrome",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-black-satin-minimal-card.png"
+    },
+    {
+      "id": "xai-expansion-teal-peacock-longline-card",
+      "title": "Teal Peacock Longline Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "teal-peacock-longline-bra",
+      "setName": "Teal Peacock Longline Bra",
+      "slot": "bra",
+      "cut": "longline",
+      "pattern": "teal satin with tiny peacock feather motifs",
+      "signatureDetails": [
+        "gold piping, longline band, jewel-tone shine"
+      ],
+      "backgroundWorld": "teal silk peacock vanity",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-teal-peacock-longline-card.png"
+    },
+    {
+      "id": "xai-expansion-vanilla-red-piping-card",
+      "title": "Vanilla Red Piping Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "vanilla-red-piping-bra",
+      "setName": "Vanilla Red Piping Bra",
+      "slot": "bra",
+      "cut": "demi",
+      "pattern": "vanilla satin with clean red piping",
+      "signatureDetails": [
+        "tiny red bow, crisp contrast trim, glossy finish"
+      ],
+      "backgroundWorld": "vanilla silk drawer with red ribbons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-vanilla-red-piping-card.png"
+    },
+    {
+      "id": "xai-expansion-coconut-lace-bralette-card",
+      "title": "Coconut Lace Bralette Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "coconut-lace-bralette",
+      "setName": "Coconut Lace Bralette",
+      "slot": "bra",
+      "cut": "bralette",
+      "pattern": "coconut white lace with soft lining",
+      "signatureDetails": [
+        "scalloped lace band, tiny shell charm, beachy dainty look"
+      ],
+      "backgroundWorld": "white resort silk with shells",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-coconut-lace-bralette-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-foil-triangle-card",
+      "title": "Gold Foil Triangle Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "gold-foil-triangle-bra",
+      "setName": "Gold Foil Triangle Bra",
+      "slot": "bra",
+      "cut": "triangle",
+      "pattern": "cream satin with scattered gold foil flecks",
+      "signatureDetails": [
+        "gold elastic, tiny gold center charm, shiny luxe finish"
+      ],
+      "backgroundWorld": "cream silk treasure tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-gold-foil-triangle-card.png"
+    },
+    {
+      "id": "xai-expansion-raspberry-mesh-demi-card",
+      "title": "Raspberry Mesh Demi Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "raspberry-mesh-demi-bra",
+      "setName": "Raspberry Mesh Demi Bra",
+      "slot": "bra",
+      "cut": "demi",
+      "pattern": "raspberry mesh over satin cups",
+      "signatureDetails": [
+        "tonal lace trim, semi-sheer glam texture"
+      ],
+      "backgroundWorld": "raspberry silk with crystal candy beads",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-raspberry-mesh-demi-card.png"
+    },
+    {
+      "id": "xai-expansion-ice-blue-lace-longline-card",
+      "title": "Ice Blue Lace Longline Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "ice-blue-lace-longline-bra",
+      "setName": "Ice Blue Lace Longline Bra",
+      "slot": "bra",
+      "cut": "longline",
+      "pattern": "ice blue lace over pale satin",
+      "signatureDetails": [
+        "white satin band, scalloped lace, frosted softness"
+      ],
+      "backgroundWorld": "ice-blue vanity with silver comb",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-ice-blue-lace-longline-card.png"
+    },
+    {
+      "id": "xai-expansion-orange-marigold-softcup-card",
+      "title": "Orange Marigold Softcup Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "orange-marigold-softcup-bra",
+      "setName": "Orange Marigold Softcup Bra",
+      "slot": "bra",
+      "cut": "soft cup",
+      "pattern": "orange satin with tiny marigold floral print",
+      "signatureDetails": [
+        "yellow lace trim, soft cup cut, sunny shine"
+      ],
+      "backgroundWorld": "orange marigold silk garden tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-orange-marigold-softcup-card.png"
+    },
+    {
+      "id": "xai-expansion-violet-star-mesh-card",
+      "title": "Violet Star Mesh Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "violet-star-mesh-bra",
+      "setName": "Violet Star Mesh Bra",
+      "slot": "bra",
+      "cut": "mesh bra",
+      "pattern": "violet mesh with tiny silver stars",
+      "signatureDetails": [
+        "silver straps, moonlit shimmer, airy cut"
+      ],
+      "backgroundWorld": "violet night silk and glitter dust",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-violet-star-mesh-card.png"
+    },
+    {
+      "id": "xai-expansion-denim-blue-cotton-card",
+      "title": "Denim Blue Cotton Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "denim-blue-cotton-bra",
+      "setName": "Denim Blue Cotton Bra",
+      "slot": "bra",
+      "cut": "cotton bra",
+      "pattern": "soft denim-blue cotton with tiny stitch dashes",
+      "signatureDetails": [
+        "white elastic piping, casual matte fabric"
+      ],
+      "backgroundWorld": "denim-blue drawer with silver snaps",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-denim-blue-cotton-card.png"
+    },
+    {
+      "id": "xai-expansion-opal-sheer-plunge-card",
+      "title": "Opal Sheer Plunge Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "opal-sheer-plunge-bra",
+      "setName": "Opal Sheer Plunge Bra",
+      "slot": "bra",
+      "cut": "plunge",
+      "pattern": "opal sheer mesh with iridescent satin panels",
+      "signatureDetails": [
+        "opal piping, translucent shimmer, clean plunge cut"
+      ],
+      "backgroundWorld": "opal silk fantasy tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-opal-sheer-plunge-card.png"
+    },
+    {
+      "id": "xai-expansion-hot-pink-rhinestone-card",
+      "title": "Hot Pink Rhinestone Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "hot-pink-rhinestone-bra",
+      "setName": "Hot Pink Rhinestone Bra",
+      "slot": "bra",
+      "cut": "push-up bra",
+      "pattern": "hot pink satin with tiny rhinestone scatter",
+      "signatureDetails": [
+        "sparkle trim, glossy glamorous finish"
+      ],
+      "backgroundWorld": "hot pink velvet with rhinestone confetti",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-hot-pink-rhinestone-card.png"
+    },
+    {
+      "id": "xai-expansion-over-the-top-valentine-card",
+      "title": "Over The Top Valentine Bra Item Card",
+      "kind": "xai-closet-expansion-bras-item-card",
+      "setId": "over-the-top-valentine-bra",
+      "setName": "Over The Top Valentine Bra",
+      "slot": "bra",
+      "cut": "plunge bra",
+      "pattern": "red and pink satin with tiny heart jewel print",
+      "signatureDetails": [
+        "pink lace trim, rhinestone heart center, dramatic valentine look"
+      ],
+      "backgroundWorld": "valentine silk stage with glossy ribbons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/bras/xai-expansion-over-the-top-valentine-card.png"
+    },
+    {
+      "id": "xai-expansion-white-ankle-ruffle-socks-card",
+      "title": "White Ankle Ruffle Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "white-ankle-ruffle-socks",
+      "setName": "White Ankle Ruffle Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "white cotton with tiny ruffled lace cuff",
+      "signatureDetails": [
+        "soft opaque knit, pink bow accent"
+      ],
+      "backgroundWorld": "white sock drawer with lace trim",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-white-ankle-ruffle-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-heart-crew-socks-card",
+      "title": "Pink Heart Crew Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "pink-heart-crew-socks",
+      "setName": "Pink Heart Crew Socks",
+      "slot": "hosiery",
+      "cut": "crew socks",
+      "pattern": "baby pink cotton with red heart dots",
+      "signatureDetails": [
+        "ribbed cuff, white toe cap, cozy opaque knit"
+      ],
+      "backgroundWorld": "pink valentine sock tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-pink-heart-crew-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-black-sheer-thigh-highs-card",
+      "title": "Black Sheer Thigh Highs Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-sheer-thigh-highs",
+      "setName": "Black Sheer Thigh Highs",
+      "slot": "hosiery",
+      "cut": "thigh-high stockings",
+      "pattern": "black sheer nylon",
+      "signatureDetails": [
+        "lace stay-up band, 20 denier transparency, silky shine"
+      ],
+      "backgroundWorld": "black silk hosiery box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-sheer-thigh-highs-card.png"
+    },
+    {
+      "id": "xai-expansion-ivory-lace-thigh-highs-card",
+      "title": "Ivory Lace Thigh Highs Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "ivory-lace-thigh-highs",
+      "setName": "Ivory Lace Thigh Highs",
+      "slot": "hosiery",
+      "cut": "thigh-high stockings",
+      "pattern": "ivory sheer nylon",
+      "signatureDetails": [
+        "wide floral lace band, soft bridal shine"
+      ],
+      "backgroundWorld": "ivory vanity with pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-ivory-lace-thigh-highs-card.png"
+    },
+    {
+      "id": "xai-expansion-red-backseam-pantyhose-card",
+      "title": "Red Backseam Pantyhose Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "red-backseam-pantyhose",
+      "setName": "Red Backseam Pantyhose",
+      "slot": "hosiery",
+      "cut": "pantyhose",
+      "pattern": "nude sheer pantyhose with red back seam",
+      "signatureDetails": [
+        "reinforced toe, subtle glossy 15 denier"
+      ],
+      "backgroundWorld": "red ribbon hosiery packaging",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-red-backseam-pantyhose-card.png"
+    },
+    {
+      "id": "xai-expansion-polka-dot-tights-card",
+      "title": "Polka Dot Sheer Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "polka-dot-sheer-tights",
+      "setName": "Polka Dot Sheer Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "black sheer tights with tiny black polka dots",
+      "signatureDetails": [
+        "soft waistband, dainty dot pattern"
+      ],
+      "backgroundWorld": "black dotted silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-polka-dot-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-fishnet-stockings-card",
+      "title": "Classic Fishnet Stockings Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "classic-fishnet-stockings",
+      "setName": "Classic Fishnet Stockings",
+      "slot": "hosiery",
+      "cut": "stockings",
+      "pattern": "black diamond fishnet pattern",
+      "signatureDetails": [
+        "wide black elastic band, open net texture"
+      ],
+      "backgroundWorld": "black club-light silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-fishnet-stockings-card.png"
+    },
+    {
+      "id": "xai-expansion-white-knee-socks-blue-bow-card",
+      "title": "White Knee Socks Blue Bow Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "white-knee-socks-blue-bow",
+      "setName": "White Knee Socks Blue Bow",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "white opaque cotton knee socks",
+      "signatureDetails": [
+        "blue satin bow at cuff, ribbed texture"
+      ],
+      "backgroundWorld": "blue school-prep silk drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-white-knee-socks-blue-bow-card.png"
+    },
+    {
+      "id": "xai-expansion-lavender-sheer-tights-card",
+      "title": "Lavender Sheer Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "lavender-sheer-tights",
+      "setName": "Lavender Sheer Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "lavender sheer nylon",
+      "signatureDetails": [
+        "soft purple waistband, glossy 20 denier finish"
+      ],
+      "backgroundWorld": "lavender silk with flower pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-lavender-sheer-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-mint-cable-knit-socks-card",
+      "title": "Mint Cable Knit Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "mint-cable-knit-socks",
+      "setName": "Mint Cable Knit Socks",
+      "slot": "hosiery",
+      "cut": "cozy socks",
+      "pattern": "mint cable-knit cotton socks",
+      "signatureDetails": [
+        "crew height, plush opaque texture"
+      ],
+      "backgroundWorld": "mint sweater drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-mint-cable-knit-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-glitter-anklets-card",
+      "title": "Gold Glitter Anklet Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "gold-glitter-anklet-socks",
+      "setName": "Gold Glitter Anklet Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "transparent nude mesh with gold glitter flecks",
+      "signatureDetails": [
+        "short anklet height, gold cuff shimmer"
+      ],
+      "backgroundWorld": "gold party vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-gold-glitter-anklets-card.png"
+    },
+    {
+      "id": "xai-expansion-emerald-satin-bow-thighs-card",
+      "title": "Emerald Bow Thigh Highs Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "emerald-bow-thigh-highs",
+      "setName": "Emerald Bow Thigh Highs",
+      "slot": "hosiery",
+      "cut": "thigh-high stockings",
+      "pattern": "sheer black nylon with emerald satin bows",
+      "signatureDetails": [
+        "emerald lace band, glossy contrast"
+      ],
+      "backgroundWorld": "emerald silk boudoir tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-emerald-satin-bow-thighs-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-fishnet-tights-card",
+      "title": "Pink Fishnet Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "pink-fishnet-tights",
+      "setName": "Pink Fishnet Tights",
+      "slot": "hosiery",
+      "cut": "fishnet tights",
+      "pattern": "hot pink fine fishnet",
+      "signatureDetails": [
+        "high waist band, neon playful texture"
+      ],
+      "backgroundWorld": "pink stage-light silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-pink-fishnet-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-white-sheer-pantyhose-card",
+      "title": "White Sheer Pantyhose Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "white-sheer-pantyhose",
+      "setName": "White Sheer Pantyhose",
+      "slot": "hosiery",
+      "cut": "pantyhose",
+      "pattern": "white sheer nylon pantyhose",
+      "signatureDetails": [
+        "soft waistband, 30 denier milky opacity"
+      ],
+      "backgroundWorld": "white hosiery box with pearl clips",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-white-sheer-pantyhose-card.png"
+    },
+    {
+      "id": "xai-expansion-black-opaque-tights-card",
+      "title": "Black Opaque Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-opaque-tights",
+      "setName": "Black Opaque Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "black opaque microfiber tights",
+      "signatureDetails": [
+        "80 denier matte finish, smooth waistband"
+      ],
+      "backgroundWorld": "minimal black drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-opaque-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-rose-lace-anklets-card",
+      "title": "Rose Lace Anklet Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "rose-lace-anklet-socks",
+      "setName": "Rose Lace Anklet Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "rose pink sheer lace anklet socks",
+      "signatureDetails": [
+        "scalloped lace cuff, tiny bow"
+      ],
+      "backgroundWorld": "rose silk with lace cards",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-rose-lace-anklets-card.png"
+    },
+    {
+      "id": "xai-expansion-blue-star-knee-socks-card",
+      "title": "Blue Star Knee Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "blue-star-knee-socks",
+      "setName": "Blue Star Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "sky blue cotton knee socks with white stars",
+      "signatureDetails": [
+        "opaque knit, white cuff stripes"
+      ],
+      "backgroundWorld": "sky-blue sock drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-blue-star-knee-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-plum-sheer-stockings-card",
+      "title": "Plum Sheer Stockings Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "plum-sheer-stockings",
+      "setName": "Plum Sheer Stockings",
+      "slot": "hosiery",
+      "cut": "stockings",
+      "pattern": "plum sheer nylon stockings",
+      "signatureDetails": [
+        "plum lace top band, glossy 15 denier"
+      ],
+      "backgroundWorld": "plum velvet hosiery case",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-plum-sheer-stockings-card.png"
+    },
+    {
+      "id": "xai-expansion-cherry-crew-socks-card",
+      "title": "Cherry Crew Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "cherry-crew-socks",
+      "setName": "Cherry Crew Socks",
+      "slot": "hosiery",
+      "cut": "crew socks",
+      "pattern": "white cotton crew socks with tiny red cherries",
+      "signatureDetails": [
+        "red cuff stripe, opaque cozy knit"
+      ],
+      "backgroundWorld": "cherry soda silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-cherry-crew-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-pearl-chain-tights-card",
+      "title": "Pearl Chain Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "pearl-chain-tights",
+      "setName": "Pearl Chain Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "nude sheer tights with tiny pearl-chain print",
+      "signatureDetails": [
+        "soft waistband, delicate jewelry pattern"
+      ],
+      "backgroundWorld": "pearl vanity hosiery tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-pearl-chain-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-red-fishnet-stockings-card",
+      "title": "Red Fishnet Stockings Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "red-fishnet-stockings",
+      "setName": "Red Fishnet Stockings",
+      "slot": "hosiery",
+      "cut": "stockings",
+      "pattern": "red fishnet thigh stockings",
+      "signatureDetails": [
+        "wide red lace top, bold open net texture"
+      ],
+      "backgroundWorld": "red velvet stage silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-red-fishnet-stockings-card.png"
+    },
+    {
+      "id": "xai-expansion-buttercream-slouch-socks-card",
+      "title": "Buttercream Slouch Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "buttercream-slouch-socks",
+      "setName": "Buttercream Slouch Socks",
+      "slot": "hosiery",
+      "cut": "slouch socks",
+      "pattern": "buttercream thick cotton slouch socks",
+      "signatureDetails": [
+        "soft ribbed folds, cozy opaque knit"
+      ],
+      "backgroundWorld": "buttercream sweater drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-buttercream-slouch-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-aqua-sheer-anklets-card",
+      "title": "Aqua Sheer Anklet Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "aqua-sheer-anklet-socks",
+      "setName": "Aqua Sheer Anklet Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "aqua translucent mesh anklet socks",
+      "signatureDetails": [
+        "aqua satin cuff, tiny pearl dots"
+      ],
+      "backgroundWorld": "aqua glass vanity",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-aqua-sheer-anklets-card.png"
+    },
+    {
+      "id": "xai-expansion-leopard-sheer-tights-card",
+      "title": "Leopard Sheer Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "leopard-sheer-tights",
+      "setName": "Leopard Sheer Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "nude sheer tights with black leopard spots",
+      "signatureDetails": [
+        "black waistband, glossy 20 denier"
+      ],
+      "backgroundWorld": "leopard silk drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-leopard-sheer-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-silver-lurex-knee-socks-card",
+      "title": "Silver Lurex Knee Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "silver-lurex-knee-socks",
+      "setName": "Silver Lurex Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "silver lurex knit knee socks",
+      "signatureDetails": [
+        "sparkly rib texture, opaque metallic finish"
+      ],
+      "backgroundWorld": "silver moonlit silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-silver-lurex-knee-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-rainbow-stripe-crew-card",
+      "title": "Rainbow Stripe Crew Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "rainbow-stripe-crew-socks",
+      "setName": "Rainbow Stripe Crew Socks",
+      "slot": "hosiery",
+      "cut": "crew socks",
+      "pattern": "white cotton crew socks with pastel rainbow stripes",
+      "signatureDetails": [
+        "opaque knit, playful candy cuff"
+      ],
+      "backgroundWorld": "pastel candy sock drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-rainbow-stripe-crew-card.png"
+    },
+    {
+      "id": "xai-expansion-burgundy-backseam-stockings-card",
+      "title": "Burgundy Backseam Stockings Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "burgundy-backseam-stockings",
+      "setName": "Burgundy Backseam Stockings",
+      "slot": "hosiery",
+      "cut": "stockings",
+      "pattern": "nude sheer stockings with burgundy back seam",
+      "signatureDetails": [
+        "burgundy lace band, vintage glossy finish"
+      ],
+      "backgroundWorld": "burgundy rose hosiery box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-burgundy-backseam-stockings-card.png"
+    },
+    {
+      "id": "xai-expansion-black-bow-anklets-card",
+      "title": "Black Bow Anklet Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-bow-anklet-socks",
+      "setName": "Black Bow Anklet Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "black sheer anklet socks with tiny satin bows",
+      "signatureDetails": [
+        "scallop edge, dainty transparent look"
+      ],
+      "backgroundWorld": "black ribbon vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-bow-anklets-card.png"
+    },
+    {
+      "id": "xai-expansion-ivory-crochet-crew-card",
+      "title": "Ivory Crochet Crew Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "ivory-crochet-crew-socks",
+      "setName": "Ivory Crochet Crew Socks",
+      "slot": "hosiery",
+      "cut": "crew socks",
+      "pattern": "ivory crochet cotton crew socks",
+      "signatureDetails": [
+        "openwork texture, handmade dainty feel"
+      ],
+      "backgroundWorld": "ivory crochet drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-ivory-crochet-crew-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-satin-garter-stockings-card",
+      "title": "Pink Garter Stockings Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "pink-garter-stockings",
+      "setName": "Pink Garter Stockings",
+      "slot": "hosiery",
+      "cut": "stockings",
+      "pattern": "pale pink sheer stockings",
+      "signatureDetails": [
+        "pink satin garter-style top band, glossy sheer finish"
+      ],
+      "backgroundWorld": "pink satin boudoir tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-pink-satin-garter-stockings-card.png"
+    },
+    {
+      "id": "xai-expansion-teal-argyle-knee-socks-card",
+      "title": "Teal Argyle Knee Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "teal-argyle-knee-socks",
+      "setName": "Teal Argyle Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "teal and white argyle knee socks",
+      "signatureDetails": [
+        "opaque cotton, preppy diamond pattern"
+      ],
+      "backgroundWorld": "teal school-prep drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-teal-argyle-knee-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-nude-ultrasheer-pantyhose-card",
+      "title": "Nude Ultra Sheer Pantyhose Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "nude-ultra-sheer-pantyhose",
+      "setName": "Nude Ultra Sheer Pantyhose",
+      "slot": "hosiery",
+      "cut": "pantyhose",
+      "pattern": "nude ultra-sheer nylon",
+      "signatureDetails": [
+        "8 denier barely-there gloss, reinforced toe"
+      ],
+      "backgroundWorld": "nude hosiery package with pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-nude-ultrasheer-pantyhose-card.png"
+    },
+    {
+      "id": "xai-expansion-black-lace-tights-card",
+      "title": "Black Lace Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-lace-tights",
+      "setName": "Black Lace Tights",
+      "slot": "hosiery",
+      "cut": "lace tights",
+      "pattern": "black floral lace tights",
+      "signatureDetails": [
+        "allover lace pattern, semi-sheer dramatic texture"
+      ],
+      "backgroundWorld": "black lace hosiery box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-lace-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-white-bow-thigh-highs-card",
+      "title": "White Bow Thigh Highs Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "white-bow-thigh-highs",
+      "setName": "White Bow Thigh Highs",
+      "slot": "hosiery",
+      "cut": "thigh-high stockings",
+      "pattern": "white opaque thigh highs",
+      "signatureDetails": [
+        "large-but-refined satin bow detail, ribbed top band"
+      ],
+      "backgroundWorld": "white satin sock drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-white-bow-thigh-highs-card.png"
+    },
+    {
+      "id": "xai-expansion-violet-moon-tights-card",
+      "title": "Violet Moon Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "violet-moon-tights",
+      "setName": "Violet Moon Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "violet sheer tights with tiny silver moons",
+      "signatureDetails": [
+        "soft waistband, moonlit shimmer"
+      ],
+      "backgroundWorld": "violet night silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-violet-moon-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-orange-floral-crew-card",
+      "title": "Orange Floral Crew Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "orange-floral-crew-socks",
+      "setName": "Orange Floral Crew Socks",
+      "slot": "hosiery",
+      "cut": "crew socks",
+      "pattern": "orange cotton socks with tiny marigold flowers",
+      "signatureDetails": [
+        "yellow cuff, matte cozy texture"
+      ],
+      "backgroundWorld": "orange garden sock tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-orange-floral-crew-card.png"
+    },
+    {
+      "id": "xai-expansion-blue-cloud-slouch-card",
+      "title": "Blue Cloud Slouch Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "blue-cloud-slouch-socks",
+      "setName": "Blue Cloud Slouch Socks",
+      "slot": "hosiery",
+      "cut": "slouch socks",
+      "pattern": "powder blue cotton with white cloud icons",
+      "signatureDetails": [
+        "soft folded cuff, cozy opacity"
+      ],
+      "backgroundWorld": "cloud pillow sock drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-blue-cloud-slouch-card.png"
+    },
+    {
+      "id": "xai-expansion-black-rhinestone-tights-card",
+      "title": "Black Rhinestone Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-rhinestone-tights",
+      "setName": "Black Rhinestone Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "black sheer tights with scattered rhinestones",
+      "signatureDetails": [
+        "glossy 20 denier, sparkle detail"
+      ],
+      "backgroundWorld": "black rhinestone vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-rhinestone-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-green-clover-anklets-card",
+      "title": "Green Clover Anklet Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "green-clover-anklet-socks",
+      "setName": "Green Clover Anklet Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "pale green cotton anklet socks with tiny clovers",
+      "signatureDetails": [
+        "white cuff, lucky cute pattern"
+      ],
+      "backgroundWorld": "green clover silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-green-clover-anklets-card.png"
+    },
+    {
+      "id": "xai-expansion-red-lace-anklets-card",
+      "title": "Red Lace Anklet Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "red-lace-anklet-socks",
+      "setName": "Red Lace Anklet Socks",
+      "slot": "hosiery",
+      "cut": "ankle socks",
+      "pattern": "red sheer lace anklet socks",
+      "signatureDetails": [
+        "scallop cuff, tiny red bow"
+      ],
+      "backgroundWorld": "red lace drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-red-lace-anklets-card.png"
+    },
+    {
+      "id": "xai-expansion-cream-ribbed-thigh-highs-card",
+      "title": "Cream Ribbed Thigh Highs Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "cream-ribbed-thigh-highs",
+      "setName": "Cream Ribbed Thigh Highs",
+      "slot": "hosiery",
+      "cut": "thigh-high socks",
+      "pattern": "cream ribbed knit thigh-high socks",
+      "signatureDetails": [
+        "opaque cozy texture, soft stretch cuff"
+      ],
+      "backgroundWorld": "cream sweater drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-cream-ribbed-thigh-highs-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-polka-pantyhose-card",
+      "title": "Pink Polka Pantyhose Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "pink-polka-pantyhose",
+      "setName": "Pink Polka Pantyhose",
+      "slot": "hosiery",
+      "cut": "pantyhose",
+      "pattern": "pale pink sheer pantyhose with white polka dots",
+      "signatureDetails": [
+        "soft waistband, glossy playful finish"
+      ],
+      "backgroundWorld": "pink dotted silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-pink-polka-pantyhose-card.png"
+    },
+    {
+      "id": "xai-expansion-navy-star-knee-socks-card",
+      "title": "Navy Star Knee Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "navy-star-knee-socks",
+      "setName": "Navy Star Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "navy cotton knee socks with gold stars",
+      "signatureDetails": [
+        "opaque knit, gold cuff stripe"
+      ],
+      "backgroundWorld": "navy moon silk drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-navy-star-knee-socks-card.png"
+    },
+    {
+      "id": "xai-expansion-white-sheer-floral-tights-card",
+      "title": "White Floral Sheer Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "white-floral-sheer-tights",
+      "setName": "White Floral Sheer Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "white sheer tights with tiny embroidered flowers",
+      "signatureDetails": [
+        "soft floral texture, 25 denier milky finish"
+      ],
+      "backgroundWorld": "white flower hosiery tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-white-sheer-floral-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-hot-pink-opaque-tights-card",
+      "title": "Hot Pink Opaque Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "hot-pink-opaque-tights",
+      "setName": "Hot Pink Opaque Tights",
+      "slot": "hosiery",
+      "cut": "tights",
+      "pattern": "hot pink opaque microfiber tights",
+      "signatureDetails": [
+        "80 denier matte finish, bold color"
+      ],
+      "backgroundWorld": "hot pink fashion drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-hot-pink-opaque-tights-card.png"
+    },
+    {
+      "id": "xai-expansion-black-heart-backseam-card",
+      "title": "Black Heart Backseam Stockings Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-heart-backseam-stockings",
+      "setName": "Black Heart Backseam Stockings",
+      "slot": "hosiery",
+      "cut": "stockings",
+      "pattern": "nude stockings with black heart back seam",
+      "signatureDetails": [
+        "black lace band, glossy sheer finish"
+      ],
+      "backgroundWorld": "black heart ribbon box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-heart-backseam-card.png"
+    },
+    {
+      "id": "xai-expansion-aqua-mermaid-fishnet-card",
+      "title": "Aqua Mermaid Fishnet Tights Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "aqua-mermaid-fishnet-tights",
+      "setName": "Aqua Mermaid Fishnet Tights",
+      "slot": "hosiery",
+      "cut": "fishnet tights",
+      "pattern": "aqua fishnet with tiny iridescent scales",
+      "signatureDetails": [
+        "sparkle waistband, ocean fantasy texture"
+      ],
+      "backgroundWorld": "aqua mermaid silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-aqua-mermaid-fishnet-card.png"
+    },
+    {
+      "id": "xai-expansion-lavender-ribbon-crew-card",
+      "title": "Lavender Ribbon Crew Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "lavender-ribbon-crew-socks",
+      "setName": "Lavender Ribbon Crew Socks",
+      "slot": "hosiery",
+      "cut": "crew socks",
+      "pattern": "lavender cotton crew socks with satin ribbon cuff",
+      "signatureDetails": [
+        "opaque knit, dainty ribbon finish"
+      ],
+      "backgroundWorld": "lavender ribbon drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-lavender-ribbon-crew-card.png"
+    },
+    {
+      "id": "xai-expansion-champagne-shimmer-pantyhose-card",
+      "title": "Champagne Shimmer Pantyhose Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "champagne-shimmer-pantyhose",
+      "setName": "Champagne Shimmer Pantyhose",
+      "slot": "hosiery",
+      "cut": "pantyhose",
+      "pattern": "champagne sheer pantyhose with subtle shimmer",
+      "signatureDetails": [
+        "15 denier gloss, elegant waistband"
+      ],
+      "backgroundWorld": "champagne pearl hosiery case",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-champagne-shimmer-pantyhose-card.png"
+    },
+    {
+      "id": "xai-expansion-black-red-stripe-knee-card",
+      "title": "Black Red Stripe Knee Socks Item Card",
+      "kind": "xai-closet-expansion-hosiery-item-card",
+      "setId": "black-red-stripe-knee-socks",
+      "setName": "Black Red Stripe Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "black opaque knee socks with red stripes",
+      "signatureDetails": [
+        "ribbed cuff, sporty dramatic contrast"
+      ],
+      "backgroundWorld": "black red silk drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-black-red-stripe-knee-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-satin-choker-card",
+      "title": "Pink Satin Choker Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-satin-choker",
+      "setName": "Pink Satin Choker",
+      "slot": "accessory",
+      "cut": "choker",
+      "pattern": "pink satin ribbon choker with tiny pearl heart charm",
+      "signatureDetails": [
+        "soft glossy ribbon, adjustable clasp"
+      ],
+      "backgroundWorld": "pink jewelry tray with pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-satin-choker-card.png"
+    },
+    {
+      "id": "xai-expansion-black-lace-choker-card",
+      "title": "Black Lace Choker Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-lace-choker",
+      "setName": "Black Lace Choker",
+      "slot": "accessory",
+      "cut": "choker",
+      "pattern": "black scalloped lace choker",
+      "signatureDetails": [
+        "tiny black satin bow, gothic dainty texture"
+      ],
+      "backgroundWorld": "black lace vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-lace-choker-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-body-chain-card",
+      "title": "Gold Body Chain Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "gold-body-chain",
+      "setName": "Gold Body Chain",
+      "slot": "accessory",
+      "cut": "body chain",
+      "pattern": "delicate gold waist and shoulder body chain",
+      "signatureDetails": [
+        "tiny heart links, polished gold shine"
+      ],
+      "backgroundWorld": "gold jewelry on ivory silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-gold-body-chain-card.png"
+    },
+    {
+      "id": "xai-expansion-pearl-belly-chain-card",
+      "title": "Pearl Belly Chain Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pearl-belly-chain",
+      "setName": "Pearl Belly Chain",
+      "slot": "accessory",
+      "cut": "waist chain",
+      "pattern": "tiny pearl belly chain with gold clasp",
+      "signatureDetails": [
+        "soft bridal shimmer, delicate drape"
+      ],
+      "backgroundWorld": "pearl vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pearl-belly-chain-card.png"
+    },
+    {
+      "id": "xai-expansion-ruby-heart-necklace-card",
+      "title": "Ruby Heart Necklace Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "ruby-heart-necklace",
+      "setName": "Ruby Heart Necklace",
+      "slot": "accessory",
+      "cut": "necklace",
+      "pattern": "ruby heart pendant necklace on fine gold chain",
+      "signatureDetails": [
+        "tiny gemstone shine, valentine drama"
+      ],
+      "backgroundWorld": "ruby velvet jewelry box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-ruby-heart-necklace-card.png"
+    },
+    {
+      "id": "xai-expansion-silver-star-earrings-card",
+      "title": "Silver Star Earrings Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "silver-star-earrings",
+      "setName": "Silver Star Earrings",
+      "slot": "accessory",
+      "cut": "earrings",
+      "pattern": "silver dangling star earrings",
+      "signatureDetails": [
+        "mirror shine, tiny crystal points"
+      ],
+      "backgroundWorld": "moonlit silver silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-silver-star-earrings-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-bow-hairclip-card",
+      "title": "Pink Bow Hair Clip Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-bow-hair-clip",
+      "setName": "Pink Bow Hair Clip",
+      "slot": "accessory",
+      "cut": "hair clip",
+      "pattern": "small pink satin bow hair clip",
+      "signatureDetails": [
+        "gold clasp, glossy cute finish"
+      ],
+      "backgroundWorld": "pink vanity with ribbon curls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-bow-hairclip-card.png"
+    },
+    {
+      "id": "xai-expansion-butterfly-hairpins-card",
+      "title": "Pastel Butterfly Hairpins Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pastel-butterfly-hairpins",
+      "setName": "Pastel Butterfly Hairpins",
+      "slot": "accessory",
+      "cut": "hair pins",
+      "pattern": "set of pastel butterfly hairpins",
+      "signatureDetails": [
+        "enamel wings, tiny pearl centers"
+      ],
+      "backgroundWorld": "pastel silk sticker-book tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-butterfly-hairpins-card.png"
+    },
+    {
+      "id": "xai-expansion-black-satin-garter-card",
+      "title": "Black Satin Garter Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-satin-garter",
+      "setName": "Black Satin Garter",
+      "slot": "accessory",
+      "cut": "garter",
+      "pattern": "black satin garter accessory",
+      "signatureDetails": [
+        "lace edge, tiny black bow, polished elastic"
+      ],
+      "backgroundWorld": "black silk boudoir tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-satin-garter-card.png"
+    },
+    {
+      "id": "xai-expansion-white-lace-garter-card",
+      "title": "White Lace Garter Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "white-lace-garter",
+      "setName": "White Lace Garter",
+      "slot": "accessory",
+      "cut": "garter",
+      "pattern": "white floral lace garter",
+      "signatureDetails": [
+        "blue ribbon accent, bridal dainty texture"
+      ],
+      "backgroundWorld": "white lace keepsake box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-white-lace-garter-card.png"
+    },
+    {
+      "id": "xai-expansion-red-rhinestone-garter-card",
+      "title": "Red Rhinestone Garter Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "red-rhinestone-garter",
+      "setName": "Red Rhinestone Garter",
+      "slot": "accessory",
+      "cut": "garter",
+      "pattern": "red satin garter with tiny rhinestones",
+      "signatureDetails": [
+        "sparkle trim, glossy dramatic finish"
+      ],
+      "backgroundWorld": "red velvet stage tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-red-rhinestone-garter-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-anklet-card",
+      "title": "Gold Charm Anklet Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "gold-charm-anklet",
+      "setName": "Gold Charm Anklet",
+      "slot": "accessory",
+      "cut": "anklet",
+      "pattern": "fine gold anklet with tiny star charms",
+      "signatureDetails": [
+        "delicate chain, polished sparkle"
+      ],
+      "backgroundWorld": "gold silk jewelry dish",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-gold-anklet-card.png"
+    },
+    {
+      "id": "xai-expansion-pearl-anklet-card",
+      "title": "Pearl Anklet Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pearl-anklet",
+      "setName": "Pearl Anklet",
+      "slot": "accessory",
+      "cut": "anklet",
+      "pattern": "single strand pearl anklet",
+      "signatureDetails": [
+        "tiny gold clasp, beach-glam shine"
+      ],
+      "backgroundWorld": "shell pearl vanity",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pearl-anklet-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-heart-sunglasses-card",
+      "title": "Pink Heart Sunglasses Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-heart-sunglasses",
+      "setName": "Pink Heart Sunglasses",
+      "slot": "accessory",
+      "cut": "sunglasses",
+      "pattern": "pink heart-shaped sunglasses",
+      "signatureDetails": [
+        "glossy plastic frame, rose-tinted lenses"
+      ],
+      "backgroundWorld": "pink resort vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-heart-sunglasses-card.png"
+    },
+    {
+      "id": "xai-expansion-black-cat-eye-sunglasses-card",
+      "title": "Black Cat Eye Sunglasses Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-cat-eye-sunglasses",
+      "setName": "Black Cat Eye Sunglasses",
+      "slot": "accessory",
+      "cut": "sunglasses",
+      "pattern": "black cat-eye sunglasses",
+      "signatureDetails": [
+        "glossy frame, tiny rhinestone corners"
+      ],
+      "backgroundWorld": "black patent silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-cat-eye-sunglasses-card.png"
+    },
+    {
+      "id": "xai-expansion-silk-scarf-rose-card",
+      "title": "Rose Silk Scarf Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "rose-silk-scarf",
+      "setName": "Rose Silk Scarf",
+      "slot": "accessory",
+      "cut": "scarf",
+      "pattern": "rose pink silk neck scarf",
+      "signatureDetails": [
+        "tiny floral print, soft glossy folds"
+      ],
+      "backgroundWorld": "rose silk drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-silk-scarf-rose-card.png"
+    },
+    {
+      "id": "xai-expansion-leopard-silk-scarf-card",
+      "title": "Leopard Silk Scarf Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "leopard-silk-scarf",
+      "setName": "Leopard Silk Scarf",
+      "slot": "accessory",
+      "cut": "scarf",
+      "pattern": "leopard print silk scarf",
+      "signatureDetails": [
+        "black rolled edge, glossy wild-card texture"
+      ],
+      "backgroundWorld": "leopard vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-leopard-silk-scarf-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-hoop-earrings-card",
+      "title": "Gold Hoop Earrings Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "gold-hoop-earrings",
+      "setName": "Gold Hoop Earrings",
+      "slot": "accessory",
+      "cut": "earrings",
+      "pattern": "medium gold hoop earrings",
+      "signatureDetails": [
+        "smooth polished shine, classic shape"
+      ],
+      "backgroundWorld": "gold jewelry silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-gold-hoop-earrings-card.png"
+    },
+    {
+      "id": "xai-expansion-pearl-drop-earrings-card",
+      "title": "Pearl Drop Earrings Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pearl-drop-earrings",
+      "setName": "Pearl Drop Earrings",
+      "slot": "accessory",
+      "cut": "earrings",
+      "pattern": "pearl drop earrings with gold posts",
+      "signatureDetails": [
+        "soft glow, delicate movement"
+      ],
+      "backgroundWorld": "pearl vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pearl-drop-earrings-card.png"
+    },
+    {
+      "id": "xai-expansion-silver-belly-ring-card",
+      "title": "Silver Belly Ring Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "silver-belly-ring",
+      "setName": "Silver Belly Ring",
+      "slot": "accessory",
+      "cut": "belly ring",
+      "pattern": "silver belly ring with tiny crystal charm",
+      "signatureDetails": [
+        "mirror shine, minimal sparkle"
+      ],
+      "backgroundWorld": "silver jewelry dish",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-silver-belly-ring-card.png"
+    },
+    {
+      "id": "xai-expansion-ruby-belly-ring-card",
+      "title": "Ruby Belly Ring Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "ruby-belly-ring",
+      "setName": "Ruby Belly Ring",
+      "slot": "accessory",
+      "cut": "belly ring",
+      "pattern": "ruby heart belly ring",
+      "signatureDetails": [
+        "tiny gemstone, polished silver setting"
+      ],
+      "backgroundWorld": "ruby velvet jewelry tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-ruby-belly-ring-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-fluffy-cuffs-card",
+      "title": "Pink Fluffy Wrist Cuffs Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-fluffy-wrist-cuffs",
+      "setName": "Pink Fluffy Wrist Cuffs",
+      "slot": "accessory",
+      "cut": "wrist cuffs",
+      "pattern": "pink fluffy faux-fur wrist cuffs",
+      "signatureDetails": [
+        "soft plush texture, satin ribbon detail"
+      ],
+      "backgroundWorld": "pink plush vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-fluffy-cuffs-card.png"
+    },
+    {
+      "id": "xai-expansion-white-satin-gloves-card",
+      "title": "White Satin Gloves Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "white-satin-gloves",
+      "setName": "White Satin Gloves",
+      "slot": "accessory",
+      "cut": "gloves",
+      "pattern": "white satin opera gloves",
+      "signatureDetails": [
+        "long glossy silhouette, pearl button detail"
+      ],
+      "backgroundWorld": "white satin dressing table",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-white-satin-gloves-card.png"
+    },
+    {
+      "id": "xai-expansion-black-lace-gloves-card",
+      "title": "Black Lace Gloves Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-lace-gloves",
+      "setName": "Black Lace Gloves",
+      "slot": "accessory",
+      "cut": "gloves",
+      "pattern": "black lace fingerless gloves",
+      "signatureDetails": [
+        "floral lace texture, scalloped wrist edge"
+      ],
+      "backgroundWorld": "black lace tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-lace-gloves-card.png"
+    },
+    {
+      "id": "xai-expansion-red-satin-gloves-card",
+      "title": "Red Satin Gloves Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "red-satin-gloves",
+      "setName": "Red Satin Gloves",
+      "slot": "accessory",
+      "cut": "gloves",
+      "pattern": "red satin short gloves",
+      "signatureDetails": [
+        "glossy finish, tiny bow at wrist"
+      ],
+      "backgroundWorld": "red silk theatre tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-red-satin-gloves-card.png"
+    },
+    {
+      "id": "xai-expansion-crystal-tiara-card",
+      "title": "Crystal Mini Tiara Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "crystal-mini-tiara",
+      "setName": "Crystal Mini Tiara",
+      "slot": "accessory",
+      "cut": "tiara",
+      "pattern": "small crystal tiara",
+      "signatureDetails": [
+        "silver frame, tiny rhinestones, princess sparkle"
+      ],
+      "backgroundWorld": "crystal velvet box",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-crystal-tiara-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-bunny-ear-headband-card",
+      "title": "Pink Bunny Ear Headband Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-bunny-ear-headband",
+      "setName": "Pink Bunny Ear Headband",
+      "slot": "accessory",
+      "cut": "headband",
+      "pattern": "pink satin bunny-ear headband",
+      "signatureDetails": [
+        "soft structured ears, white lace edge"
+      ],
+      "backgroundWorld": "pink costume drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-bunny-ear-headband-card.png"
+    },
+    {
+      "id": "xai-expansion-cat-ear-headband-card",
+      "title": "Black Cat Ear Headband Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-cat-ear-headband",
+      "setName": "Black Cat Ear Headband",
+      "slot": "accessory",
+      "cut": "headband",
+      "pattern": "black satin cat-ear headband",
+      "signatureDetails": [
+        "tiny rhinestone tips, glossy cute look"
+      ],
+      "backgroundWorld": "black silk costume tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-cat-ear-headband-card.png"
+    },
+    {
+      "id": "xai-expansion-pearl-hair-comb-card",
+      "title": "Pearl Hair Comb Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pearl-hair-comb",
+      "setName": "Pearl Hair Comb",
+      "slot": "accessory",
+      "cut": "hair comb",
+      "pattern": "gold hair comb with pearl clusters",
+      "signatureDetails": [
+        "bridal shine, delicate teeth"
+      ],
+      "backgroundWorld": "pearl vanity drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pearl-hair-comb-card.png"
+    },
+    {
+      "id": "xai-expansion-rose-gold-bracelet-stack-card",
+      "title": "Rose Gold Bracelet Stack Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "rose-gold-bracelet-stack",
+      "setName": "Rose Gold Bracelet Stack",
+      "slot": "accessory",
+      "cut": "bracelet",
+      "pattern": "stack of rose-gold bracelets",
+      "signatureDetails": [
+        "tiny heart charms, polished shine"
+      ],
+      "backgroundWorld": "rose-gold jewelry tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-rose-gold-bracelet-stack-card.png"
+    },
+    {
+      "id": "xai-expansion-black-ribbon-waist-bow-card",
+      "title": "Black Ribbon Waist Bow Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-ribbon-waist-bow",
+      "setName": "Black Ribbon Waist Bow",
+      "slot": "accessory",
+      "cut": "waist bow",
+      "pattern": "black satin waist bow accessory",
+      "signatureDetails": [
+        "long ribbon tails, glossy statement"
+      ],
+      "backgroundWorld": "black ribbon dressing tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-ribbon-waist-bow-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-waist-ribbon-card",
+      "title": "Pink Waist Ribbon Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-waist-ribbon",
+      "setName": "Pink Waist Ribbon",
+      "slot": "accessory",
+      "cut": "waist ribbon",
+      "pattern": "pink satin waist ribbon",
+      "signatureDetails": [
+        "small bow front, soft glossy drape"
+      ],
+      "backgroundWorld": "pink silk drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-waist-ribbon-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-chain-belt-card",
+      "title": "Gold Chain Belt Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "gold-chain-belt",
+      "setName": "Gold Chain Belt",
+      "slot": "accessory",
+      "cut": "chain belt",
+      "pattern": "gold chain belt with tiny charms",
+      "signatureDetails": [
+        "polished links, adjustable drape"
+      ],
+      "backgroundWorld": "gold belt jewelry tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-gold-chain-belt-card.png"
+    },
+    {
+      "id": "xai-expansion-silver-chain-belt-card",
+      "title": "Silver Chain Belt Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "silver-chain-belt",
+      "setName": "Silver Chain Belt",
+      "slot": "accessory",
+      "cut": "chain belt",
+      "pattern": "silver chain belt with star charms",
+      "signatureDetails": [
+        "mirror finish, delicate layered chains"
+      ],
+      "backgroundWorld": "silver moonlit tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-silver-chain-belt-card.png"
+    },
+    {
+      "id": "xai-expansion-heart-locket-card",
+      "title": "Heart Locket Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "heart-locket",
+      "setName": "Heart Locket",
+      "slot": "accessory",
+      "cut": "necklace",
+      "pattern": "gold heart locket necklace",
+      "signatureDetails": [
+        "engraved tiny flower, vintage shine"
+      ],
+      "backgroundWorld": "gold locket silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-heart-locket-card.png"
+    },
+    {
+      "id": "xai-expansion-velvet-scrunchie-plum-card",
+      "title": "Plum Velvet Scrunchie Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "plum-velvet-scrunchie",
+      "setName": "Plum Velvet Scrunchie",
+      "slot": "accessory",
+      "cut": "scrunchie",
+      "pattern": "deep plum velvet scrunchie",
+      "signatureDetails": [
+        "soft plush folds, glossy pile"
+      ],
+      "backgroundWorld": "plum vanity drawer",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-velvet-scrunchie-plum-card.png"
+    },
+    {
+      "id": "xai-expansion-satin-scrunchie-ivory-card",
+      "title": "Ivory Satin Scrunchie Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "ivory-satin-scrunchie",
+      "setName": "Ivory Satin Scrunchie",
+      "slot": "accessory",
+      "cut": "scrunchie",
+      "pattern": "ivory satin scrunchie",
+      "signatureDetails": [
+        "soft glossy folds, pearl button accent"
+      ],
+      "backgroundWorld": "ivory silk hair tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-satin-scrunchie-ivory-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-makeup-pouch-card",
+      "title": "Pink Makeup Pouch Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-makeup-pouch",
+      "setName": "Pink Makeup Pouch",
+      "slot": "accessory",
+      "cut": "pouch",
+      "pattern": "pink quilted makeup pouch",
+      "signatureDetails": [
+        "gold zipper, tiny heart pull"
+      ],
+      "backgroundWorld": "pink vanity with gloss tubes",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-makeup-pouch-card.png"
+    },
+    {
+      "id": "xai-expansion-black-patent-clutch-card",
+      "title": "Black Patent Clutch Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-patent-clutch",
+      "setName": "Black Patent Clutch",
+      "slot": "accessory",
+      "cut": "clutch",
+      "pattern": "black patent leather mini clutch",
+      "signatureDetails": [
+        "gold clasp, mirror shine"
+      ],
+      "backgroundWorld": "black patent silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-patent-clutch-card.png"
+    },
+    {
+      "id": "xai-expansion-red-heart-clutch-card",
+      "title": "Red Heart Clutch Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "red-heart-clutch",
+      "setName": "Red Heart Clutch",
+      "slot": "accessory",
+      "cut": "clutch",
+      "pattern": "red heart-shaped clutch",
+      "signatureDetails": [
+        "glossy finish, gold chain strap"
+      ],
+      "backgroundWorld": "red valentine silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-red-heart-clutch-card.png"
+    },
+    {
+      "id": "xai-expansion-crystal-phone-charm-card",
+      "title": "Crystal Phone Charm Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "crystal-phone-charm",
+      "setName": "Crystal Phone Charm",
+      "slot": "accessory",
+      "cut": "phone charm",
+      "pattern": "crystal phone charm strap",
+      "signatureDetails": [
+        "tiny pearls and hearts, sparkle chain"
+      ],
+      "backgroundWorld": "crystal vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-crystal-phone-charm-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-phone-case-card",
+      "title": "Pink Heart Phone Case Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-heart-phone-case",
+      "setName": "Pink Heart Phone Case",
+      "slot": "accessory",
+      "cut": "phone case",
+      "pattern": "pink phone case with tiny hearts",
+      "signatureDetails": [
+        "glossy finish, rhinestone camera ring"
+      ],
+      "backgroundWorld": "pink tech vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-phone-case-card.png"
+    },
+    {
+      "id": "xai-expansion-ankle-ribbon-bells-card",
+      "title": "Ankle Ribbon Bells Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "ankle-ribbon-bells",
+      "setName": "Ankle Ribbon Bells",
+      "slot": "accessory",
+      "cut": "ankle ribbon",
+      "pattern": "thin pink ankle ribbons with tiny gold bells",
+      "signatureDetails": [
+        "satin bows, delicate movement"
+      ],
+      "backgroundWorld": "gold ribbon tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-ankle-ribbon-bells-card.png"
+    },
+    {
+      "id": "xai-expansion-flower-crown-mini-card",
+      "title": "Mini Flower Crown Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "mini-flower-crown",
+      "setName": "Mini Flower Crown",
+      "slot": "accessory",
+      "cut": "flower crown",
+      "pattern": "tiny pastel flower crown",
+      "signatureDetails": [
+        "silk flowers, pearl accents, soft festival vibe"
+      ],
+      "backgroundWorld": "pastel flower silk tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-flower-crown-mini-card.png"
+    },
+    {
+      "id": "xai-expansion-silver-waist-pearls-card",
+      "title": "Silver Pearl Waist Chain Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "silver-pearl-waist-chain",
+      "setName": "Silver Pearl Waist Chain",
+      "slot": "accessory",
+      "cut": "waist chain",
+      "pattern": "silver waist chain with tiny pearl drops",
+      "signatureDetails": [
+        "delicate layered drape, cool shine"
+      ],
+      "backgroundWorld": "silver pearl vanity",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-silver-waist-pearls-card.png"
+    },
+    {
+      "id": "xai-expansion-pink-lace-cuffs-card",
+      "title": "Pink Lace Cuffs Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "pink-lace-cuffs",
+      "setName": "Pink Lace Cuffs",
+      "slot": "accessory",
+      "cut": "wrist cuffs",
+      "pattern": "pink lace wrist cuffs",
+      "signatureDetails": [
+        "scallop edge, tiny satin bows"
+      ],
+      "backgroundWorld": "pink lace jewelry tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-pink-lace-cuffs-card.png"
+    },
+    {
+      "id": "xai-expansion-black-charm-necklace-card",
+      "title": "Black Charm Necklace Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "black-charm-necklace",
+      "setName": "Black Charm Necklace",
+      "slot": "accessory",
+      "cut": "necklace",
+      "pattern": "black cord charm necklace",
+      "signatureDetails": [
+        "tiny silver moon and heart charms"
+      ],
+      "backgroundWorld": "black moonlit tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-black-charm-necklace-card.png"
+    },
+    {
+      "id": "xai-expansion-blue-ribbon-choker-card",
+      "title": "Blue Ribbon Choker Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "blue-ribbon-choker",
+      "setName": "Blue Ribbon Choker",
+      "slot": "accessory",
+      "cut": "choker",
+      "pattern": "sky blue satin ribbon choker",
+      "signatureDetails": [
+        "tiny pearl teardrop center, soft shine"
+      ],
+      "backgroundWorld": "blue ribbon vanity",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-blue-ribbon-choker-card.png"
+    },
+    {
+      "id": "xai-expansion-gold-arm-cuff-card",
+      "title": "Gold Arm Cuff Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "gold-arm-cuff",
+      "setName": "Gold Arm Cuff",
+      "slot": "accessory",
+      "cut": "arm cuff",
+      "pattern": "polished gold upper-arm cuff",
+      "signatureDetails": [
+        "minimal curved band, luxury shine"
+      ],
+      "backgroundWorld": "gold arm-jewelry tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-gold-arm-cuff-card.png"
+    },
+    {
+      "id": "xai-expansion-rhinestone-body-stickers-card",
+      "title": "Rhinestone Body Stickers Item Card",
+      "kind": "xai-closet-expansion-accessories-item-card",
+      "setId": "rhinestone-body-stickers",
+      "setName": "Rhinestone Body Stickers",
+      "slot": "accessory",
+      "cut": "body stickers",
+      "pattern": "sheet of tiny rhinestone body stickers",
+      "signatureDetails": [
+        "star and heart shapes, crystal sparkle"
+      ],
+      "backgroundWorld": "rhinestone sticker vanity",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/closet-expansion-130/accessories/xai-expansion-rhinestone-body-stickers-card.png"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:04:44.934Z",
+  "index": 20,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "emerald-fan-brazilian",
+    "title": "Emerald Fan Brazilian",
+    "slot": "panty",
+    "group": "panties",
+    "cut": "brazilian panty",
+    "pattern": "emerald satin with black fan embroidery",
+    "detail": "Brazilian back cut, black lace trim, gold charm accent",
+    "backdrop": "emerald feather fan, brass compact, black velvet tray"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage panty / brief / lingerie bottom product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Emerald Fan Brazilian panty-slot collectible. Silhouette/type: brazilian panty, clean full product flat-lay view. Material/pattern: emerald satin with black fan embroidery. Details: Brazilian back cut, black lace trim, gold charm accent. Vintage styling world: emerald feather fan, brass compact, black velvet tray. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-emerald-fan-brazilian-card.png"
+}

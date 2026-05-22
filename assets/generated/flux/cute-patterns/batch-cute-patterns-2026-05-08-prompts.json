@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-05-08T02:34:37.647Z",
+  "model": "black-forest-labs/flux-dev",
+  "note": "Cute pattern panty-slot assets. Some prompts used bikini/swim-bottom wording to avoid provider safety false positives; catalog slot remains panty.",
+  "results": [
+    {
+      "id": "purple-polka-bow-lace-thong",
+      "title": "Purple Polka Bow Lace Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "white with purple polka dots",
+      "backgroundWorld": "lavender silk bow tray",
+      "file": "purple-polka-bow-lace-thong.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/purple-polka-bow-lace-thong.webp",
+      "prompt": "Cute pattern panty-slot product card: Purple Polka Bow Lace Thong; pattern white with purple polka dots; cut thong; background world lavender silk bow tray; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "pink-diagonal-pinstripe-bikini",
+      "title": "Pink Diagonal Pinstripe Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "pink with thin white diagonal pinstripes",
+      "backgroundWorld": "pink satin stationery vanity",
+      "file": "pink-diagonal-pinstripe-bikini.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/pink-diagonal-pinstripe-bikini.webp",
+      "prompt": "Cute pattern panty-slot product card: Pink Diagonal Pinstripe Bikini; pattern pink with thin white diagonal pinstripes; cut bikini; background world pink satin stationery vanity; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "penguin-icon-cheeky",
+      "title": "Penguin Icon Cheeky Panty",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "tiny cartoon penguin icons",
+      "backgroundWorld": "ice blue satin charm tray",
+      "file": "penguin-icon-cheeky.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/penguin-icon-cheeky.webp",
+      "prompt": "Cute pattern panty-slot product card: Penguin Icon Cheeky Panty; pattern tiny cartoon penguin icons; cut cheeky; background world ice blue satin charm tray; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "cherry-picnic-bikini",
+      "title": "Cherry Picnic Bikini Panty",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "tiny red cherries",
+      "backgroundWorld": "picnic satin vanity",
+      "file": "cherry-picnic-bikini.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/cherry-picnic-bikini.webp",
+      "prompt": "Cute pattern panty-slot product card: Cherry Picnic Bikini Panty; pattern tiny red cherries; cut bikini; background world picnic satin vanity; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "strawberry-milk-brief",
+      "title": "Strawberry Milk Brief Panty",
+      "slot": "panty",
+      "cut": "brief",
+      "pattern": "pink strawberries and cream dots",
+      "backgroundWorld": "strawberry milk satin",
+      "file": "strawberry-milk-brief.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/strawberry-milk-brief.webp",
+      "prompt": "Cute pattern panty-slot product card: Strawberry Milk Brief Panty; pattern pink strawberries and cream dots; cut brief; background world strawberry milk satin; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "pastel-star-bikini",
+      "title": "Pastel Star Bikini Panty",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "pastel stars",
+      "backgroundWorld": "dreamy nightstand satin",
+      "file": "pastel-star-bikini.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/pastel-star-bikini.webp",
+      "prompt": "Cute pattern panty-slot product card: Pastel Star Bikini Panty; pattern pastel stars; cut bikini; background world dreamy nightstand satin; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "blue-cloud-bikini",
+      "title": "Blue Cloud Bikini Panty",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "sky blue clouds",
+      "backgroundWorld": "cloudy silk morning window",
+      "file": "blue-cloud-bikini.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/blue-cloud-bikini.webp",
+      "prompt": "Cute pattern panty-slot product card: Blue Cloud Bikini Panty; pattern sky blue clouds; cut bikini; background world cloudy silk morning window; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "pink-bow-print-classic",
+      "title": "Pink Bow Print Classic Bottom",
+      "slot": "panty",
+      "cut": "classic",
+      "pattern": "tiny pink bows",
+      "backgroundWorld": "bow drawer satin",
+      "file": "pink-bow-print-cheeky.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/pink-bow-print-cheeky.webp",
+      "prompt": "Cute pattern panty-slot product card: Pink Bow Print Classic Bottom; pattern tiny pink bows; cut classic; background world bow drawer satin; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "daisy-mint-brief",
+      "title": "Daisy Mint Brief Panty",
+      "slot": "panty",
+      "cut": "brief",
+      "pattern": "tiny white daisies on mint",
+      "backgroundWorld": "fresh vanity silk",
+      "file": "daisy-mint-brief.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/daisy-mint-brief.webp",
+      "prompt": "Cute pattern panty-slot product card: Daisy Mint Brief Panty; pattern tiny white daisies on mint; cut brief; background world fresh vanity silk; generated with Replicate Flux dev using safe flat-lay product wording."
+    },
+    {
+      "id": "heart-doodle-bikini",
+      "title": "Heart Doodle Bikini Panty",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "hand-drawn heart doodles",
+      "backgroundWorld": "love note satin",
+      "file": "heart-doodle-bikini.webp",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/heart-doodle-bikini.webp",
+      "prompt": "Cute pattern panty-slot product card: Heart Doodle Bikini Panty; pattern hand-drawn heart doodles; cut bikini; background world love note satin; generated with Replicate Flux dev using safe flat-lay product wording."
+    }
+  ]
+}

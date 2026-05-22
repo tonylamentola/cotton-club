@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:32:01.894Z",
+  "index": 121,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "hat-cream-bucket",
+    "title": "Cream Bucket Hat",
+    "slot": "accessory",
+    "collection": "Everyday America Hats",
+    "tags": [
+      "hat",
+      "bucket hat",
+      "cream",
+      "summer",
+      "goofy"
+    ],
+    "addPrompt": "cream cotton bucket hat, soft brim, playful summer styling",
+    "boostLabel": "Cute goofy +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women fashion accessory product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Cream Bucket Hat collectible for the accessory slot. Exact design cue: cream cotton bucket hat, soft brim, playful summer styling. Collection mood: Everyday America Hats. Tags: hat, bucket hat, cream, summer, goofy. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/hats-accessories/hat-cream-bucket.png"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pilot-nails-pink-chrome-almond",
+  "name": "Pink Chrome Almond Nails",
+  "slot": "nails",
+  "collection": "Retail Pilot Beauty",
+  "tags": [
+    "pilot-100",
+    "nails",
+    "palette-pink",
+    "vibe-glam",
+    "occasion-date"
+  ],
+  "addPrompt": [
+    "medium almond pink chrome nails, pearly reflective finish, matching soft pink pedicure"
+  ],
+  "boostLabel": "Chrome +5",
+  "boosts": {
+    "reputation": 3,
+    "fame": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only nail style product card for \"Pink Chrome Almond Nails\". Exact design: medium almond pink chrome nails, pearly reflective finish, matching soft pink pedicure. Match metadata to express visually: nails, palette-pink, vibe-glam, occasion-date. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "w6b97hfmqnrmr0cy4kd9rwwn0r",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/beauty/pilot-nails-pink-chrome-almond.png"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pilot-pants-olive-cargo",
+  "name": "Olive Cargo Pants",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "cargo",
+    "pants",
+    "palette-olive",
+    "palette-green",
+    "fabric-twill",
+    "vibe-casual",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "olive green cargo pants, relaxed straight leg, side pockets, utility waistband"
+  ],
+  "boostLabel": "Cargo +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Olive Cargo Pants\". Exact design: olive green cargo pants, relaxed straight leg, side pockets, utility waistband. Match metadata to express visually: cargo, pants, palette-olive, palette-green, fabric-twill, vibe-casual, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "czvjw941msrmr0cy4kaaw6s9e8",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-olive-cargo.png"
+}

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:05:51.284Z",
+  "index": 35,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "ivory-lace-gloves",
+    "title": "Ivory Lace Gloves",
+    "slot": "accessory",
+    "group": "accessories",
+    "cut": "lace gloves",
+    "pattern": "ivory fingerless lace gloves",
+    "detail": "scalloped wrist edge, floral lace, delicate old boudoir styling",
+    "backdrop": "ivory glove box, lace card, pearl pins"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage fashion accessory product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Ivory Lace Gloves accessory-slot collectible. Silhouette/type: lace gloves, clean full product flat-lay view. Material/pattern: ivory fingerless lace gloves. Details: scalloped wrist edge, floral lace, delicate old boudoir styling. Vintage styling world: ivory glove box, lace card, pearl pins. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-ivory-lace-gloves-card.png"
+}

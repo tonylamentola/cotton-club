@@ -1,0 +1,28 @@
+{
+  "id": "pilot-top-black-cropped-tee",
+  "name": "Black Cropped Tee",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "shirt",
+    "tee",
+    "crop top",
+    "palette-black",
+    "fabric-cotton",
+    "vibe-basic",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "black cropped cotton t-shirt, boxy short fit, clean crew neck, everyday closet staple"
+  ],
+  "boostLabel": "Crop tee +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Black Cropped Tee\". Exact design: black cropped cotton t-shirt, boxy short fit, clean crew neck, everyday closet staple. Match metadata to express visually: shirt, tee, crop top, palette-black, fabric-cotton, vibe-basic, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "vv7vnssh21rmt0cy4k8sxssycg",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-black-cropped-tee.png"
+}

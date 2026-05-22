@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-05-11T00:59:51.441Z",
+  "batchIndex": 8,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "jeans-light-wash-bootcut",
+      "title": "Light Wash Bootcut Jeans",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "jeans",
+        "denim",
+        "light wash",
+        "bootcut",
+        "casual"
+      ],
+      "addPrompt": [
+        "light wash bootcut jeans, mid-rise waist, soft worn denim, classic pocket stitching, everyday mall denim styling"
+      ],
+      "boostLabel": "Bootcut +5",
+      "boosts": {
+        "comfort": 3,
+        "reputation": 2
+      }
+    },
+    {
+      "id": "jeans-dark-skinny",
+      "title": "Dark Skinny Jeans",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "jeans",
+        "denim",
+        "dark wash",
+        "skinny",
+        "casual"
+      ],
+      "addPrompt": [
+        "dark indigo skinny jeans, clean ankle length, minimal distressing, polished everyday denim"
+      ],
+      "boostLabel": "Dark denim +5",
+      "boosts": {
+        "reputation": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "pants-khaki-wide-leg-chino",
+      "title": "Khaki Wide-Leg Chinos",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "pants",
+        "khaki",
+        "chino",
+        "wide leg",
+        "casual"
+      ],
+      "addPrompt": [
+        "khaki wide-leg chino pants, high waist, clean pleats, casual old-navy-inspired cotton twill"
+      ],
+      "boostLabel": "Chino +5",
+      "boosts": {
+        "reputation": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "pants-olive-cargo-pocket",
+      "title": "Olive Cargo Pocket Pants",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "pants",
+        "cargo",
+        "olive",
+        "pockets",
+        "casual"
+      ],
+      "addPrompt": [
+        "olive cargo pants, roomy straight leg, flap pockets, cotton twill, casual utility mall styling"
+      ],
+      "boostLabel": "Cargo +5",
+      "boosts": {
+        "comfort": 3,
+        "fame": 2
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-08.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-light-wash-bootcut.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-dark-skinny.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-khaki-wide-leg-chino.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-olive-cargo-pocket.png"
+  ]
+}

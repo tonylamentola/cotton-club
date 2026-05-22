@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:35:33.711Z",
+  "index": 175,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "jewelry-rhinestone-hoops",
+    "title": "Rhinestone Hoops",
+    "slot": "accessory",
+    "collection": "Doll Studio Jewelry",
+    "tags": [
+      "jewelry",
+      "earrings",
+      "rhinestone",
+      "shine"
+    ],
+    "addPrompt": "sparkly rhinestone hoop earrings, bright club jewelry detail",
+    "boostLabel": "Sparkle +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women fashion accessory product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Rhinestone Hoops collectible for the accessory slot. Exact design cue: sparkly rhinestone hoop earrings, bright club jewelry detail. Collection mood: Doll Studio Jewelry. Tags: jewelry, earrings, rhinestone, shine. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/accessories/jewelry-rhinestone-hoops.png"
+}

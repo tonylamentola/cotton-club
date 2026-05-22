@@ -1,0 +1,27 @@
+{
+  "id": "pilot-swim-cobalt-one-piece",
+  "name": "Cobalt One-Piece Suit",
+  "slot": "swim",
+  "collection": "Retail Pilot Swim",
+  "tags": [
+    "pilot-100",
+    "swim",
+    "one-piece",
+    "palette-blue",
+    "fabric-swim",
+    "vibe-resort",
+    "occasion-beach"
+  ],
+  "addPrompt": [
+    "cobalt blue one-piece swimsuit, square neckline, medium coverage, clean resort styling"
+  ],
+  "boostLabel": "One-piece +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only swimwear product for \"Cobalt One-Piece Suit\". Exact design: cobalt blue one-piece swimsuit, square neckline, medium coverage, clean resort styling. Match metadata to express visually: swim, one-piece, palette-blue, fabric-swim, vibe-resort, occasion-beach. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "ze0sgqsj6srmt0cy4kcsnt7d34",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-cobalt-one-piece.png"
+}

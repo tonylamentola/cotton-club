@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-05-11T01:05:17.699Z",
+  "index": 21,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "top-white-eyelet-cami",
+    "title": "White Eyelet Cami",
+    "slot": "outfit",
+    "collection": "Mall Closet Basics",
+    "tags": [
+      "top",
+      "cami",
+      "white",
+      "eyelet",
+      "summer",
+      "light"
+    ],
+    "addPrompt": [
+      "white cotton eyelet camisole, light airy fabric, opaque lining, tiny scalloped straps, sweet summer mall styling"
+    ],
+    "boostLabel": "Eyelet +5",
+    "boosts": {
+      "reputation": 3,
+      "love": 2
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only women fashion top or outfit product for \"White Eyelet Cami\". Exact design: white cotton eyelet camisole, light airy fabric, opaque lining, tiny scalloped straps, sweet summer mall styling. Tags to preserve visually: top, cami, white, eyelet, summer, light. No person, no model, no body, no face, no skin. Use a hanger, premium flat lay, boutique display form, or product-display styling only. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: Cotton Club everyday mall closet, pink-and-white boutique fitting-room styling, soft catalog lighting, trendy accessible basics like a polished mall retailer. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-white-eyelet-cami.png"
+}

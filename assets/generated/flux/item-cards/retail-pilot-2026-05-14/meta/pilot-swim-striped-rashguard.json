@@ -1,0 +1,28 @@
+{
+  "id": "pilot-swim-striped-rashguard",
+  "name": "Striped Rashguard Set",
+  "slot": "swim",
+  "collection": "Retail Pilot Swim",
+  "tags": [
+    "pilot-100",
+    "swim",
+    "rashguard",
+    "stripe",
+    "palette-blue",
+    "fabric-swim",
+    "vibe-athletic",
+    "occasion-beach"
+  ],
+  "addPrompt": [
+    "blue and white striped cropped rashguard swim set, sporty long sleeves, matching swim bottom"
+  ],
+  "boostLabel": "Surf set +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only swimwear product for \"Striped Rashguard Set\". Exact design: blue and white striped cropped rashguard swim set, sporty long sleeves, matching swim bottom. Match metadata to express visually: swim, rashguard, stripe, palette-blue, fabric-swim, vibe-athletic, occasion-beach. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "anpxwhqsfxrmt0cy4kcr38h8w0",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-striped-rashguard.png"
+}

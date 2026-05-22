@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-05-08T02:56:31.475Z",
+  "model": "black-forest-labs/flux-dev",
+  "sourceSelection": 5,
+  "sourceTitle": "Cherry Picnic V-cut",
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Cherry Picnic V-cut panty-slot collectible: pastel blush white fabric with many tiny red cherry icons and subtle cream dots. V-cut silhouette with sharp angled waistline, high-leg sides, clean front panel, tasteful fashion product styling. Thin red satin edging, delicate white lace trim, one tiny centered bow only, bows must be small and refined. Classy sexy but not explicit, silky picnic background with folded satin, cherry charm, pearl pin, soft rose light. Vertical 3:4 game asset, premium realistic product render, crisp fabric texture, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.5,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Cherry Picnic V-cut panty-slot collectible: pastel blush white fabric with many tiny red cherry icons and subtle cream dots. V-cut silhouette with sharp angled waistline, high-leg sides, clean front panel, tasteful fashion product styling. Thin red satin edging, delicate white lace trim, one tiny centered bow only, bows must be small and refined. Classy sexy but not explicit, silky picnic background with folded satin, cherry charm, pearl pin, soft rose light. Vertical 3:4 game asset, premium realistic product render, crisp fabric texture, no text, no logo, no watermark.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/selected-cards/item-cherry-picnic-v-cut-card.webp",
+  "predictionId": "pbf6cn6rtdrmr0cy0p1vddbr6w"
+}

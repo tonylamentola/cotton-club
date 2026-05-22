@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-05-11T00:59:51.967Z",
+  "batchIndex": 11,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "socks-white-lace-crew",
+      "title": "White Lace Crew Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "white",
+        "lace",
+        "crew",
+        "light"
+      ],
+      "addPrompt": [
+        "white cotton crew socks with light lace cuff, opaque ribbed knit, tiny satin bow, sweet closet detail"
+      ],
+      "boostLabel": "Lace socks +4",
+      "boosts": {
+        "comfort": 3,
+        "love": 1
+      }
+    },
+    {
+      "id": "socks-gray-varsity-stripe",
+      "title": "Gray Varsity Stripe Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "gray",
+        "varsity",
+        "stripe",
+        "crew"
+      ],
+      "addPrompt": [
+        "heather gray crew socks with navy varsity stripes, opaque athletic cotton, casual sneaker styling"
+      ],
+      "boostLabel": "Varsity socks +4",
+      "boosts": {
+        "comfort": 4
+      }
+    },
+    {
+      "id": "socks-pastel-check-anklet",
+      "title": "Pastel Checker Anklets",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "pastel",
+        "checker",
+        "ankle",
+        "pattern"
+      ],
+      "addPrompt": [
+        "pastel pink and mint checkerboard anklet socks, soft cotton, white rib cuff, playful pattern"
+      ],
+      "boostLabel": "Checker +4",
+      "boosts": {
+        "love": 2,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "socks-black-star-mesh",
+      "title": "Black Star Mesh Socks",
+      "slot": "hosiery",
+      "collection": "Sock Drawer Patterns",
+      "tags": [
+        "socks",
+        "black",
+        "mesh",
+        "star",
+        "sheer"
+      ],
+      "addPrompt": [
+        "black sheer mesh ankle socks with tiny silver stars, light transparency, scalloped cuff"
+      ],
+      "boostLabel": "Star mesh +5",
+      "boosts": {
+        "fame": 4,
+        "love": 1
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-11.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-white-lace-crew.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-gray-varsity-stripe.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-pastel-check-anklet.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/socks-black-star-mesh.png"
+  ]
+}

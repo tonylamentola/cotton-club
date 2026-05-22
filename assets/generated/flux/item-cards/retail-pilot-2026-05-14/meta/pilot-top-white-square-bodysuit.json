@@ -1,0 +1,26 @@
+{
+  "id": "pilot-top-white-square-bodysuit",
+  "name": "White Square-Neck Bodysuit",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "bodysuit",
+    "palette-white",
+    "fabric-smooth",
+    "vibe-basic",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "white square-neck bodysuit, smooth fitted fabric, sleeveless clean neckline, tucked-in silhouette"
+  ],
+  "boostLabel": "Bodysuit +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"White Square-Neck Bodysuit\". Exact design: white square-neck bodysuit, smooth fitted fabric, sleeveless clean neckline, tucked-in silhouette. Match metadata to express visually: bodysuit, palette-white, fabric-smooth, vibe-basic, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "3tr7brzt6hrmy0cy4k8rhpsxhw",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-white-square-bodysuit.png"
+}

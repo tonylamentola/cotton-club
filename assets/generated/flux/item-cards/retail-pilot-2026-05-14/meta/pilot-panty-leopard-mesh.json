@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-leopard-mesh",
+  "name": "Leopard Mesh Cheeky",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-leopard-mesh",
+    "palette-tan",
+    "palette-black",
+    "fabric-mesh",
+    "vibe-glam",
+    "vibe-club",
+    "occasion-night-out",
+    "cut-cheeky"
+  ],
+  "addPrompt": [
+    "tan leopard mesh cheeky panty, black trim, playful club styling"
+  ],
+  "boostLabel": "Leopard Mesh +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Leopard Mesh Cheeky\". Exact design: tan leopard mesh cheeky panty, black trim, playful club styling. Match metadata to express visually: panty, panties, set-leopard-mesh, palette-tan, palette-black, fabric-mesh, vibe-glam, vibe-club, occasion-night-out, cut-cheeky. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "wc8jtvf901rmr0cy4k6ssntt7g",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-leopard-mesh.png"
+}

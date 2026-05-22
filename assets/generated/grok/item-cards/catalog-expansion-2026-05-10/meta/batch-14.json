@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-05-11T00:59:52.498Z",
+  "batchIndex": 14,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "costume-vampire-velvet-cape",
+      "title": "Velvet Vampire Cape Dress",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "vampire",
+        "red",
+        "black",
+        "velvet",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: black velvet vampire mini dress with red satin-lined cape, lace collar, opaque bodice, gothic theatre styling; full-attire rule, only this appears"
+      ],
+      "boostLabel": "Vampire +8",
+      "boosts": {
+        "fame": 6,
+        "reputation": 2
+      }
+    },
+    {
+      "id": "costume-black-cat-velvet-set",
+      "title": "Black Cat Velvet Set",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "cat",
+        "black",
+        "velvet",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: black velvet cat bodysuit with tail, cat-ear headband, gloves, and boots integrated; full-attire rule, replaces all separate visible wardrobe"
+      ],
+      "boostLabel": "Black cat +8",
+      "boosts": {
+        "fame": 6,
+        "love": 2
+      }
+    },
+    {
+      "id": "costume-space-cadet-silver",
+      "title": "Silver Space Cadet Costume",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "space",
+        "silver",
+        "metallic",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: silver metallic space cadet mini dress, white go-go boots, star belt, opaque futuristic styling; full-attire rule, hides other clothing"
+      ],
+      "boostLabel": "Space +8",
+      "boosts": {
+        "fame": 7,
+        "reputation": 1
+      }
+    },
+    {
+      "id": "costume-pirate-corset-dress",
+      "title": "Pirate Corset Dress",
+      "slot": "outfit",
+      "collection": "Halloween Costume Rack",
+      "tags": [
+        "costume",
+        "halloween",
+        "pirate",
+        "corset",
+        "brown",
+        "cream",
+        "full-attire"
+      ],
+      "addPrompt": [
+        "full Halloween costume: brown pirate corset dress with cream poet sleeves, striped sash, boots, and tiny tricorn hat; full-attire rule, only this appears"
+      ],
+      "boostLabel": "Pirate +7",
+      "boosts": {
+        "fame": 5,
+        "adventureLuck": 2
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-14.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-vampire-velvet-cape.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-black-cat-velvet-set.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-space-cadet-silver.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-pirate-corset-dress.png"
+  ]
+}

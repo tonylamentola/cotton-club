@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-05-08T03:57:17.328Z",
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "prompt": "Photorealistic premium swimwear editorial photo, real camera look, not illustration, not cartoon, not digital painting, not anime. Fictional adult woman Lucy age 24, mature adult proportions, messy tousled brown hair, visible adult orthodontic braces in a soft smile, soft glam makeup. Top: all-white fitted athletic sports bra, clearly a sports bra, no tank top, no camisole, no long shirt, no loose top, no racer tank. Bottom: Pastel Star T-back thong-style swim bottom, white and pale pastel fabric with tiny pastel star icons, high-leg sides, narrow center-back strap silhouette, minimal rear fabric, fully covered and non-explicit. No side-tie bows, no full coverage bikini bottom, no cheeky brief, no shorts. The lower piece must read as a narrow-back thong swim bottom from the rear three-quarter view. Pose: tasteful sexy swimwear editorial pose, slight back arch, rear three-quarter over-the-shoulder angle, hand on hip, confident flirty expression, full body visible. Classy pink satin closet and pool cabana setting, realistic skin texture, editorial lighting, high fidelity fabric pattern. No nudity, no explicit content, no text, no logo, no border, no UI frame. Avoid cartoon, doll-like skin, exaggerated anatomy.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/tryon-tests/grok-lucy-pastel-star-thong-white-sports-bra-v2.png",
+  "responseId": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-navy-sport",
+  "name": "Navy Sport Sport Bikini",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-navy-sport",
+    "palette-navy",
+    "palette-blue",
+    "fabric-jersey",
+    "fabric-performance",
+    "vibe-athletic",
+    "occasion-gym",
+    "cut-sport-bikini"
+  ],
+  "addPrompt": [
+    "navy sporty bikini panty, smooth athletic fabric, white stripe waistband"
+  ],
+  "boostLabel": "Navy Sport +5",
+  "boosts": {
+    "comfort": 5,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Navy Sport Sport Bikini\". Exact design: navy sporty bikini panty, smooth athletic fabric, white stripe waistband. Match metadata to express visually: panty, panties, set-navy-sport, palette-navy, palette-blue, fabric-jersey, fabric-performance, vibe-athletic, occasion-gym, cut-sport-bikini. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "c5ehe7krzsrmt0cy4k4swadf5m",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-navy-sport.png"
+}

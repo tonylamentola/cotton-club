@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-pink-cotton",
+  "name": "Pink Cotton Bikini",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-pink-cotton",
+    "palette-pink",
+    "fabric-cotton",
+    "fabric-jersey",
+    "vibe-basic",
+    "vibe-cute",
+    "occasion-everyday",
+    "cut-bikini"
+  ],
+  "addPrompt": [
+    "baby pink cotton bikini panty, simple elastic trim, everyday moderate coverage"
+  ],
+  "boostLabel": "Pink Cotton +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Pink Cotton Bikini\". Exact design: baby pink cotton bikini panty, simple elastic trim, everyday moderate coverage. Match metadata to express visually: panty, panties, set-pink-cotton, palette-pink, fabric-cotton, fabric-jersey, vibe-basic, vibe-cute, occasion-everyday, cut-bikini. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "ezrtct9bh5rmw0cy4k69vmnhm4",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-pink-cotton.png"
+}

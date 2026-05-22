@@ -1,0 +1,26 @@
+{
+  "id": "pilot-accessory-tortoise-claw-clip",
+  "name": "Tortoise Claw Clip",
+  "slot": "accessory",
+  "collection": "Retail Pilot Accessories",
+  "tags": [
+    "pilot-100",
+    "hair accessory",
+    "claw clip",
+    "palette-brown",
+    "vibe-casual",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "tortoise shell claw clip, glossy acetate, medium hair accessory shape"
+  ],
+  "boostLabel": "Clip +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Tortoise Claw Clip\". Exact design: tortoise shell claw clip, glossy acetate, medium hair accessory shape. Match metadata to express visually: hair accessory, claw clip, palette-brown, vibe-casual, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "d5dem5peznrmy0cy4kbs415h1r",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-tortoise-claw-clip.png"
+}

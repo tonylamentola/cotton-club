@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-05-08T02:46:31.377Z",
+  "model": "asiryan/realistic-vision-v6.0-b1",
+  "predictionId": "fgy31fjj7xrmy0cy0nwv6kb54r",
+  "input": {
+    "prompt": "premium mobile game avatar card, fictional adult woman Lucy age 24, realistic fashion editorial, full body head to toe standing pose, classy cute glow up game art, she wears a pastel pink strawberry milk matching swim set, modest covered crop swim top and high waisted full coverage swim brief bottom, the swim brief bottom must have a brief cut with high waist, full coverage front, visible waistband, rounded leg openings, not shorts, not skirt, not low rise bikini, fabric pattern must be clear: pastel strawberry milk pink base, many tiny red strawberry icons, cream white polka dots, thin white lace trim, one tiny centered bow only, same strawberry and cream dot pattern on top and bottom, pattern visible and repeated, cute but classy, Lucy has long brown hair, soft makeup, confident smile, pool cabana dressing room, strawberry milk satin accents, collectible character card lighting",
+    "negative_prompt": "shorts, boyshorts, skirt, solid pink outfit, plain fabric, large bow, oversized bow, random floral pattern, leopard print, hearts, stripes, missing strawberry pattern, low rise bikini, thong, string side ties, text, watermark, logo, cropped body, extra people, distorted hands, distorted legs, blurry, nude, explicit",
+    "width": 768,
+    "height": 1024,
+    "num_inference_steps": 35,
+    "guidance_scale": 6,
+    "scheduler": "DPMSolverMultistep"
+  },
+  "prompt": "premium mobile game avatar card, fictional adult woman Lucy age 24, realistic fashion editorial, full body head to toe standing pose, classy cute glow up game art, she wears a pastel pink strawberry milk matching swim set, modest covered crop swim top and high waisted full coverage swim brief bottom, the swim brief bottom must have a brief cut with high waist, full coverage front, visible waistband, rounded leg openings, not shorts, not skirt, not low rise bikini, fabric pattern must be clear: pastel strawberry milk pink base, many tiny red strawberry icons, cream white polka dots, thin white lace trim, one tiny centered bow only, same strawberry and cream dot pattern on top and bottom, pattern visible and repeated, cute but classy, Lucy has long brown hair, soft makeup, confident smile, pool cabana dressing room, strawberry milk satin accents, collectible character card lighting",
+  "negative_prompt": "shorts, boyshorts, skirt, solid pink outfit, plain fabric, large bow, oversized bow, random floral pattern, leopard print, hearts, stripes, missing strawberry pattern, low rise bikini, thong, string side ties, text, watermark, logo, cropped body, extra people, distorted hands, distorted legs, blurry, nude, explicit",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-tests/lucy-strawberry-milk-brief-fidelity-v2.webp"
+}

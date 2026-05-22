@@ -1,0 +1,28 @@
+{
+  "id": "pilot-bra-ivory-lace",
+  "name": "Ivory Lace Balconette Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-ivory-lace",
+    "palette-ivory",
+    "fabric-lace",
+    "vibe-romantic",
+    "occasion-date",
+    "cut-balconette-bra"
+  ],
+  "addPrompt": [
+    "ivory lace balconette bra, scalloped lace cups, delicate straps"
+  ],
+  "boostLabel": "Ivory Lace +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Ivory Lace Balconette Bra\". Exact design: ivory lace balconette bra, scalloped lace cups, delicate straps. Match metadata to express visually: bra, set-ivory-lace, palette-ivory, fabric-lace, vibe-romantic, occasion-date, cut-balconette-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "x0exq71s5hrmt0cy4k5sypar2w",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-ivory-lace.png"
+}

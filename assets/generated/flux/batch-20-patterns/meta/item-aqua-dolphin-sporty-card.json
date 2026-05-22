@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.187Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "aqua-dolphin-sporty",
+    "title": "Aqua Dolphin Sporty",
+    "set": "Aqua Dolphin",
+    "cut": "sporty brief",
+    "pattern": "aqua performance fabric with tiny white dolphin icons",
+    "detail": "clean white sport waistband, no bow",
+    "backdrop": "pool-blue silk with water shimmer and shell charm"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Aqua Dolphin Sporty panty-slot collectible. Cut: sporty brief, clearly distinct silhouette, clean front product view. Fabric pattern: aqua performance fabric with tiny white dolphin icons. Details: clean white sport waistband, no bow. Bows must be tiny, subtle, and refined; never oversized. Background: pool-blue silk with water shimmer and shell charm, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-aqua-dolphin-sporty-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-aqua-dolphin-sporty-card.webp"
+}

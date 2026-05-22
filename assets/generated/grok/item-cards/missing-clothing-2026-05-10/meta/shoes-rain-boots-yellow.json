@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:30:54.822Z",
+  "index": 103,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "shoes-rain-boots-yellow",
+    "title": "Yellow Rain Boots",
+    "slot": "shoes",
+    "collection": "Everyday America Shoes",
+    "tags": [
+      "shoes",
+      "boots",
+      "yellow",
+      "rain",
+      "spring",
+      "goofy"
+    ],
+    "addPrompt": "yellow rubber rain boots, glossy waterproof finish, playful rainy-day styling",
+    "boostLabel": "Rainy cute +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women shoes or footwear product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Yellow Rain Boots collectible for the shoes slot. Exact design cue: yellow rubber rain boots, glossy waterproof finish, playful rainy-day styling. Collection mood: Everyday America Shoes. Tags: shoes, boots, yellow, rain, spring, goofy. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/shoes/shoes-rain-boots-yellow.png"
+}

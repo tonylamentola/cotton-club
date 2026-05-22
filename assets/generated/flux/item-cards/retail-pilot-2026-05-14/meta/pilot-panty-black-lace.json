@@ -1,0 +1,30 @@
+{
+  "id": "pilot-panty-black-lace",
+  "name": "Black Lace Thong",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-black-lace",
+    "palette-black",
+    "fabric-lace",
+    "vibe-romantic",
+    "vibe-noir",
+    "occasion-date",
+    "cut-thong"
+  ],
+  "addPrompt": [
+    "black lace thong, scalloped waist, narrow back coverage"
+  ],
+  "boostLabel": "Black Lace +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Black Lace Thong\". Exact design: black lace thong, scalloped waist, narrow back coverage. Match metadata to express visually: panty, panties, set-black-lace, palette-black, fabric-lace, vibe-romantic, vibe-noir, occasion-date, cut-thong. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "s4bybcp9ssrmr0cy4k5vfx6cg8",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-black-lace.png"
+}

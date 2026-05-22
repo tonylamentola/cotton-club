@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-05-13T01:47:30.331Z",
+  "prompt": "Adult fictional fashion model, age 24, full body vertical Instagram-style outfit photo. Random coordinated outfit: heather gray cropped sweatshirt, light wash high-waist straight jeans, white low-top sneakers, small gold hoop earrings, soft pink claw clip, natural makeup. Bright boutique dressing room with pastel pink accents, clean mirror, flattering daylight, candid but polished model pose, face fully visible, head to toe in frame, stylish realistic fashion photography, no text, no watermark, no nudity.",
+  "aspect_ratio": "3:4",
+  "resolution": "1k",
+  "outputs": [
+    {
+      "model": "grok-imagine-image",
+      "slug": "cheap-grok-imagine-image",
+      "file": "/Users/anthonylamentola/glowup-game/assets/generated/grok/comparisons/cheap-vs-quality-2026-05-13/cheap-grok-imagine-image.png"
+    },
+    {
+      "model": "grok-imagine-image-quality",
+      "slug": "quality-grok-imagine-image-quality",
+      "file": "/Users/anthonylamentola/glowup-game/assets/generated/grok/comparisons/cheap-vs-quality-2026-05-13/quality-grok-imagine-image-quality.png"
+    }
+  ]
+}

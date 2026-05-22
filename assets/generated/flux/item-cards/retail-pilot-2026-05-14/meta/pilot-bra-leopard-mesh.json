@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-leopard-mesh",
+  "name": "Leopard Mesh Mesh Demi Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-leopard-mesh",
+    "palette-tan",
+    "palette-black",
+    "fabric-mesh",
+    "vibe-glam",
+    "vibe-club",
+    "occasion-night-out",
+    "cut-mesh-demi-bra"
+  ],
+  "addPrompt": [
+    "tan leopard mesh demi bra, black trim, sheer-pattern effect on product only"
+  ],
+  "boostLabel": "Leopard Mesh +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Leopard Mesh Mesh Demi Bra\". Exact design: tan leopard mesh demi bra, black trim, sheer-pattern effect on product only. Match metadata to express visually: bra, set-leopard-mesh, palette-tan, palette-black, fabric-mesh, vibe-glam, vibe-club, occasion-night-out, cut-mesh-demi-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "ergxqvnncnrmw0cy4k6tjatdfm",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-leopard-mesh.png"
+}

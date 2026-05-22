@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-red-modal",
+  "name": "Red Modal Cheeky Bikini",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-red-modal",
+    "palette-red",
+    "fabric-modal",
+    "fabric-smooth",
+    "vibe-everyday",
+    "vibe-romantic",
+    "occasion-date",
+    "cut-cheeky-bikini"
+  ],
+  "addPrompt": [
+    "red modal cheeky bikini panty, smooth soft fabric, delicate waistband"
+  ],
+  "boostLabel": "Red Modal +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Red Modal Cheeky Bikini\". Exact design: red modal cheeky bikini panty, smooth soft fabric, delicate waistband. Match metadata to express visually: panty, panties, set-red-modal, palette-red, fabric-modal, fabric-smooth, vibe-everyday, vibe-romantic, occasion-date, cut-cheeky-bikini. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "5exakht2f5rmw0cy4k5bjp69nc",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-red-modal.png"
+}

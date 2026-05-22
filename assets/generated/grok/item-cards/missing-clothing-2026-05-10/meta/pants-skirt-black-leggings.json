@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:29:57.160Z",
+  "index": 88,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-skirt-black-leggings",
+    "title": "Black Skirt + Leggings",
+    "slot": "pants",
+    "collection": "Everyday America Skirts",
+    "tags": [
+      "skirt",
+      "leggings",
+      "black",
+      "fall",
+      "casual"
+    ],
+    "addPrompt": "black skater skirt worn over opaque black leggings, clean layered fall styling, fully covers underwear",
+    "boostLabel": "Layered +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women skirt or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Black Skirt + Leggings collectible for the pants slot. Exact design cue: black skater skirt worn over opaque black leggings, clean layered fall styling, fully covers underwear. Collection mood: Everyday America Skirts. Tags: skirt, leggings, black, fall, casual. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-skirt-black-leggings.png"
+}

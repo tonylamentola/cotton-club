@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:15:29.355Z",
+  "index": 11,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "cream-knit-lounge-pants",
+    "title": "Cream Knit Lounge Pants",
+    "slot": "pants",
+    "group": "pants",
+    "cut": "lounge pants",
+    "pattern": "cream ribbed knit lounge fabric",
+    "detail": "wide-leg drape, ivory drawstring, cozy premium texture",
+    "backdrop": "cream sweater drawer with pearl hair clip and candle glow"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only pants / bottoms product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Cream Knit Lounge Pants pants-slot collectible. Silhouette/type: lounge pants, clean full product flat-lay view. Material/pattern: cream ribbed knit lounge fabric. Details: wide-leg drape, ivory drawstring, cozy premium texture. Background world: cream sweater drawer with pearl hair clip and candle glow. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium girly mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/pants-tattoos-drop/pants/xai-pants-tattoos-cream-knit-lounge-pants-card.png"
+}

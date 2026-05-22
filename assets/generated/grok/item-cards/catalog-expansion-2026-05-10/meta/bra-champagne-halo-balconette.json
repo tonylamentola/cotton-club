@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-11T01:04:06.433Z",
+  "index": 3,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "bra-champagne-halo-balconette",
+    "title": "Champagne Halo Balconette",
+    "slot": "bra",
+    "collection": "Boudoir Angel Era",
+    "tags": [
+      "boudoir",
+      "angel-era",
+      "bra",
+      "balconette",
+      "champagne",
+      "satin",
+      "opaque",
+      "gold"
+    ],
+    "addPrompt": [
+      "champagne satin balconette bra, opaque molded cups, tiny gold halo rings at straps, ivory lace edge, glossy angel-runway styling"
+    ],
+    "boostLabel": "Halo polish +8",
+    "boosts": {
+      "reputation": 4,
+      "fame": 4
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only adult bra product for \"Champagne Halo Balconette\". Exact design: champagne satin balconette bra, opaque molded cups, tiny gold halo rings at straps, ivory lace edge, glossy angel-runway styling. Tags to preserve visually: boudoir, angel-era, bra, balconette, champagne, satin, opaque, gold. No person, no model, no mannequin, no body, no skin, no torso, no legs, no crotch, no butt, no cleavage. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: deep intimate-velvet boutique world, dark plum silk, champagne highlights, runway-lingerie fantasy, early-2000s angel runway energy without copying any brand, luxurious boudoir product styling. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-champagne-halo-balconette.png"
+}

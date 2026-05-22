@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-05-08T07:07:01.479Z",
+  "index": 22,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pink-champagne-lace-bikini",
+    "title": "Pink Champagne Lace Bikini",
+    "cut": "bikini",
+    "pattern": "pink champagne lace over blush satin",
+    "detail": "scalloped trim, tiny gold bow, soft romantic shine",
+    "backdrop": "champagne-pink silk vanity with bubbles and pearls"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only lingerie fashion product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Pink Champagne Lace Bikini panty-slot collectible. Silhouette: bikini underwear collectible, clear garment cut, clean product flat-lay view. Fabric pattern and material: pink champagne lace over blush satin. Details: scalloped trim, tiny gold bow, soft romantic shine. Bows must be tiny and refined when present, never oversized. Background world: champagne-pink silk vanity with bubbles and pearls. Make the background classy, silky, thematic, premium, and built around the garment. Realistic fabric texture, strong material fidelity, centered full garment, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/panty-drop-50/xai-drop50-pink-champagne-lace-bikini-card.png"
+}

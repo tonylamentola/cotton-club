@@ -1,0 +1,32 @@
+{
+  "id": "pilot-panty-blush-ribbed",
+  "name": "Blush Ribbed High-Leg Brief",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-blush-ribbed",
+    "palette-blush",
+    "palette-pink",
+    "fabric-ribbed",
+    "fabric-cotton",
+    "vibe-soft",
+    "vibe-lounge",
+    "occasion-lounge",
+    "cut-high-leg-brief"
+  ],
+  "addPrompt": [
+    "blush pink ribbed high-leg brief, soft cotton texture, flattering high-cut leg"
+  ],
+  "boostLabel": "Blush Ribbed +5",
+  "boosts": {
+    "comfort": 5,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Blush Ribbed High-Leg Brief\". Exact design: blush pink ribbed high-leg brief, soft cotton texture, flattering high-cut leg. Match metadata to express visually: panty, panties, set-blush-ribbed, palette-blush, palette-pink, fabric-ribbed, fabric-cotton, vibe-soft, vibe-lounge, occasion-lounge, cut-high-leg-brief. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "99bkvmgsqsrmy0cy4k4vk5y7dw",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-blush-ribbed.png"
+}

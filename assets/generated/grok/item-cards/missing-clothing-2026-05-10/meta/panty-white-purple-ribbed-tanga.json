@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-05-10T17:33:22.790Z",
+  "index": 141,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "panty-white-purple-ribbed-tanga",
+    "title": "White Purple Rib Tanga",
+    "slot": "panty",
+    "collection": "Pinstripe Pastel Panty Pack",
+    "tags": [
+      "panty",
+      "panties",
+      "white",
+      "purple",
+      "ribbed",
+      "tanga",
+      "pastel"
+    ],
+    "addPrompt": "white ribbed tanga panty with tiny purple vertical pinstripes, delicate lavender trim, high-leg cut",
+    "boostLabel": "Rib stripe +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only adult panty or swim-bottom style product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. White Purple Rib Tanga collectible for the panty slot. Exact design cue: white ribbed tanga panty with tiny purple vertical pinstripes, delicate lavender trim, high-leg cut. Collection mood: Pinstripe Pastel Panty Pack. Tags: panty, panties, white, purple, ribbed, tanga, pastel. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/panty/panty-white-purple-ribbed-tanga.png"
+}

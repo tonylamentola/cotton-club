@@ -1,0 +1,859 @@
+{
+  "generatedAt": "2026-05-08T07:08:59.926Z",
+  "provider": "xAI",
+  "model": "grok-imagine-image-quality",
+  "elapsedSeconds": 213,
+  "count": 50,
+  "assets": [
+    {
+      "id": "xai-drop50-tropic-orchid-v-string-card",
+      "title": "Tropic Orchid V-String Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "tropic-orchid-v-string",
+      "setName": "Tropic Orchid V-String",
+      "slot": "panty",
+      "cut": "v-string",
+      "pattern": "sunset coral satin with tiny orchid petals and aqua micro dots",
+      "signatureDetails": [
+        "aqua piping, tiny pearl ring accents, glossy shine"
+      ],
+      "backgroundWorld": "tropical silk cabana with orchid petals and turquoise glass beads",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-tropic-orchid-v-string-card.png"
+    },
+    {
+      "id": "xai-drop50-hibiscus-lagoon-bikini-card",
+      "title": "Hibiscus Lagoon Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "hibiscus-lagoon-bikini",
+      "setName": "Hibiscus Lagoon Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "seafoam microfiber with tiny pink hibiscus and lemon specks",
+      "signatureDetails": [
+        "pink elastic piping, smooth matte body, small side bows"
+      ],
+      "backgroundWorld": "lagoon-blue silk with hibiscus petals and wet-shell sparkle",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-hibiscus-lagoon-bikini-card.png"
+    },
+    {
+      "id": "xai-drop50-banana-leaf-cheeky-card",
+      "title": "Banana Leaf Cheeky Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "banana-leaf-cheeky",
+      "setName": "Banana Leaf Cheeky",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "white satin with emerald banana-leaf line art",
+      "signatureDetails": [
+        "emerald picot trim, high-leg cut, subtle shine"
+      ],
+      "backgroundWorld": "green tropical vanity tray with palm shadows and pearl mist",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-banana-leaf-cheeky-card.png"
+    },
+    {
+      "id": "xai-drop50-papaya-satin-tanga-card",
+      "title": "Papaya Satin Tanga Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "papaya-satin-tanga",
+      "setName": "Papaya Satin Tanga",
+      "slot": "panty",
+      "cut": "tanga",
+      "pattern": "papaya-orange satin with tiny cream seed dots",
+      "signatureDetails": [
+        "cream piping, narrow sides, glossy fruit-candy finish"
+      ],
+      "backgroundWorld": "orange silk nest with papaya slices and gold pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-papaya-satin-tanga-card.png"
+    },
+    {
+      "id": "xai-drop50-coconut-lace-hipster-card",
+      "title": "Coconut Lace Hipster Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "coconut-lace-hipster",
+      "setName": "Coconut Lace Hipster",
+      "slot": "panty",
+      "cut": "hipster",
+      "pattern": "coconut white lace with nude lining illusion",
+      "signatureDetails": [
+        "scalloped lace waistband, soft opacity, delicate texture"
+      ],
+      "backgroundWorld": "white beach-resort silk with shells and coconut pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-coconut-lace-hipster-card.png"
+    },
+    {
+      "id": "xai-drop50-dove-ribbon-brief-card",
+      "title": "Dove Ribbon Brief Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "dove-ribbon-brief",
+      "setName": "Dove Ribbon Brief",
+      "slot": "panty",
+      "cut": "brief",
+      "pattern": "powder white cotton with tiny dove-gray bow icons",
+      "signatureDetails": [
+        "thin gray piping, dainty cotton texture, full cute cut"
+      ],
+      "backgroundWorld": "white ribbon drawer with soft gray silk folds",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-dove-ribbon-brief-card.png"
+    },
+    {
+      "id": "xai-drop50-bluebell-eyelet-bikini-card",
+      "title": "Bluebell Eyelet Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "bluebell-eyelet-bikini",
+      "setName": "Bluebell Eyelet Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "pale blue eyelet cotton with tiny white flower holes",
+      "signatureDetails": [
+        "white scallop trim, airy summer texture"
+      ],
+      "backgroundWorld": "bluebell meadow silk tray with porcelain flower charms",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-bluebell-eyelet-bikini-card.png"
+    },
+    {
+      "id": "xai-drop50-rosewater-lace-thong-card",
+      "title": "Rosewater Lace Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "rosewater-lace-thong",
+      "setName": "Rosewater Lace Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "rosewater pink lace over satin",
+      "signatureDetails": [
+        "thin satin waistband, tiny blush bow, semi-sheer lace texture"
+      ],
+      "backgroundWorld": "rosewater silk bath tray with petals and pearl drops",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-rosewater-lace-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-pearl-dot-french-knicker-card",
+      "title": "Pearl Dot French Knicker Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "pearl-dot-french-knicker",
+      "setName": "Pearl Dot French Knicker",
+      "slot": "panty",
+      "cut": "french knicker",
+      "pattern": "ivory silk with tiny pearl polka dots",
+      "signatureDetails": [
+        "loose flutter edge, champagne piping, vintage luxe shine"
+      ],
+      "backgroundWorld": "ivory vanity silk with pearls and perfume glow",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-pearl-dot-french-knicker-card.png"
+    },
+    {
+      "id": "xai-drop50-lavender-macaron-tanga-card",
+      "title": "Lavender Macaron Tanga Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "lavender-macaron-tanga",
+      "setName": "Lavender Macaron Tanga",
+      "slot": "panty",
+      "cut": "tanga",
+      "pattern": "lavender satin with tiny cream macaron icons",
+      "signatureDetails": [
+        "cream lace trim, small lavender bow, candy-gloss finish"
+      ],
+      "backgroundWorld": "macaron-pastel silk patisserie scene with sugar pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-lavender-macaron-tanga-card.png"
+    },
+    {
+      "id": "xai-drop50-black-diamond-mesh-thong-card",
+      "title": "Black Diamond Mesh Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "black-diamond-mesh-thong",
+      "setName": "Black Diamond Mesh Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "black sheer mesh with tiny diamond rhinestone dots",
+      "signatureDetails": [
+        "black satin piping, dramatic high-cut silhouette"
+      ],
+      "backgroundWorld": "black velvet jewelry tray with diamond sparkle",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-black-diamond-mesh-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-scarlet-lacquer-string-card",
+      "title": "Scarlet Lacquer String Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "scarlet-lacquer-string",
+      "setName": "Scarlet Lacquer String",
+      "slot": "panty",
+      "cut": "string panty",
+      "pattern": "scarlet glossy satin with tonal red pin dots",
+      "signatureDetails": [
+        "thin string sides, lacquer shine, tiny gold charm"
+      ],
+      "backgroundWorld": "scarlet lacquer box with gold chains and red silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-scarlet-lacquer-string-card.png"
+    },
+    {
+      "id": "xai-drop50-midnight-corset-high-waist-card",
+      "title": "Midnight Corset High-Waist Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "midnight-corset-high-waist",
+      "setName": "Midnight Corset High-Waist",
+      "slot": "panty",
+      "cut": "high-waist panty",
+      "pattern": "midnight lace with corset-style satin paneling",
+      "signatureDetails": [
+        "tiny black ribbon lacing motif, scalloped edges"
+      ],
+      "backgroundWorld": "midnight corset atelier with black silk and rose-gold pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-midnight-corset-high-waist-card.png"
+    },
+    {
+      "id": "xai-drop50-champagne-sheer-brazilian-card",
+      "title": "Champagne Sheer Brazilian Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "champagne-sheer-brazilian",
+      "setName": "Champagne Sheer Brazilian",
+      "slot": "panty",
+      "cut": "brazilian",
+      "pattern": "champagne sheer mesh with satin front panel",
+      "signatureDetails": [
+        "champagne piping, delicate transparency, pearl charm"
+      ],
+      "backgroundWorld": "champagne silk mirror tray with warm vanity bulbs",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-champagne-sheer-brazilian-card.png"
+    },
+    {
+      "id": "xai-drop50-emerald-serpent-v-cut-card",
+      "title": "Emerald Serpent V-Cut Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "emerald-serpent-v-cut",
+      "setName": "Emerald Serpent V-Cut",
+      "slot": "panty",
+      "cut": "v-cut",
+      "pattern": "emerald satin with subtle serpent-scale jacquard",
+      "signatureDetails": [
+        "gold piping, sharp high-leg cut, liquid shine"
+      ],
+      "backgroundWorld": "emerald silk with gold cuffs and smoky perfume",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-emerald-serpent-v-cut-card.png"
+    },
+    {
+      "id": "xai-drop50-cotton-candy-gingham-brief-card",
+      "title": "Cotton Candy Gingham Brief Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "cotton-candy-gingham-brief",
+      "setName": "Cotton Candy Gingham Brief",
+      "slot": "panty",
+      "cut": "brief",
+      "pattern": "pink and sky-blue micro gingham cotton",
+      "signatureDetails": [
+        "white lace waistband, tiny pink bow, soft matte cotton"
+      ],
+      "backgroundWorld": "cotton candy picnic cloth with pastel sugar beads",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-cotton-candy-gingham-brief-card.png"
+    },
+    {
+      "id": "xai-drop50-lemon-sorbet-cheeky-card",
+      "title": "Lemon Sorbet Cheeky Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "lemon-sorbet-cheeky",
+      "setName": "Lemon Sorbet Cheeky",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "pale lemon microfiber with tiny white hearts",
+      "signatureDetails": [
+        "white piping, rounded cheeky back silhouette, soft shine"
+      ],
+      "backgroundWorld": "lemon silk dessert tray with pearl spoons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-lemon-sorbet-cheeky-card.png"
+    },
+    {
+      "id": "xai-drop50-strawberry-eyelet-thong-card",
+      "title": "Strawberry Eyelet Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "strawberry-eyelet-thong",
+      "setName": "Strawberry Eyelet Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "white eyelet cotton with tiny strawberry embroidery",
+      "signatureDetails": [
+        "red picot trim, tiny white bow, airy texture"
+      ],
+      "backgroundWorld": "strawberry garden silk with enamel berry charms",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-strawberry-eyelet-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-mint-bow-boyshort-card",
+      "title": "Mint Bow Boyshort Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "mint-bow-boyshort",
+      "setName": "Mint Bow Boyshort",
+      "slot": "panty",
+      "cut": "boyshort",
+      "pattern": "mint cotton modal with micro white bows",
+      "signatureDetails": [
+        "white waistband piping, cozy smooth boyshort cut"
+      ],
+      "backgroundWorld": "mint pajama drawer with satin ribbons and pearl buttons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-mint-bow-boyshort-card.png"
+    },
+    {
+      "id": "xai-drop50-peach-chiffon-ruffle-card",
+      "title": "Peach Chiffon Ruffle Panty Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "peach-chiffon-ruffle-panty",
+      "setName": "Peach Chiffon Ruffle Panty",
+      "slot": "panty",
+      "cut": "ruffle panty",
+      "pattern": "peach chiffon overlay with satin underlayer",
+      "signatureDetails": [
+        "tiny ruffled leg trim, soft translucent edges"
+      ],
+      "backgroundWorld": "peach chiffon cloud with rose-gold mirror shine",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-peach-chiffon-ruffle-card.png"
+    },
+    {
+      "id": "xai-drop50-silver-moon-mesh-tanga-card",
+      "title": "Silver Moon Mesh Tanga Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "silver-moon-mesh-tanga",
+      "setName": "Silver Moon Mesh Tanga",
+      "slot": "panty",
+      "cut": "tanga",
+      "pattern": "silver-gray mesh with tiny crescent moons",
+      "signatureDetails": [
+        "silver satin binding, tiny moon charm, sheer shimmer"
+      ],
+      "backgroundWorld": "moonlit gray silk with star pins and pearl dust",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-silver-moon-mesh-tanga-card.png"
+    },
+    {
+      "id": "xai-drop50-pink-champagne-lace-bikini-card",
+      "title": "Pink Champagne Lace Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "pink-champagne-lace-bikini",
+      "setName": "Pink Champagne Lace Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "pink champagne lace over blush satin",
+      "signatureDetails": [
+        "scalloped trim, tiny gold bow, soft romantic shine"
+      ],
+      "backgroundWorld": "champagne-pink silk vanity with bubbles and pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-pink-champagne-lace-bikini-card.png"
+    },
+    {
+      "id": "xai-drop50-plum-velvet-cheeky-card",
+      "title": "Plum Velvet Cheeky Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "plum-velvet-cheeky",
+      "setName": "Plum Velvet Cheeky",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "deep plum crushed velvet",
+      "signatureDetails": [
+        "black lace piping, plush rich texture, glam curve cut"
+      ],
+      "backgroundWorld": "plum velvet jewelry case with smoky amethyst beads",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-plum-velvet-cheeky-card.png"
+    },
+    {
+      "id": "xai-drop50-aqua-glass-thong-card",
+      "title": "Aqua Glass Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "aqua-glass-thong",
+      "setName": "Aqua Glass Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "aqua translucent mesh with glossy satin front",
+      "signatureDetails": [
+        "clear crystal charm, aqua piping, high-gloss wet look"
+      ],
+      "backgroundWorld": "aqua glass vanity tray with water-drop pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-aqua-glass-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-white-tiger-blue-lace-card",
+      "title": "White Tiger Blue Lace Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "white-tiger-blue-lace-bikini",
+      "setName": "White Tiger Blue Lace Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "white satin with black tiger stripes",
+      "signatureDetails": [
+        "electric blue lace trim, bold contrast, glossy satin"
+      ],
+      "backgroundWorld": "white silk jungle set with blue neon orchids",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-white-tiger-blue-lace-card.png"
+    },
+    {
+      "id": "xai-drop50-gold-foil-v-string-card",
+      "title": "Gold Foil V-String Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "gold-foil-v-string",
+      "setName": "Gold Foil V-String",
+      "slot": "panty",
+      "cut": "v-string",
+      "pattern": "cream satin with scattered gold foil flecks",
+      "signatureDetails": [
+        "gold elastic piping, tiny gold center charm, shiny luxe finish"
+      ],
+      "backgroundWorld": "cream silk treasure tray with gold confetti",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-gold-foil-v-string-card.png"
+    },
+    {
+      "id": "xai-drop50-red-bow-dot-tap-panty-card",
+      "title": "Red Bow Dot Tap Panty Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "red-bow-dot-tap-panty",
+      "setName": "Red Bow Dot Tap Panty",
+      "slot": "panty",
+      "cut": "tap panty",
+      "pattern": "white silk with tiny red bow dots",
+      "signatureDetails": [
+        "loose flutter hem, red piping, vintage pinup softness"
+      ],
+      "backgroundWorld": "white silk dressing table with red ribbon curls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-red-bow-dot-tap-panty-card.png"
+    },
+    {
+      "id": "xai-drop50-black-rose-garter-thong-card",
+      "title": "Black Rose Garter Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "black-rose-garter-thong",
+      "setName": "Black Rose Garter Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "black lace with tiny burgundy rose embroidery",
+      "signatureDetails": [
+        "attached decorative garter-inspired side straps, satin trim"
+      ],
+      "backgroundWorld": "burgundy rose boudoir tray with black silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-black-rose-garter-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-neon-lime-fishnet-tanga-card",
+      "title": "Neon Lime Fishnet Tanga Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "neon-lime-fishnet-tanga",
+      "setName": "Neon Lime Fishnet Tanga",
+      "slot": "panty",
+      "cut": "tanga",
+      "pattern": "neon lime fishnet overlay on black satin",
+      "signatureDetails": [
+        "black piping, club-light shine, edgy cut"
+      ],
+      "backgroundWorld": "black silk nightclub tray with lime glow sticks",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-neon-lime-fishnet-tanga-card.png"
+    },
+    {
+      "id": "xai-drop50-soft-cloud-hipster-card",
+      "title": "Soft Cloud Hipster Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "soft-cloud-hipster",
+      "setName": "Soft Cloud Hipster",
+      "slot": "panty",
+      "cut": "hipster",
+      "pattern": "powder blue modal with tiny fluffy cloud icons",
+      "signatureDetails": [
+        "white waistband, cloud-soft matte texture"
+      ],
+      "backgroundWorld": "sky-blue silk pillow world with pearl raindrops",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-soft-cloud-hipster-card.png"
+    },
+    {
+      "id": "xai-drop50-cherry-black-satin-string-card",
+      "title": "Cherry Black Satin String Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "cherry-black-satin-string",
+      "setName": "Cherry Black Satin String",
+      "slot": "panty",
+      "cut": "string panty",
+      "pattern": "black satin with tiny red cherry pairs",
+      "signatureDetails": [
+        "red string sides, glossy satin, tiny cherry charm"
+      ],
+      "backgroundWorld": "black soda-shop silk with cherry glass beads",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-cherry-black-satin-string-card.png"
+    },
+    {
+      "id": "xai-drop50-dainty-lilac-bikini-card",
+      "title": "Dainty Lilac Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "dainty-lilac-bikini",
+      "setName": "Dainty Lilac Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "lilac cotton-satin with tiny white baby bows",
+      "signatureDetails": [
+        "white lace trim, small center bow, sweet refined look"
+      ],
+      "backgroundWorld": "lilac drawer with lace cards and satin sachets",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-dainty-lilac-bikini-card.png"
+    },
+    {
+      "id": "xai-drop50-opal-sheer-high-leg-card",
+      "title": "Opal Sheer High-Leg Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "opal-sheer-high-leg",
+      "setName": "Opal Sheer High-Leg",
+      "slot": "panty",
+      "cut": "high-leg panty",
+      "pattern": "opal sheer mesh with iridescent satin panel",
+      "signatureDetails": [
+        "opal piping, translucent shimmer, clean high-leg cut"
+      ],
+      "backgroundWorld": "opal silk fantasy tray with shell pearls",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-opal-sheer-high-leg-card.png"
+    },
+    {
+      "id": "xai-drop50-brown-sugar-satin-cheeky-card",
+      "title": "Brown Sugar Satin Cheeky Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "brown-sugar-satin-cheeky",
+      "setName": "Brown Sugar Satin Cheeky",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "warm caramel satin with cream pinstripes",
+      "signatureDetails": [
+        "cream piping, glossy bakery-satin finish"
+      ],
+      "backgroundWorld": "caramel silk patisserie tray with sugar crystals",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-brown-sugar-satin-cheeky-card.png"
+    },
+    {
+      "id": "xai-drop50-ruby-lace-cage-thong-card",
+      "title": "Ruby Lace Cage Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "ruby-lace-cage-thong",
+      "setName": "Ruby Lace Cage Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "ruby lace with satin front panel",
+      "signatureDetails": [
+        "decorative caged side straps, ruby shine, tiny gold ring"
+      ],
+      "backgroundWorld": "ruby velvet stage with gold jewelry and silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-ruby-lace-cage-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-teal-peacock-brazilian-card",
+      "title": "Teal Peacock Brazilian Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "teal-peacock-brazilian",
+      "setName": "Teal Peacock Brazilian",
+      "slot": "panty",
+      "cut": "brazilian",
+      "pattern": "teal satin with tiny peacock feather motifs",
+      "signatureDetails": [
+        "gold piping, jewel-tone shine, brazilian cut"
+      ],
+      "backgroundWorld": "teal silk peacock vanity with gold feather charms",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-teal-peacock-brazilian-card.png"
+    },
+    {
+      "id": "xai-drop50-white-pompom-bikini-card",
+      "title": "White Pom-Pom Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "white-pom-pom-bikini",
+      "setName": "White Pom-Pom Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "white cotton with tiny pastel pom-pom dots",
+      "signatureDetails": [
+        "pink piping, playful but premium texture"
+      ],
+      "backgroundWorld": "white cotton drawer with pastel pom charms",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-white-pompom-bikini-card.png"
+    },
+    {
+      "id": "xai-drop50-raspberry-mesh-cheeky-card",
+      "title": "Raspberry Mesh Cheeky Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "raspberry-mesh-cheeky",
+      "setName": "Raspberry Mesh Cheeky",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "raspberry mesh over satin",
+      "signatureDetails": [
+        "tonal lace waistband, semi-sheer glam texture"
+      ],
+      "backgroundWorld": "raspberry silk lounge with crystal candy beads",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-raspberry-mesh-cheeky-card.png"
+    },
+    {
+      "id": "xai-drop50-pearl-chain-v-cut-card",
+      "title": "Pearl Chain V-Cut Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "pearl-chain-v-cut",
+      "setName": "Pearl Chain V-Cut",
+      "slot": "panty",
+      "cut": "v-cut",
+      "pattern": "ivory satin with tiny pearl-chain print",
+      "signatureDetails": [
+        "pearl piping, sharp v front, luminous shine"
+      ],
+      "backgroundWorld": "ivory silk jewelry tray with pearl chain loops",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-pearl-chain-v-cut-card.png"
+    },
+    {
+      "id": "xai-drop50-denim-blue-cotton-tanga-card",
+      "title": "Denim Blue Cotton Tanga Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "denim-blue-cotton-tanga",
+      "setName": "Denim Blue Cotton Tanga",
+      "slot": "panty",
+      "cut": "tanga",
+      "pattern": "soft denim-blue cotton with tiny white stitch dashes",
+      "signatureDetails": [
+        "white elastic piping, casual-cute matte fabric"
+      ],
+      "backgroundWorld": "denim-blue drawer with silver snaps and silk",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-denim-blue-cotton-tanga-card.png"
+    },
+    {
+      "id": "xai-drop50-pink-leopard-lace-thong-card",
+      "title": "Pink Leopard Lace Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "pink-leopard-lace-thong",
+      "setName": "Pink Leopard Lace Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "pink leopard print satin",
+      "signatureDetails": [
+        "black lace trim, tiny black bow, glossy wild-card look"
+      ],
+      "backgroundWorld": "pink leopard silk with black patent ribbon",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-pink-leopard-lace-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-buttercream-pointelle-brief-card",
+      "title": "Buttercream Pointelle Brief Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "buttercream-pointelle-brief",
+      "setName": "Buttercream Pointelle Brief",
+      "slot": "panty",
+      "cut": "brief",
+      "pattern": "buttercream pointelle knit with tiny eyelet hearts",
+      "signatureDetails": [
+        "cream scallop waist, cozy soft opacity"
+      ],
+      "backgroundWorld": "buttercream sweater drawer with pearl buttons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-buttercream-pointelle-brief-card.png"
+    },
+    {
+      "id": "xai-drop50-violet-star-mesh-string-card",
+      "title": "Violet Star Mesh String Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "violet-star-mesh-string",
+      "setName": "Violet Star Mesh String",
+      "slot": "panty",
+      "cut": "string panty",
+      "pattern": "violet mesh with tiny silver stars",
+      "signatureDetails": [
+        "silver string sides, moonlit shimmer, minimal cut"
+      ],
+      "backgroundWorld": "violet night silk with star charms and glitter dust",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-violet-star-mesh-string-card.png"
+    },
+    {
+      "id": "xai-drop50-orange-marigold-bikini-card",
+      "title": "Orange Marigold Bikini Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "orange-marigold-bikini",
+      "setName": "Orange Marigold Bikini",
+      "slot": "panty",
+      "cut": "bikini",
+      "pattern": "orange satin with marigold micro floral print",
+      "signatureDetails": [
+        "yellow lace trim, sunny glossy fabric"
+      ],
+      "backgroundWorld": "orange marigold silk garden tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-orange-marigold-bikini-card.png"
+    },
+    {
+      "id": "xai-drop50-ice-blue-lace-high-waist-card",
+      "title": "Ice Blue Lace High-Waist Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "ice-blue-lace-high-waist",
+      "setName": "Ice Blue Lace High-Waist",
+      "slot": "panty",
+      "cut": "high-waist panty",
+      "pattern": "ice blue lace over pale satin",
+      "signatureDetails": [
+        "white satin waistband, scalloped lace legs"
+      ],
+      "backgroundWorld": "ice-blue vanity with frosted pearls and silver comb",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-ice-blue-lace-high-waist-card.png"
+    },
+    {
+      "id": "xai-drop50-black-satin-bowless-tanga-card",
+      "title": "Black Satin Bowless Tanga Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "black-satin-bowless-tanga",
+      "setName": "Black Satin Bowless Tanga",
+      "slot": "panty",
+      "cut": "tanga",
+      "pattern": "plain black liquid satin",
+      "signatureDetails": [
+        "no bow, razor-thin satin piping, ultra-clean shine"
+      ],
+      "backgroundWorld": "minimal black silk set with chrome jewelry",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-black-satin-bowless-tanga-card.png"
+    },
+    {
+      "id": "xai-drop50-pink-rhinestone-cheeky-card",
+      "title": "Pink Rhinestone Cheeky Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "pink-rhinestone-cheeky",
+      "setName": "Pink Rhinestone Cheeky",
+      "slot": "panty",
+      "cut": "cheeky",
+      "pattern": "hot pink satin with tiny rhinestone scatter",
+      "signatureDetails": [
+        "pink piping, sparkling glamorous finish"
+      ],
+      "backgroundWorld": "hot pink velvet tray with rhinestone confetti",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-pink-rhinestone-cheeky-card.png"
+    },
+    {
+      "id": "xai-drop50-sea-pearl-boyshort-card",
+      "title": "Sea Pearl Boyshort Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "sea-pearl-boyshort",
+      "setName": "Sea Pearl Boyshort",
+      "slot": "panty",
+      "cut": "boyshort",
+      "pattern": "sea-glass green modal with tiny pearl bubbles",
+      "signatureDetails": [
+        "white piping, smooth comfortable boyshort cut"
+      ],
+      "backgroundWorld": "sea-glass silk with pearls and shell buttons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-sea-pearl-boyshort-card.png"
+    },
+    {
+      "id": "xai-drop50-vanilla-red-piping-thong-card",
+      "title": "Vanilla Red Piping Thong Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "vanilla-red-piping-thong",
+      "setName": "Vanilla Red Piping Thong",
+      "slot": "panty",
+      "cut": "thong",
+      "pattern": "vanilla satin with clean red piping",
+      "signatureDetails": [
+        "no print, tiny red bow, high contrast glossy trim"
+      ],
+      "backgroundWorld": "vanilla silk drawer with red ribbon edge",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-vanilla-red-piping-thong-card.png"
+    },
+    {
+      "id": "xai-drop50-over-the-top-valentine-string-card",
+      "title": "Over The Top Valentine String Item Card",
+      "kind": "xai-panty-drop-50-item-card",
+      "setId": "over-the-top-valentine-string",
+      "setName": "Over The Top Valentine String",
+      "slot": "panty",
+      "cut": "string panty",
+      "pattern": "red and pink satin with tiny heart jewel print",
+      "signatureDetails": [
+        "pink lace trim, tiny rhinestone heart charm, shiny dramatic look"
+      ],
+      "backgroundWorld": "valentine silk stage with heart pearls and glossy ribbons",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/panty-drop-50/xai-drop50-over-the-top-valentine-string-card.png"
+    }
+  ]
+}

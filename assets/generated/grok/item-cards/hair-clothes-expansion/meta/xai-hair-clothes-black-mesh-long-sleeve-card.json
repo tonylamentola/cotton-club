@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:34:54.712Z",
+  "index": 100,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "black-mesh-long-sleeve",
+    "title": "Black Mesh Long Sleeve",
+    "slot": "outfit",
+    "group": "outfits",
+    "cut": "sheer mesh top",
+    "pattern": "black translucent mesh long sleeve top",
+    "detail": "high neck, lettuce hem, clubwear layering piece",
+    "backdrop": "black silk tray with silver jewelry"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top / outfit / costume garment flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Black Mesh Long Sleeve outfit-slot collectible. Silhouette/type: sheer mesh top, clean full product flat-lay view. Material/pattern: black translucent mesh long sleeve top. Details: high neck, lettuce hem, clubwear layering piece. Background world: black silk tray with silver jewelry. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/outfits/xai-hair-clothes-black-mesh-long-sleeve-card.png"
+}

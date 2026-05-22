@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-05-08T03:36:00.195Z",
+  "model": "black-forest-labs/flux-2-dev",
+  "spec": {
+    "id": "gold-star-high-leg",
+    "title": "Gold Star High-Leg",
+    "set": "Gold Star",
+    "cut": "high-leg bikini",
+    "pattern": "cream satin with tiny metallic gold stars",
+    "detail": "gold elastic edge, tiny gold bow only",
+    "backdrop": "champagne silk reward chest with star confetti"
+  },
+  "sources": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-tests/lucy-adult-cherry-picnic-v-cut-tryon-v1.webp",
+    "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-gold-star-high-leg-card.webp"
+  ],
+  "input": {
+    "prompt": "Create a tasteful fashion editorial image, not a UI card. No text, no logo, no border, no frame, no app interface. Subject is fictional adult woman Lucy, clearly age 24, mature adult face and body proportions, confident relaxed pose, long brown hair, soft glam makeup. Use reference image 1 only for Lucy identity and adult glow-up character vibe. Use reference image 2 only for the outfit/unlock design. Lucy models a coordinated Gold Star swim/fashion set inspired by reference image 2. Outfit must preserve the unlock: cream satin with tiny metallic gold stars, gold elastic edge, tiny gold bow only. Bottom must read as high-leg bikini swim/fashion bottom with the same pattern and trim; do not change it into shorts, skirt, plain bikini, or unrelated pattern. Top is a modest covered cropped swim top in the same pattern family. Pose should be full body head-to-toe standing, front or slight three-quarter fashion pose, covered and non-explicit. Classy silky closet or pool cabana dressing room, premium realistic fashion game art, polished and non-explicit.",
+    "input_images": [
+      "[adult lucy data-uri omitted]",
+      "[item data-uri omitted]"
+    ],
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "generated",
+    "predictionId": "vrmvc9yjr5rnt0cy0pktc6w204",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/lucy/lucy-gold-star-high-leg-tryon.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/lucy/lucy-gold-star-high-leg-tryon.webp"
+}

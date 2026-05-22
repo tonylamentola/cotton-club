@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:28:27.680Z",
+  "index": 65,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-baggy-light-jeans",
+    "title": "Baggy Light Wash Jeans",
+    "slot": "pants",
+    "collection": "Everyday America Denim",
+    "tags": [
+      "jeans",
+      "denim",
+      "baggy",
+      "casual",
+      "streetwear"
+    ],
+    "addPrompt": "baggy light wash jeans, relaxed wide-leg fit, puddling slightly over sneakers, worn over underwear",
+    "boostLabel": "Street +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women pants, shorts, or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Baggy Light Wash Jeans collectible for the pants slot. Exact design cue: baggy light wash jeans, relaxed wide-leg fit, puddling slightly over sneakers, worn over underwear. Collection mood: Everyday America Denim. Tags: jeans, denim, baggy, casual, streetwear. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-baggy-light-jeans.png"
+}

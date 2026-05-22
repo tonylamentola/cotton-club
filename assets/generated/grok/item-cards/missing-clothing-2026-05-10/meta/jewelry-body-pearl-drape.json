@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:35:57.593Z",
+  "index": 181,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "jewelry-body-pearl-drape",
+    "title": "Pearl Body Drape",
+    "slot": "accessory",
+    "collection": "Doll Studio Jewelry",
+    "tags": [
+      "jewelry",
+      "body chain",
+      "pearl",
+      "rare"
+    ],
+    "addPrompt": "delicate pearl body drape accessory layered over outfit or swimwear, classy editorial styling",
+    "boostLabel": "Premium +7"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women fashion accessory product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Pearl Body Drape collectible for the accessory slot. Exact design cue: delicate pearl body drape accessory layered over outfit or swimwear, classy editorial styling. Collection mood: Doll Studio Jewelry. Tags: jewelry, body chain, pearl, rare. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/accessories/jewelry-body-pearl-drape.png"
+}

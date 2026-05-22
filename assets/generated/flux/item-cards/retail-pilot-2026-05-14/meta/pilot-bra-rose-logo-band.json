@@ -1,0 +1,31 @@
+{
+  "id": "pilot-bra-rose-logo-band",
+  "name": "Rose Logo Band Logo Band Bralette",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-rose-logo-band",
+    "palette-rose",
+    "palette-pink",
+    "fabric-cotton",
+    "fabric-jersey",
+    "vibe-cute",
+    "vibe-athletic",
+    "occasion-lounge",
+    "cut-logo-band-bralette"
+  ],
+  "addPrompt": [
+    "rose pink cotton bralette with tonal logo elastic band, sporty cute shape"
+  ],
+  "boostLabel": "Rose Logo Band +5",
+  "boosts": {
+    "comfort": 5,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Rose Logo Band Logo Band Bralette\". Exact design: rose pink cotton bralette with tonal logo elastic band, sporty cute shape. Match metadata to express visually: bra, set-rose-logo-band, palette-rose, palette-pink, fabric-cotton, fabric-jersey, vibe-cute, vibe-athletic, occasion-lounge, cut-logo-band-bralette. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "0jp4jymxd1rmt0cy4k8av4zrpr",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-rose-logo-band.png"
+}

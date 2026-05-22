@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-05-14T03:29:02.974Z",
+  "generator": "xai-grok-imagine-image",
+  "purpose": "Preview-only Cotton Club clothing cards. Not imported into catalog yet.",
+  "items": [
+    {
+      "title": "Shiny Gold Wide-Leg Pants",
+      "slug": "shiny-gold-wide-leg-pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/shiny-gold-wide-leg-pants.png",
+      "metaPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/shiny-gold-wide-leg-pants.json"
+    },
+    {
+      "title": "Ivory Off-Shoulder Knit Top",
+      "slug": "ivory-off-shoulder-knit-top",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/ivory-off-shoulder-knit-top.png",
+      "metaPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/ivory-off-shoulder-knit-top.json"
+    },
+    {
+      "title": "Front-Tucked Heather Gray Sweater",
+      "slug": "front-tucked-heather-gray-sweater",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/front-tucked-heather-gray-sweater.png",
+      "metaPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/front-tucked-heather-gray-sweater.json"
+    },
+    {
+      "title": "High-Waisted Vintage Blue Jeans",
+      "slug": "high-waisted-vintage-blue-jeans",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/high-waisted-vintage-blue-jeans.png",
+      "metaPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/high-waisted-vintage-blue-jeans.json"
+    },
+    {
+      "title": "Front-Tucked Oatmeal Sweater",
+      "slug": "front-tucked-oatmeal-sweater-styled",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/front-tucked-oatmeal-sweater-styled.png",
+      "metaPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/previews/2026-05-14-clothing-options/front-tucked-oatmeal-sweater-styled.json"
+    }
+  ]
+}

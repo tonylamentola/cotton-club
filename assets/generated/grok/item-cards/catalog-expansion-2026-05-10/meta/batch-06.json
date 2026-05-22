@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-05-11T00:59:51.091Z",
+  "batchIndex": 6,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "top-white-eyelet-cami",
+      "title": "White Eyelet Cami",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "top",
+        "cami",
+        "white",
+        "eyelet",
+        "summer",
+        "light"
+      ],
+      "addPrompt": [
+        "white cotton eyelet camisole, light airy fabric, opaque lining, tiny scalloped straps, sweet summer mall styling"
+      ],
+      "boostLabel": "Eyelet +5",
+      "boosts": {
+        "reputation": 3,
+        "love": 2
+      }
+    },
+    {
+      "id": "top-coral-smocked-tube",
+      "title": "Coral Smocked Tube Top",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "top",
+        "tube top",
+        "coral",
+        "smocked",
+        "summer"
+      ],
+      "addPrompt": [
+        "coral smocked tube top, stretchy gathered fabric, cropped summer silhouette, worn over bra or swim layer"
+      ],
+      "boostLabel": "Summer +5",
+      "boosts": {
+        "fame": 3,
+        "love": 2
+      }
+    },
+    {
+      "id": "top-green-floral-babydoll",
+      "title": "Green Floral Babydoll Top",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "top",
+        "floral",
+        "green",
+        "babydoll",
+        "spring"
+      ],
+      "addPrompt": [
+        "sage green floral babydoll top, empire seam, flutter sleeves, soft cotton voile with opaque lining"
+      ],
+      "boostLabel": "Floral +5",
+      "boosts": {
+        "love": 3,
+        "reputation": 2
+      }
+    },
+    {
+      "id": "top-gray-thermal-long-sleeve",
+      "title": "Gray Thermal Long Sleeve",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shirt",
+        "thermal",
+        "gray",
+        "long sleeve",
+        "fall"
+      ],
+      "addPrompt": [
+        "heather gray waffle thermal long sleeve shirt, fitted body, tiny buttons at neckline, casual fall layering"
+      ],
+      "boostLabel": "Thermal +4",
+      "boosts": {
+        "comfort": 4
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-06.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-white-eyelet-cami.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-coral-smocked-tube.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-green-floral-babydoll.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-gray-thermal-long-sleeve.png"
+  ]
+}

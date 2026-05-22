@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-champagne-satin",
+  "name": "Champagne Satin Balconette Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-champagne-satin",
+    "palette-champagne",
+    "palette-gold",
+    "fabric-satin",
+    "vibe-glam",
+    "vibe-romantic",
+    "occasion-date",
+    "cut-balconette-bra"
+  ],
+  "addPrompt": [
+    "champagne satin balconette bra, glossy cups, pearl strap detail"
+  ],
+  "boostLabel": "Champagne Satin +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in a soft pink fashion closet-card visual system. Subject: item-only support-top garment for \"Champagne Satin structured cup support top\". Exact retail design notes: champagne satin structured cup support top, glossy cups, pearl strap detail. Visual metadata: pilot-100, set-champagne-satin, palette-champagne, palette-gold, fabric-satin, vibe-glam, vibe-romantic, occasion-date, cut-structured cup-support top. Flat lay product card. No person, no model, no mannequin, no face. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows. Centered garment, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "7pngjjad2srmr0cy4k781df1v4",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-champagne-satin.png"
+}

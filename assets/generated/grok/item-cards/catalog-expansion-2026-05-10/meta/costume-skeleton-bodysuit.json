@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-05-11T01:07:40.903Z",
+  "index": 59,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "costume-skeleton-bodysuit",
+    "title": "Cute Skeleton Bodysuit",
+    "slot": "outfit",
+    "collection": "Halloween Costume Rack",
+    "tags": [
+      "costume",
+      "halloween",
+      "skeleton",
+      "black",
+      "white",
+      "full-attire"
+    ],
+    "addPrompt": [
+      "full Halloween costume: black opaque skeleton-print bodysuit with white bone graphic, matching gloves and boots, cute not scary styling; full-attire rule, replaces wardrobe"
+    ],
+    "boostLabel": "Skeleton +7",
+    "boosts": {
+      "fame": 5,
+      "comfort": 2
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only complete costume or lingerie kit product for \"Cute Skeleton Bodysuit\". Exact design: full Halloween costume: black opaque skeleton-print bodysuit with white bone graphic, matching gloves and boots, cute not scary styling; full-attire rule, replaces wardrobe. Tags to preserve visually: costume, halloween, skeleton, black, white, full-attire. No person, no model, no body, no face, no skin. Use a hanger, premium flat lay, boutique display form, or product-display styling only. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: premium Halloween boutique rack, deep plum theatre curtains, orange candle glow, cute spooky polish, costume-store glamour but still classy. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/halloween/costume-skeleton-bodysuit.png"
+}

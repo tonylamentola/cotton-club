@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.151Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "pearl-script-bikini",
+    "title": "Pearl Script Bikini",
+    "set": "Pearl Script",
+    "cut": "bikini",
+    "pattern": "ivory satin with faint handwritten script and pearl dots",
+    "detail": "soft pearl lace trim, tiny pearl charm, no oversized bow",
+    "backdrop": "cream letter tray with pearls and folded silk"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Pearl Script Bikini panty-slot collectible. Cut: bikini, clearly distinct silhouette, clean front product view. Fabric pattern: ivory satin with faint handwritten script and pearl dots. Details: soft pearl lace trim, tiny pearl charm, no oversized bow. Bows must be tiny, subtle, and refined; never oversized. Background: cream letter tray with pearls and folded silk, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-pearl-script-bikini-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-pearl-script-bikini-card.webp"
+}

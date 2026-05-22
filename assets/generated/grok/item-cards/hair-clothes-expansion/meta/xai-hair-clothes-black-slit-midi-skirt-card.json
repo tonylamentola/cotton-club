@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:37:12.090Z",
+  "index": 133,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "black-slit-midi-skirt",
+    "title": "Black Slit Midi Skirt",
+    "slot": "pants",
+    "group": "pants",
+    "cut": "midi skirt",
+    "pattern": "black satin midi skirt with high side slit",
+    "detail": "long silky drape, thigh-high slit, elegant shine",
+    "backdrop": "black satin hanger with pearl earrings"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women bottoms / skirt / pants product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Black Slit Midi Skirt pants-slot collectible. Silhouette/type: midi skirt, clean full product flat-lay view. Material/pattern: black satin midi skirt with high side slit. Details: long silky drape, thigh-high slit, elegant shine. Background world: black satin hanger with pearl earrings. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/pants/xai-hair-clothes-black-slit-midi-skirt-card.png"
+}

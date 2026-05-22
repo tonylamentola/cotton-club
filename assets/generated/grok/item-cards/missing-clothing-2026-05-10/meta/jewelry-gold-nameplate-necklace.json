@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:35:26.554Z",
+  "index": 173,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "jewelry-gold-nameplate-necklace",
+    "title": "Gold Nameplate Necklace",
+    "slot": "accessory",
+    "collection": "Doll Studio Jewelry",
+    "tags": [
+      "jewelry",
+      "necklace",
+      "gold",
+      "nameplate"
+    ],
+    "addPrompt": "thin gold nameplate necklace, small polished pendant, visible collarbone jewelry",
+    "boostLabel": "Brand +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women fashion accessory product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Gold Nameplate Necklace collectible for the accessory slot. Exact design cue: thin gold nameplate necklace, small polished pendant, visible collarbone jewelry. Collection mood: Doll Studio Jewelry. Tags: jewelry, necklace, gold, nameplate. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/accessories/jewelry-gold-nameplate-necklace.png"
+}

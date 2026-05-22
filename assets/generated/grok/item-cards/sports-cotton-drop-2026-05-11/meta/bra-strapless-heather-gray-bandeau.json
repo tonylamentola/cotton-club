@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-05-11T13:27:35.240Z",
+  "index": 12,
+  "total": 34,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "bra-strapless-heather-gray-bandeau",
+    "title": "Heather Gray Bandeau Bra",
+    "slot": "bra",
+    "collection": "Strapless Soft Basics",
+    "tags": [
+      "bra",
+      "strapless",
+      "bandeau",
+      "heather",
+      "gray",
+      "grey",
+      "cotton",
+      "jersey"
+    ],
+    "addPrompt": [
+      "heather gray jersey bandeau bra, strapless soft t-shirt material, smooth elastic top edge"
+    ],
+    "boostLabel": "Gray bandeau +5",
+    "boosts": {
+      "comfort": 5
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate one premium Cotton Club mobile-game unlock item card image. Subject: item-only adult bra product card named \"Heather Gray Bandeau Bra\". Exact garment description: heather gray jersey bandeau bra, strapless soft t-shirt material, smooth elastic top edge. Preserve these visual tags: bra, strapless, bandeau, heather, gray, grey, cotton, jersey. Show the full bra as a real garment mockup: front-facing flat lay or clean hanger display, both cups, band, straps if present, exact neckline and exact material visible. No person. No model. No mannequin. No body. No torso. No skin. No legs. No face. No cleavage. No butt. No crotch. Product only. Tasteful stylish boutique product photography, classy and clean. Background/world: Cotton Club strapless basics drawer, soft silk background, pink polka-dot tissue paper, pearl pins, smooth boutique product lighting. The garment must be a realistic cloth mockup with fabric weave, heather/jersey texture where specified, accurate cut, accurate color, crisp edges, and a beautiful styled background. Use the same feel as the generated Cotton Club catalog cards: soft silk, lace, pearl/ribbon details, premium collectible closet-card composition. Vertical 3:4. No text. No logo. No watermark. No UI frame. No numbers. No labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-strapless-heather-gray-bandeau.png"
+}

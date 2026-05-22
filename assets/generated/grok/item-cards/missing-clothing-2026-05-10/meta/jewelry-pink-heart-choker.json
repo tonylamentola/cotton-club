@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:35:19.130Z",
+  "index": 171,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "jewelry-pink-heart-choker",
+    "title": "Pink Heart Choker",
+    "slot": "accessory",
+    "collection": "Doll Studio Jewelry",
+    "tags": [
+      "jewelry",
+      "choker",
+      "pink",
+      "heart"
+    ],
+    "addPrompt": "pink satin choker with tiny heart charm, necklace visible in portrait and full body",
+    "boostLabel": "Love +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women fashion accessory product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Pink Heart Choker collectible for the accessory slot. Exact design cue: pink satin choker with tiny heart charm, necklace visible in portrait and full body. Collection mood: Doll Studio Jewelry. Tags: jewelry, choker, pink, heart. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/accessories/jewelry-pink-heart-choker.png"
+}

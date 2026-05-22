@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-05-08T05:58:14.482Z",
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "cotton-candy-ribbon-thong",
+    "title": "Cotton Candy Ribbon Thong",
+    "set": "Cotton Candy Ribbon",
+    "pattern": "cotton candy pink and sky blue soft diagonal ribbon stripes",
+    "detail": "thin white lace edge, tiny white bow only",
+    "backdrop": "carnival-prize silk cloud with pastel ribbons and pearl sugar sparkle"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only fashion product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Cotton Candy Ribbon Thong panty-slot collectible. Silhouette: cute thong underwear collectible, clear narrow-side thong cut, clean front flat-lay product view. Fabric pattern: cotton candy pink and sky blue soft diagonal ribbon stripes. Details: thin white lace edge, tiny white bow only. Bows must be tiny and refined, never oversized. Background world: carnival-prize silk cloud with pastel ribbons and pearl sugar sparkle. The background should feel like a small classy silky fantasy set built around the garment theme. Realistic fabric texture, premium boutique lighting, tasteful innocent cute pattern, centered full garment, generous padding. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/innocent-thongs/xai-item-cotton-candy-ribbon-thong-card.png"
+}

@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-05-08T02:57:24.196Z",
+  "model": "black-forest-labs/flux-dev",
+  "sourceSelection": 5,
+  "sourceTitle": "Cherry Picnic V-cut",
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Cherry Picnic V-cut panty-slot collectible displayed front view on silky pink picnic satin. CRITICAL SILHOUETTE: sharp V-cut waistline that dips downward in the center front, high angled sides, high-leg V shape, slimmer front panel than a brief. Not a full brief, not boyshorts, not classic bikini. Fabric: ivory blush base with repeated tiny red cherry icons, small cream dots, thin cherry-red satin edge binding, delicate white lace trim. Bow rule: one tiny subtle center bow, very small, not oversized, not hanging ribbons. Classy sexy fashion product card, polished realistic fabric texture, cherry charm and silk folds in the background, vertical 3:4, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 34,
+    "guidance": 5.5,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Cherry Picnic V-cut panty-slot collectible displayed front view on silky pink picnic satin. CRITICAL SILHOUETTE: sharp V-cut waistline that dips downward in the center front, high angled sides, high-leg V shape, slimmer front panel than a brief. Not a full brief, not boyshorts, not classic bikini. Fabric: ivory blush base with repeated tiny red cherry icons, small cream dots, thin cherry-red satin edge binding, delicate white lace trim. Bow rule: one tiny subtle center bow, very small, not oversized, not hanging ribbons. Classy sexy fashion product card, polished realistic fabric texture, cherry charm and silk folds in the background, vertical 3:4, no text, no logo, no watermark.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/selected-cards/item-cherry-picnic-v-cut-card-v2.webp",
+  "predictionId": "hsrj7rcyqdrmr0cy0p28s9zmzw"
+}

@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-08T03:35:32.284Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "gold-star-high-leg",
+    "title": "Gold Star High-Leg",
+    "set": "Gold Star",
+    "cut": "high-leg bikini",
+    "pattern": "cream satin with tiny metallic gold stars",
+    "detail": "gold elastic edge, tiny gold bow only",
+    "backdrop": "champagne silk reward chest with star confetti"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Gold Star High-Leg panty-slot collectible. Cut: high-leg bikini, clearly distinct silhouette, clean front product view. Fabric pattern: cream satin with tiny metallic gold stars. Details: gold elastic edge, tiny gold bow only. Bows must be tiny, subtle, and refined; never oversized. Background: champagne silk reward chest with star confetti, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "generated",
+    "predictionId": "3c9qxyc779rmy0cy0pkr24wtp0",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-gold-star-high-leg-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-gold-star-high-leg-card.webp"
+}

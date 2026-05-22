@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T07:29:15.350Z",
+  "index": 39,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "group": "hosiery",
+    "slug": "lavender-sheer-tights",
+    "title": "Lavender Sheer Tights",
+    "slot": "hosiery",
+    "cut": "tights",
+    "pattern": "lavender sheer nylon",
+    "detail": "soft purple waistband, glossy 20 denier finish",
+    "backdrop": "lavender silk with flower pins"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only hosiery / sock / tights product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Lavender Sheer Tights hosiery-slot collectible. Silhouette/type: tights, clean full product flat-lay view. Material/pattern: lavender sheer nylon. Details: soft purple waistband, glossy 20 denier finish. Background world: lavender silk with flower pins. Make the background classy, silky, thematic, premium, and built around the item. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/closet-expansion-130/hosiery/xai-expansion-lavender-sheer-tights-card.png"
+}

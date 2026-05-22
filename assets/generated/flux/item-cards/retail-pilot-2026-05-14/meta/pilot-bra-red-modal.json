@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-red-modal",
+  "name": "Red Modal Demi Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-red-modal",
+    "palette-red",
+    "fabric-modal",
+    "fabric-smooth",
+    "vibe-everyday",
+    "vibe-romantic",
+    "occasion-date",
+    "cut-demi-bra"
+  ],
+  "addPrompt": [
+    "red modal lightly lined demi bra, smooth soft cups, tiny tonal bow"
+  ],
+  "boostLabel": "Red Modal +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Red Modal Demi Bra\". Exact design: red modal lightly lined demi bra, smooth soft cups, tiny tonal bow. Match metadata to express visually: bra, set-red-modal, palette-red, fabric-modal, fabric-smooth, vibe-everyday, vibe-romantic, occasion-date, cut-demi-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "2b53md8ffsrmt0cy4k5b34rh6r",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-red-modal.png"
+}

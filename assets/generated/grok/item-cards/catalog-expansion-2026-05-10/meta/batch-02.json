@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-05-11T00:59:50.380Z",
+  "batchIndex": 2,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "bra-peacock-plume-bustier",
+      "title": "Peacock Plume Bustier Bra",
+      "slot": "bra",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "bustier",
+        "teal",
+        "peacock",
+        "pattern",
+        "rare"
+      ],
+      "addPrompt": [
+        "teal peacock-feather patterned bustier bra, structured longline shape, jewel green satin panels, tiny gold piping, theatrical boudoir energy"
+      ],
+      "boostLabel": "Plume drama +9",
+      "boosts": {
+        "fame": 6,
+        "reputation": 3
+      }
+    },
+    {
+      "id": "panty-peacock-plume-thong",
+      "title": "Peacock Plume Thong",
+      "slot": "panty",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "thong",
+        "teal",
+        "peacock",
+        "pattern",
+        "rare"
+      ],
+      "addPrompt": [
+        "teal peacock-feather patterned thong, narrow back coverage, jewel satin front, gold elastic, bold runway drawer styling"
+      ],
+      "boostLabel": "Plume thong +9",
+      "boosts": {
+        "fame": 6,
+        "love": 3
+      }
+    },
+    {
+      "id": "bra-candy-stripe-demi",
+      "title": "Candy Stripe Demi Bra",
+      "slot": "bra",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "demi",
+        "stripe",
+        "pink",
+        "white",
+        "light"
+      ],
+      "addPrompt": [
+        "pink and white candy-stripe demi bra, light cotton-satin fabric, opaque cups, tiny crystal bow, playful mid-2000s runway sweetness"
+      ],
+      "boostLabel": "Candy demi +7",
+      "boosts": {
+        "love": 4,
+        "fame": 3
+      }
+    },
+    {
+      "id": "panty-candy-stripe-v-string",
+      "title": "Candy Stripe V-String",
+      "slot": "panty",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "v-string",
+        "stripe",
+        "pink",
+        "white",
+        "light"
+      ],
+      "addPrompt": [
+        "pink and white candy-stripe v-string panty, light cotton-satin front, narrow string sides, tiny crystal bow, playful sweet runway styling"
+      ],
+      "boostLabel": "Candy string +7",
+      "boosts": {
+        "love": 4,
+        "fame": 3
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-02.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-peacock-plume-bustier.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-peacock-plume-thong.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-candy-stripe-demi.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-candy-stripe-v-string.png"
+  ]
+}

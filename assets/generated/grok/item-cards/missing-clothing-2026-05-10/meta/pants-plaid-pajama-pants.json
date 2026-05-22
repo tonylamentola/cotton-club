@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:29:11.027Z",
+  "index": 76,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-plaid-pajama-pants",
+    "title": "Plaid Pajama Pants",
+    "slot": "pants",
+    "collection": "Everyday America Lounge",
+    "tags": [
+      "pajamas",
+      "plaid",
+      "lounge",
+      "winter",
+      "goofy"
+    ],
+    "addPrompt": "red plaid pajama pants, soft flannel, cozy at-home styling, worn over underwear",
+    "boostLabel": "Sleepover +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women pants, shorts, or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Plaid Pajama Pants collectible for the pants slot. Exact design cue: red plaid pajama pants, soft flannel, cozy at-home styling, worn over underwear. Collection mood: Everyday America Lounge. Tags: pajamas, plaid, lounge, winter, goofy. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-plaid-pajama-pants.png"
+}

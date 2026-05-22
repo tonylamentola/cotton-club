@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-powder-blue-smooth",
+  "name": "Powder Blue Smooth Smooth Brief",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-powder-blue-smooth",
+    "palette-blue",
+    "fabric-seamless",
+    "fabric-smooth",
+    "vibe-basic",
+    "vibe-everyday",
+    "occasion-everyday",
+    "cut-smooth-brief"
+  ],
+  "addPrompt": [
+    "powder blue seamless underwear brief, smooth no-show edges, fuller everyday coverage"
+  ],
+  "boostLabel": "Powder Blue Smooth +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Powder Blue Smooth Smooth Brief\". Exact design: powder blue seamless underwear brief, smooth no-show edges, fuller everyday coverage. Match metadata to express visually: panty, panties, set-powder-blue-smooth, palette-blue, fabric-seamless, fabric-smooth, vibe-basic, vibe-everyday, occasion-everyday, cut-smooth-brief. No person, no model, no mannequin, no torso, no legs. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "6kz524amedrmt0cy4k3rv923yr",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-powder-blue-smooth.png"
+}

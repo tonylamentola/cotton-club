@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:04:39.332Z",
+  "index": 19,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "peach-honeymoon-tanga",
+    "title": "Peach Honeymoon Tanga",
+    "slot": "panty",
+    "group": "panties",
+    "cut": "tanga panty",
+    "pattern": "peach silk satin with ivory lace front",
+    "detail": "narrow tanga sides, satin rosette, romantic vintage shine",
+    "backdrop": "peach hotel vanity, handwritten love note, pearl earrings"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only vintage panty / brief / lingerie bottom product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Peach Honeymoon Tanga panty-slot collectible. Silhouette/type: tanga panty, clean full product flat-lay view. Material/pattern: peach silk satin with ivory lace front. Details: narrow tanga sides, satin rosette, romantic vintage shine. Vintage styling world: peach hotel vanity, handwritten love note, pearl earrings. Make it look like a premium mid-century boutique catalogue product photograph: warm film grain, aged paper, lace trim, antique vanity props, classy nostalgic color grading. Realistic texture, strong material fidelity, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-peach-honeymoon-tanga-card.png"
+}

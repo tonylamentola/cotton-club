@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:56:26.349Z",
+  "index": 4,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "makeup-black-wing-liner",
+    "title": "Black Wing Liner",
+    "slot": "makeup",
+    "collection": "Doll Studio Beauty",
+    "tags": [
+      "makeup",
+      "eyeliner",
+      "night glam",
+      "black"
+    ],
+    "addPrompt": "sharp black winged eyeliner, curled lashes, nude glossy lip",
+    "boostLabel": "Drama control +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game beauty unlock item-card art. Use Jade as the adult reference vibe: beautiful Black / African American woman, rich brown skin, polished facial features, close-up beauty portrait. Black Wing Liner makeup look applied on her face. Exact makeup cue: sharp black winged eyeliner, curled lashes, nude glossy lip. Close-up head-and-shoulders portrait, face centered, eyes sharp, lips and cheeks visible, makeup details clear. Cotton Club pink-and-white vanity background with subtle polka dots, lace trim, compact mirror, soft boutique light. Elegant tasteful beauty styling, fashionable but not explicit. Vertical 3:4 collectible beauty card, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/makeup/makeup-black-wing-liner.png"
+}

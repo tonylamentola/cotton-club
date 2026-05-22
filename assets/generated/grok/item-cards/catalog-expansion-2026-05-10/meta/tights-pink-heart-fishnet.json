@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-05-11T01:07:02.643Z",
+  "index": 50,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "tights-pink-heart-fishnet",
+    "title": "Pink Heart Fishnet Tights",
+    "slot": "hosiery",
+    "collection": "Sock Drawer Patterns",
+    "tags": [
+      "tights",
+      "pink",
+      "fishnet",
+      "heart",
+      "pattern"
+    ],
+    "addPrompt": [
+      "pink fishnet tights with tiny heart-shaped mesh rhythm, playful patterned hosiery, high waist band"
+    ],
+    "boostLabel": "Heart net +6",
+    "boosts": {
+      "fame": 4,
+      "love": 2
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only sock / hosiery / tights product for \"Pink Heart Fishnet Tights\". Exact design: pink fishnet tights with tiny heart-shaped mesh rhythm, playful patterned hosiery, high waist band. Tags to preserve visually: tights, pink, fishnet, heart, pattern. No person, no model, no body, no face, no skin. Use a hanger, premium flat lay, boutique display form, or product-display styling only. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: Cotton Club sock drawer, pink-and-white boutique styling, lace trim, folded cotton, playful pattern-forward product table. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/socks/tights-pink-heart-fishnet.png"
+}

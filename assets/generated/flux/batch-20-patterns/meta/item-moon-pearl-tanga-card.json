@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.299Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "moon-pearl-tanga",
+    "title": "Moon Pearl Tanga",
+    "set": "Moon Pearl",
+    "cut": "tanga",
+    "pattern": "silver satin with tiny pearl moons",
+    "detail": "thin silver sides, tiny pearl bow only",
+    "backdrop": "silver moonlit satin with pearl strands"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Moon Pearl Tanga panty-slot collectible. Cut: tanga, clearly distinct silhouette, clean front product view. Fabric pattern: silver satin with tiny pearl moons. Details: thin silver sides, tiny pearl bow only. Bows must be tiny, subtle, and refined; never oversized. Background: silver moonlit satin with pearl strands, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-moon-pearl-tanga-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-moon-pearl-tanga-card.webp"
+}

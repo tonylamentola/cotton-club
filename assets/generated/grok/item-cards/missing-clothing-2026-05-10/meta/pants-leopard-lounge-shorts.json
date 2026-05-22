@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:29:30.504Z",
+  "index": 81,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-leopard-lounge-shorts",
+    "title": "Leopard Lounge Shorts",
+    "slot": "pants",
+    "collection": "Everyday America Shorts",
+    "tags": [
+      "shorts",
+      "leopard",
+      "lounge",
+      "animal print",
+      "summer"
+    ],
+    "addPrompt": "leopard print lounge shorts, soft satin-like fabric, elastic waist, playful at-home styling over underwear",
+    "boostLabel": "Wild lounge +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women pants, shorts, or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Leopard Lounge Shorts collectible for the pants slot. Exact design cue: leopard print lounge shorts, soft satin-like fabric, elastic waist, playful at-home styling over underwear. Collection mood: Everyday America Shorts. Tags: shorts, leopard, lounge, animal print, summer. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-leopard-lounge-shorts.png"
+}

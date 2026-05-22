@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-10T17:24:15.217Z",
+  "index": 4,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "top-baby-blue-cami",
+    "title": "Baby Blue Cami",
+    "slot": "outfit",
+    "collection": "Doll Studio Tops",
+    "tags": [
+      "tank",
+      "cami",
+      "blue",
+      "soft"
+    ],
+    "addPrompt": "baby blue camisole top with thin straps, lace neckline, worn over bra",
+    "boostLabel": "Soft +3"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Baby Blue Cami collectible for the outfit slot. Exact design cue: baby blue camisole top with thin straps, lace neckline, worn over bra. Collection mood: Doll Studio Tops. Tags: tank, cami, blue, soft. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/top-baby-blue-cami.png"
+}

@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.162Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "mint-clover-hipster",
+    "title": "Mint Clover Hipster",
+    "set": "Mint Clover",
+    "cut": "hipster",
+    "pattern": "fresh mint fabric with tiny white clovers",
+    "detail": "white elastic waistband, tiny green stitch bow",
+    "backdrop": "mint silk morning drawer with clover charm"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Mint Clover Hipster panty-slot collectible. Cut: hipster, clearly distinct silhouette, clean front product view. Fabric pattern: fresh mint fabric with tiny white clovers. Details: white elastic waistband, tiny green stitch bow. Bows must be tiny, subtle, and refined; never oversized. Background: mint silk morning drawer with clover charm, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-mint-clover-hipster-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-mint-clover-hipster-card.webp"
+}

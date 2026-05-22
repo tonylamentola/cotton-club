@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:28:31.596Z",
+  "index": 66,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "pants-black-skinny-jeans",
+    "title": "Black Skinny Jeans",
+    "slot": "pants",
+    "collection": "Everyday America Denim",
+    "tags": [
+      "jeans",
+      "black",
+      "skinny",
+      "nightlife",
+      "fall"
+    ],
+    "addPrompt": "black skinny jeans, fitted ankle-length denim, going-out casual styling, worn over underwear",
+    "boostLabel": "Night denim +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women pants, shorts, or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Black Skinny Jeans collectible for the pants slot. Exact design cue: black skinny jeans, fitted ankle-length denim, going-out casual styling, worn over underwear. Collection mood: Everyday America Denim. Tags: jeans, black, skinny, nightlife, fall. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/pants-black-skinny-jeans.png"
+}

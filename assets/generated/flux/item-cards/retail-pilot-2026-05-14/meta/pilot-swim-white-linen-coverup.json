@@ -1,0 +1,27 @@
+{
+  "id": "pilot-swim-white-linen-coverup",
+  "name": "White Linen Cover-Up",
+  "slot": "swim",
+  "collection": "Retail Pilot Swim",
+  "tags": [
+    "pilot-100",
+    "swim",
+    "cover-up",
+    "palette-white",
+    "fabric-linen",
+    "vibe-resort",
+    "occasion-beach"
+  ],
+  "addPrompt": [
+    "white linen beach cover-up shirt dress, rolled sleeves, airy resort layer worn over swim"
+  ],
+  "boostLabel": "Cover-up +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only swimwear product for \"White Linen Cover-Up\". Exact design: white linen beach cover-up shirt dress, rolled sleeves, airy resort layer worn over swim. Match metadata to express visually: swim, cover-up, palette-white, fabric-linen, vibe-resort, occasion-beach. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "dna1x3cs05rmw0cy4kcrvd8fxc",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-white-linen-coverup.png"
+}

@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:26:34.290Z",
+  "index": 38,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sweater-green-cropped-cardigan",
+    "title": "Green Cropped Cardigan",
+    "slot": "outfit",
+    "collection": "Everyday America Sweaters",
+    "tags": [
+      "cardigan",
+      "green",
+      "cropped",
+      "spring",
+      "cozy"
+    ],
+    "addPrompt": "sage green cropped cardigan buttoned over a white tank, soft knit, spring coffee-shop styling",
+    "boostLabel": "Spring knit +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Green Cropped Cardigan collectible for the outfit slot. Exact design cue: sage green cropped cardigan buttoned over a white tank, soft knit, spring coffee-shop styling. Collection mood: Everyday America Sweaters. Tags: cardigan, green, cropped, spring, cozy. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/sweater-green-cropped-cardigan.png"
+}

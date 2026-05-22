@@ -1,0 +1,608 @@
+{
+  "generatedAt": "2026-05-14T04:40:19.228Z",
+  "generator": "replicate-black-forest-labs/flux-schnell",
+  "count": 100,
+  "purpose": "Cotton Club 100-item retail pilot with matching metadata.",
+  "items": [
+    {
+      "id": "pilot-bra-cloud-cotton",
+      "name": "Cloud Cotton T-Shirt Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-cloud-cotton.png"
+    },
+    {
+      "id": "pilot-panty-cloud-cotton",
+      "name": "Cloud Cotton Bikini",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-cloud-cotton.png"
+    },
+    {
+      "id": "pilot-bra-heather-lounge",
+      "name": "Heather Lounge Wireless Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-heather-lounge.png"
+    },
+    {
+      "id": "pilot-panty-heather-lounge",
+      "name": "Heather Lounge Boyshort",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-heather-lounge.png"
+    },
+    {
+      "id": "pilot-bra-black-no-show",
+      "name": "Black No-Show Smooth Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-black-no-show.png"
+    },
+    {
+      "id": "pilot-panty-black-no-show",
+      "name": "Black No-Show Seamless Thong",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-black-no-show.png"
+    },
+    {
+      "id": "pilot-bra-powder-blue-smooth",
+      "name": "Powder Blue Smooth Wireless Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-powder-blue-smooth.png"
+    },
+    {
+      "id": "pilot-panty-powder-blue-smooth",
+      "name": "Powder Blue Smooth Smooth Brief",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-powder-blue-smooth.png"
+    },
+    {
+      "id": "pilot-bra-blush-ribbed",
+      "name": "Blush Ribbed Bralette",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-blush-ribbed.png"
+    },
+    {
+      "id": "pilot-panty-blush-ribbed",
+      "name": "Blush Ribbed High-Leg Brief",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-blush-ribbed.png"
+    },
+    {
+      "id": "pilot-bra-navy-sport",
+      "name": "Navy Sport Racerback Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-navy-sport.png"
+    },
+    {
+      "id": "pilot-panty-navy-sport",
+      "name": "Navy Sport Sport Bikini",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-navy-sport.png"
+    },
+    {
+      "id": "pilot-bra-sage-yoga",
+      "name": "Sage Yoga Longline Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-sage-yoga.png"
+    },
+    {
+      "id": "pilot-panty-sage-yoga",
+      "name": "Sage Yoga High-Waist Brief",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-sage-yoga.png"
+    },
+    {
+      "id": "pilot-bra-red-modal",
+      "name": "Red Modal Demi Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-red-modal.png"
+    },
+    {
+      "id": "pilot-panty-red-modal",
+      "name": "Red Modal Cheeky Bikini",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-red-modal.png"
+    },
+    {
+      "id": "pilot-bra-lavender-modal",
+      "name": "Lavender Modal Wireless Bralette",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-lavender-modal.png"
+    },
+    {
+      "id": "pilot-panty-lavender-modal",
+      "name": "Lavender Modal Hipster",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-lavender-modal.png"
+    },
+    {
+      "id": "pilot-bra-chocolate-smooth",
+      "name": "Chocolate Smooth Full-Coverage Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-chocolate-smooth.png"
+    },
+    {
+      "id": "pilot-panty-chocolate-smooth",
+      "name": "Chocolate Smooth Brief",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-chocolate-smooth.png"
+    },
+    {
+      "id": "pilot-bra-ivory-lace",
+      "name": "Ivory Lace Balconette Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-ivory-lace.png"
+    },
+    {
+      "id": "pilot-panty-ivory-lace",
+      "name": "Ivory Lace Cheeky",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-ivory-lace.png"
+    },
+    {
+      "id": "pilot-bra-black-lace",
+      "name": "Black Lace Plunge Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-black-lace.png"
+    },
+    {
+      "id": "pilot-panty-black-lace",
+      "name": "Black Lace Thong",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-black-lace.png"
+    },
+    {
+      "id": "pilot-bra-pink-cotton",
+      "name": "Pink Cotton Scoop Bralette",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-pink-cotton.png"
+    },
+    {
+      "id": "pilot-panty-pink-cotton",
+      "name": "Pink Cotton Bikini",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-pink-cotton.png"
+    },
+    {
+      "id": "pilot-bra-sky-cotton",
+      "name": "Sky Cotton T-Shirt Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-sky-cotton.png"
+    },
+    {
+      "id": "pilot-panty-sky-cotton",
+      "name": "Sky Cotton Boyshort",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-sky-cotton.png"
+    },
+    {
+      "id": "pilot-bra-coral-ribbed",
+      "name": "Coral Ribbed Bandeau Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-coral-ribbed.png"
+    },
+    {
+      "id": "pilot-panty-coral-ribbed",
+      "name": "Coral Ribbed High-Leg Panty",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-coral-ribbed.png"
+    },
+    {
+      "id": "pilot-bra-mint-seamless",
+      "name": "Mint Seamless Wireless Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-mint-seamless.png"
+    },
+    {
+      "id": "pilot-panty-mint-seamless",
+      "name": "Mint Seamless Thong",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-mint-seamless.png"
+    },
+    {
+      "id": "pilot-bra-leopard-mesh",
+      "name": "Leopard Mesh Mesh Demi Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-leopard-mesh.png"
+    },
+    {
+      "id": "pilot-panty-leopard-mesh",
+      "name": "Leopard Mesh Cheeky",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-leopard-mesh.png"
+    },
+    {
+      "id": "pilot-bra-champagne-satin",
+      "name": "Champagne Satin Balconette Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-champagne-satin.png"
+    },
+    {
+      "id": "pilot-panty-champagne-satin",
+      "name": "Champagne Satin Tanga",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-champagne-satin.png"
+    },
+    {
+      "id": "pilot-bra-plum-satin",
+      "name": "Plum Satin Push-Up Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-plum-satin.png"
+    },
+    {
+      "id": "pilot-panty-plum-satin",
+      "name": "Plum Satin Brazilian",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-plum-satin.png"
+    },
+    {
+      "id": "pilot-bra-emerald-lace",
+      "name": "Emerald Lace Longline Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-emerald-lace.png"
+    },
+    {
+      "id": "pilot-panty-emerald-lace",
+      "name": "Emerald Lace High-Waist Panty",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-emerald-lace.png"
+    },
+    {
+      "id": "pilot-bra-butter-cotton",
+      "name": "Butter Cotton Softcup Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-butter-cotton.png"
+    },
+    {
+      "id": "pilot-panty-butter-cotton",
+      "name": "Butter Cotton Hipster",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-butter-cotton.png"
+    },
+    {
+      "id": "pilot-bra-charcoal-sport",
+      "name": "Charcoal Sport High-Neck Bra",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-charcoal-sport.png"
+    },
+    {
+      "id": "pilot-panty-charcoal-sport",
+      "name": "Charcoal Sport Brief",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-charcoal-sport.png"
+    },
+    {
+      "id": "pilot-bra-baby-blue-stripe",
+      "name": "Baby Blue Stripe Stripe Bralette",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-baby-blue-stripe.png"
+    },
+    {
+      "id": "pilot-panty-baby-blue-stripe",
+      "name": "Baby Blue Stripe Stripe Bikini",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-baby-blue-stripe.png"
+    },
+    {
+      "id": "pilot-bra-rose-logo-band",
+      "name": "Rose Logo Band Logo Band Bralette",
+      "slot": "bra",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-rose-logo-band.png"
+    },
+    {
+      "id": "pilot-panty-rose-logo-band",
+      "name": "Rose Logo Band Logo Band Thong",
+      "slot": "panty",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-rose-logo-band.png"
+    },
+    {
+      "id": "pilot-top-white-baby-tee",
+      "name": "White Baby Tee",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-white-baby-tee.png"
+    },
+    {
+      "id": "pilot-top-black-cropped-tee",
+      "name": "Black Cropped Tee",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-black-cropped-tee.png"
+    },
+    {
+      "id": "pilot-top-gray-oversized-tee",
+      "name": "Gray Oversized Tee",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-gray-oversized-tee.png"
+    },
+    {
+      "id": "pilot-top-navy-polo",
+      "name": "Navy Fitted Polo",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-navy-polo.png"
+    },
+    {
+      "id": "pilot-top-pink-ribbed-tank",
+      "name": "Pink Ribbed Tank",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-pink-ribbed-tank.png"
+    },
+    {
+      "id": "pilot-top-white-square-bodysuit",
+      "name": "White Square-Neck Bodysuit",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-white-square-bodysuit.png"
+    },
+    {
+      "id": "pilot-top-lavender-cardigan",
+      "name": "Lavender Crop Cardigan",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-lavender-cardigan.png"
+    },
+    {
+      "id": "pilot-top-oatmeal-front-tuck-sweater",
+      "name": "Oatmeal Front-Tuck Sweater",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-oatmeal-front-tuck-sweater.png"
+    },
+    {
+      "id": "pilot-top-sage-half-zip",
+      "name": "Sage Half-Zip Sweatshirt",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-sage-half-zip.png"
+    },
+    {
+      "id": "pilot-top-black-blazer",
+      "name": "Black Soft Blazer",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-black-blazer.png"
+    },
+    {
+      "id": "pilot-top-denim-jacket",
+      "name": "Light Denim Jacket",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-denim-jacket.png"
+    },
+    {
+      "id": "pilot-top-cream-button-down",
+      "name": "Cream Button-Down Shirt",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-cream-button-down.png"
+    },
+    {
+      "id": "pilot-top-green-cami",
+      "name": "Green Satin Cami",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-green-cami.png"
+    },
+    {
+      "id": "pilot-top-plaid-shacket",
+      "name": "Plaid Flannel Shacket",
+      "slot": "outfit",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-plaid-shacket.png"
+    },
+    {
+      "id": "pilot-pants-light-straight-jeans",
+      "name": "Light Straight Jeans",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-light-straight-jeans.png"
+    },
+    {
+      "id": "pilot-pants-dark-flare-jeans",
+      "name": "Dark Flare Jeans",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-dark-flare-jeans.png"
+    },
+    {
+      "id": "pilot-pants-black-leggings",
+      "name": "Black Everyday Leggings",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-black-leggings.png"
+    },
+    {
+      "id": "pilot-pants-gray-joggers",
+      "name": "Gray Fleece Joggers",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-gray-joggers.png"
+    },
+    {
+      "id": "pilot-pants-olive-cargo",
+      "name": "Olive Cargo Pants",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-olive-cargo.png"
+    },
+    {
+      "id": "pilot-pants-khaki-wide-trouser",
+      "name": "Khaki Wide-Leg Trouser",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-khaki-wide-trouser.png"
+    },
+    {
+      "id": "pilot-pants-denim-cutoff-shorts",
+      "name": "Denim Cutoff Shorts",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-denim-cutoff-shorts.png"
+    },
+    {
+      "id": "pilot-pants-black-biker-shorts",
+      "name": "Black Biker Shorts",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-black-biker-shorts.png"
+    },
+    {
+      "id": "pilot-pants-white-tennis-skirt",
+      "name": "White Tennis Skirt",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-white-tennis-skirt.png"
+    },
+    {
+      "id": "pilot-pants-cream-linen",
+      "name": "Cream Linen Pants",
+      "slot": "pants",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-cream-linen.png"
+    },
+    {
+      "id": "pilot-shoes-white-dad-sneakers",
+      "name": "White Chunky Sneakers",
+      "slot": "shoes",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/shoes/pilot-shoes-white-dad-sneakers.png"
+    },
+    {
+      "id": "pilot-shoes-black-ballet-flats",
+      "name": "Black Ballet Flats",
+      "slot": "shoes",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/shoes/pilot-shoes-black-ballet-flats.png"
+    },
+    {
+      "id": "pilot-shoes-tan-slides",
+      "name": "Tan Platform Slides",
+      "slot": "shoes",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/shoes/pilot-shoes-tan-slides.png"
+    },
+    {
+      "id": "pilot-shoes-chestnut-mini-boots",
+      "name": "Chestnut Mini Boots",
+      "slot": "shoes",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/shoes/pilot-shoes-chestnut-mini-boots.png"
+    },
+    {
+      "id": "pilot-shoes-red-high-tops",
+      "name": "Red Canvas High-Tops",
+      "slot": "shoes",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/shoes/pilot-shoes-red-high-tops.png"
+    },
+    {
+      "id": "pilot-hosiery-white-crew-socks",
+      "name": "White Crew Socks",
+      "slot": "hosiery",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-white-crew-socks.png"
+    },
+    {
+      "id": "pilot-hosiery-black-sheer-tights",
+      "name": "Black Sheer Tights",
+      "slot": "hosiery",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-black-sheer-tights.png"
+    },
+    {
+      "id": "pilot-hosiery-pearl-gray-pantyhose",
+      "name": "Pearl Gray Pantyhose",
+      "slot": "hosiery",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-pearl-gray-pantyhose.png"
+    },
+    {
+      "id": "pilot-hosiery-gray-knee-socks",
+      "name": "Gray Ribbed Knee Socks",
+      "slot": "hosiery",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-gray-knee-socks.png"
+    },
+    {
+      "id": "pilot-hosiery-lace-ankle-socks",
+      "name": "White Lace Ankle Socks",
+      "slot": "hosiery",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-lace-ankle-socks.png"
+    },
+    {
+      "id": "pilot-accessory-reading-glasses",
+      "name": "Clear Reading Glasses",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-reading-glasses.png"
+    },
+    {
+      "id": "pilot-accessory-tortoise-claw-clip",
+      "name": "Tortoise Claw Clip",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-tortoise-claw-clip.png"
+    },
+    {
+      "id": "pilot-accessory-pink-scrunchie",
+      "name": "Pink Satin Scrunchie",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-pink-scrunchie.png"
+    },
+    {
+      "id": "pilot-accessory-canvas-tote",
+      "name": "Canvas Market Tote",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-canvas-tote.png"
+    },
+    {
+      "id": "pilot-accessory-black-belt",
+      "name": "Black Slim Belt",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-black-belt.png"
+    },
+    {
+      "id": "pilot-accessory-baseball-cap",
+      "name": "Cream Baseball Cap",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-baseball-cap.png"
+    },
+    {
+      "id": "pilot-accessory-gold-hoops",
+      "name": "Small Gold Hoop Earrings",
+      "slot": "accessory",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/accessories/pilot-accessory-gold-hoops.png"
+    },
+    {
+      "id": "pilot-swim-black-underwire-bikini",
+      "name": "Black Underwire Bikini",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-black-underwire-bikini.png"
+    },
+    {
+      "id": "pilot-swim-cobalt-one-piece",
+      "name": "Cobalt One-Piece Suit",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-cobalt-one-piece.png"
+    },
+    {
+      "id": "pilot-swim-floral-balconette",
+      "name": "Floral Balconette Bikini",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-floral-balconette.png"
+    },
+    {
+      "id": "pilot-swim-white-linen-coverup",
+      "name": "White Linen Cover-Up",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-white-linen-coverup.png"
+    },
+    {
+      "id": "pilot-swim-red-high-waist",
+      "name": "Red High-Waist Bikini",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-red-high-waist.png"
+    },
+    {
+      "id": "pilot-swim-striped-rashguard",
+      "name": "Striped Rashguard Set",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-striped-rashguard.png"
+    },
+    {
+      "id": "pilot-swim-green-cheeky-bikini",
+      "name": "Green Cheeky Bikini",
+      "slot": "swim",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-green-cheeky-bikini.png"
+    },
+    {
+      "id": "pilot-makeup-brown-mascara-glow",
+      "name": "Brown Mascara Glow",
+      "slot": "makeup",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/beauty/pilot-makeup-brown-mascara-glow.png"
+    },
+    {
+      "id": "pilot-makeup-berry-gloss",
+      "name": "Berry Gloss Glam",
+      "slot": "makeup",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/beauty/pilot-makeup-berry-gloss.png"
+    },
+    {
+      "id": "pilot-nails-short-gray-gloss",
+      "name": "Short Gray Gloss Nails",
+      "slot": "nails",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/beauty/pilot-nails-short-gray-gloss.png"
+    },
+    {
+      "id": "pilot-nails-pink-chrome-almond",
+      "name": "Pink Chrome Almond Nails",
+      "slot": "nails",
+      "path": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/beauty/pilot-nails-pink-chrome-almond.png"
+    }
+  ]
+}

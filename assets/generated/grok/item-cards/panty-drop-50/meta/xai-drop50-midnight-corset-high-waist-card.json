@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-05-08T07:06:23.762Z",
+  "index": 13,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "midnight-corset-high-waist",
+    "title": "Midnight Corset High-Waist",
+    "cut": "high-waist panty",
+    "pattern": "midnight lace with corset-style satin paneling",
+    "detail": "tiny black ribbon lacing motif, scalloped edges",
+    "backdrop": "midnight corset atelier with black silk and rose-gold pins"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only lingerie fashion product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Midnight Corset High-Waist panty-slot collectible. Silhouette: high-waist panty underwear collectible, clear garment cut, clean product flat-lay view. Fabric pattern and material: midnight lace with corset-style satin paneling. Details: tiny black ribbon lacing motif, scalloped edges. Bows must be tiny and refined when present, never oversized. Background world: midnight corset atelier with black silk and rose-gold pins. Make the background classy, silky, thematic, premium, and built around the garment. Realistic fabric texture, strong material fidelity, centered full garment, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/panty-drop-50/xai-drop50-midnight-corset-high-waist-card.png"
+}

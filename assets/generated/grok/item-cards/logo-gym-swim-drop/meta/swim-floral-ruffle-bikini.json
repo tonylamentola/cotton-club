@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-09T06:38:39.591Z",
+  "index": 8,
+  "total": 58,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "swim-floral-ruffle-bikini",
+    "title": "Floral Ruffle Bikini",
+    "slot": "swim",
+    "collection": "Doll Studio Swim",
+    "tags": [
+      "swim",
+      "bikini",
+      "floral",
+      "ruffle",
+      "pink"
+    ],
+    "addPrompt": "pink floral ruffle bikini, tiny flower print, sweet beach cabana styling",
+    "boostLabel": "Soft beach +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only adult swimwear product. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Floral Ruffle Bikini swim-slot collectible. Clean full adult swimwear product flat-lay or hanger product view. Exact design cue: pink floral ruffle bikini, tiny flower print, sweet beach cabana styling. Tags to honor: swim, bikini, floral, ruffle, pink. Use the Cotton Club boutique visual world: pink and white dressing-room styling, soft polka dots, lace edging, silky drawer background, cute premium mobile game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, boutique product lighting. Vertical 3:4 collectible item asset, no app UI frame, no watermark.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/logo-gym-swim-drop/swim/swim-floral-ruffle-bikini.png"
+}

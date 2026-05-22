@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-05-11T13:26:52.767Z",
+  "index": 3,
+  "total": 34,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "bra-sport-black-racerback",
+    "title": "Black Racerback Sports Bra",
+    "slot": "bra",
+    "collection": "Heather Cotton Sport Drop",
+    "tags": [
+      "bra",
+      "sports bra",
+      "sport",
+      "black",
+      "racerback",
+      "cotton",
+      "jersey"
+    ],
+    "addPrompt": [
+      "black cotton racerback sports bra, clean elastic band, fitted athletic crop, matte jersey texture"
+    ],
+    "boostLabel": "Racerback +5",
+    "boosts": {
+      "comfort": 4,
+      "fame": 1
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate one premium Cotton Club mobile-game unlock item card image. Subject: item-only adult bra product card named \"Black Racerback Sports Bra\". Exact garment description: black cotton racerback sports bra, clean elastic band, fitted athletic crop, matte jersey texture. Preserve these visual tags: bra, sports bra, sport, black, racerback, cotton, jersey. Show the full bra as a real garment mockup: front-facing flat lay or clean hanger display, both cups, band, straps if present, exact neckline and exact material visible. No person. No model. No mannequin. No body. No torso. No skin. No legs. No face. No cleavage. No butt. No crotch. Product only. Tasteful stylish boutique product photography, classy and clean. Background/world: Cotton Club athletic drawer, pink-and-white boutique table, folded ribbed jersey fabric, clean locker-room polish, soft lace border accents, natural daylight. The garment must be a realistic cloth mockup with fabric weave, heather/jersey texture where specified, accurate cut, accurate color, crisp edges, and a beautiful styled background. Use the same feel as the generated Cotton Club catalog cards: soft silk, lace, pearl/ribbon details, premium collectible closet-card composition. Vertical 3:4. No text. No logo. No watermark. No UI frame. No numbers. No labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/sports-cotton-drop-2026-05-11/bras/bra-sport-black-racerback.png"
+}

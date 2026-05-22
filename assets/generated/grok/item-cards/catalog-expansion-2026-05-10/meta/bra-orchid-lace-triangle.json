@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-11T01:04:40.364Z",
+  "index": 11,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "bra-orchid-lace-triangle",
+    "title": "Orchid Lace Triangle Bra",
+    "slot": "bra",
+    "collection": "Boudoir Angel Era",
+    "tags": [
+      "boudoir",
+      "angel-era",
+      "bra",
+      "triangle",
+      "orchid",
+      "floral",
+      "lace",
+      "light"
+    ],
+    "addPrompt": [
+      "orchid lavender triangle bra, light floral lace over opaque lining, tiny satin straps, botanical boudoir runway softness"
+    ],
+    "boostLabel": "Orchid lace +7",
+    "boosts": {
+      "love": 4,
+      "reputation": 3
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only adult bra product for \"Orchid Lace Triangle Bra\". Exact design: orchid lavender triangle bra, light floral lace over opaque lining, tiny satin straps, botanical boudoir runway softness. Tags to preserve visually: boudoir, angel-era, bra, triangle, orchid, floral, lace, light. No person, no model, no mannequin, no body, no skin, no torso, no legs, no crotch, no butt, no cleavage. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: deep intimate-velvet boutique world, dark plum silk, champagne highlights, runway-lingerie fantasy, early-2000s angel runway energy without copying any brand, luxurious boudoir product styling. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-orchid-lace-triangle.png"
+}

@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.246Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "peach-satin-brief",
+    "title": "Peach Satin Brief",
+    "set": "Peach Satin",
+    "cut": "high-waisted brief",
+    "pattern": "peach satin with tiny peach blossom icons",
+    "detail": "cream lace waistband, tiny peach stitch bow",
+    "backdrop": "peach silk vanity with soft blossom petals"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Peach Satin Brief panty-slot collectible. Cut: high-waisted brief, clearly distinct silhouette, clean front product view. Fabric pattern: peach satin with tiny peach blossom icons. Details: cream lace waistband, tiny peach stitch bow. Bows must be tiny, subtle, and refined; never oversized. Background: peach silk vanity with soft blossom petals, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-peach-satin-brief-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-peach-satin-brief-card.webp"
+}

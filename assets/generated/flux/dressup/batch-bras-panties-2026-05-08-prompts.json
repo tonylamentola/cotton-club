@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-05-08T02:05:00.433Z",
+  "model": "black-forest-labs/flux-dev",
+  "results": [
+    {
+      "file": "bra-black-lace-balconette.webp",
+      "title": "Black lace balconette bra",
+      "kind": "bra",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, black lace balconette bra, delicate lace texture, satin bow detail, rare nightlife collection, luxury rim lighting on dark rose satin",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/bra-black-lace-balconette.webp",
+      "sourceUrlHash": "c77525e5b781"
+    },
+    {
+      "file": "bra-white-cotton-starter.webp",
+      "title": "White cotton starter bra",
+      "kind": "bra",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, plain white cotton everyday bra, starter drawer item, simple clean fabric texture, slightly imperfect casual fit implied by styling, soft bedroom morning lighting",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/bra-white-cotton-starter.webp",
+      "sourceUrlHash": "2a74c4cbbf98"
+    },
+    {
+      "file": "bra-pink-heart-print.webp",
+      "title": "Pink heart print bra",
+      "kind": "bra",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, light pink bra with tiny red heart print pattern, valentine drop collection, cute glossy product photography, blush satin background",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/bra-pink-heart-print.webp",
+      "sourceUrlHash": "c641a3440999"
+    },
+    {
+      "file": "bra-red-satin-plunge.webp",
+      "title": "Red satin plunge bra",
+      "kind": "bra",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, deep red satin plunge bra, elegant dramatic collection, smooth satin highlights, luxury black lacquer and gold rim light",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/bra-red-satin-plunge.webp",
+      "sourceUrlHash": "3a34dbc1590b"
+    },
+    {
+      "file": "bra-emerald-sports.webp",
+      "title": "Emerald sports bra",
+      "kind": "bra",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, emerald green athletic sports bra, revenge body collection, performance fabric texture, clean gym-locker product styling, mint highlight accents",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/bra-emerald-sports.webp",
+      "sourceUrlHash": "d30d9ba89231"
+    },
+    {
+      "file": "panty-black-lace-bikini.webp",
+      "title": "Black lace bikini panty",
+      "kind": "panty",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, black lace bikini panty, delicate floral lace texture, tasteful flat lay product shot, rare nightlife collection, dark satin background",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/panty-black-lace-bikini.webp",
+      "sourceUrlHash": "d8e09a6a1162"
+    },
+    {
+      "file": "panty-white-cotton-brief.webp",
+      "title": "White cotton brief panty",
+      "kind": "panty",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, plain white cotton high-waisted brief panty, starter drawer item, clean simple fabric, casual realistic product photography on pale gray fabric",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/panty-white-cotton-brief.webp",
+      "sourceUrlHash": "64a72390f1d8"
+    },
+    {
+      "file": "panty-pink-heart-cheeky.webp",
+      "title": "Pink heart cheeky panty",
+      "kind": "panty",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, light pink cheeky panty with tiny red heart print, valentine drop collection, cute collectible product photography, blush satin background",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/panty-pink-heart-cheeky.webp",
+      "sourceUrlHash": "b874365edc3c"
+    },
+    {
+      "file": "panty-red-satin-string.webp",
+      "title": "Red satin string panty",
+      "kind": "panty",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, deep red satin string panty, elegant dramatic collection, smooth satin highlights, tasteful flat lay, rose-gold reflections",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/panty-red-satin-string.webp",
+      "sourceUrlHash": "ff2d2a32604d"
+    },
+    {
+      "file": "panty-leopard-mesh-thong.webp",
+      "title": "Leopard mesh thong",
+      "kind": "panty",
+      "prompt": "premium mobile game cosmetic unlock card for Glow Streak dress-up closet, single lingerie item displayed flat as a fashion product, no person, no mannequin, no body, tasteful catalog photography, collectible item reveal, centered item with generous padding, glossy black and rose-gold game UI mood, no text, no logo, no watermark, vertical 3:4 frame, leopard print mesh thong as a fashion product, adventurous nightlife collection, glossy dark rose satin, gold sparkle loot reveal lighting",
+      "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/dressup/panty-leopard-mesh-thong.webp",
+      "sourceUrlHash": "d774629eedbb"
+    }
+  ]
+}

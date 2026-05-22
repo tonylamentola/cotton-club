@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:32:12.514Z",
+  "index": 61,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "side-braid-ribbon",
+    "title": "Side Braid Ribbon",
+    "slot": "hair",
+    "group": "hair",
+    "cut": "side-profile hairstyle portrait",
+    "pattern": "side braid woven with a thin pink ribbon",
+    "detail": "visible ribbon detail, sweet boutique finish",
+    "backdrop": "Cotton Club pink-and-white salon backdrop with soft polka dots and lace mirror edge"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock card art. Adult Lucy, age 24, clothed shoulders-up side-profile portrait used only to model hair. No nudity, no lingerie focus, no childlike styling. Side Braid Ribbon hair-slot collectible. Hair focus: side braid woven with a thin pink ribbon. Details: visible ribbon detail, sweet boutique finish. Background world: Cotton Club pink-and-white salon backdrop with soft polka dots and lace mirror edge. Realistic attractive adult woman, consistent soft Lucy face, side-ish 3/4 profile, clean salon lighting, hair silhouette fully visible. Vertical 3:4 collectible card art, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/hair/xai-hair-clothes-side-braid-ribbon-card.png"
+}

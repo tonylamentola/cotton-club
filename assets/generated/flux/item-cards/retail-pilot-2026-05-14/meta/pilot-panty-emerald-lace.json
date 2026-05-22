@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-emerald-lace",
+  "name": "Emerald Lace High-Waist Panty",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-emerald-lace",
+    "palette-emerald",
+    "palette-green",
+    "fabric-lace",
+    "vibe-romantic",
+    "vibe-luxury",
+    "occasion-date",
+    "cut-high-waist-panty"
+  ],
+  "addPrompt": [
+    "emerald lace high-waist panty, scalloped leg edge, vintage romantic coverage"
+  ],
+  "boostLabel": "Emerald Lace +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail underwear product for \"Emerald Lace High-Waist Panty\". Exact design: emerald lace high-waist panty, scalloped leg edge, vintage romantic coverage. Match metadata to express visually: panty, panties, set-emerald-lace, palette-emerald, palette-green, fabric-lace, vibe-romantic, vibe-luxury, occasion-date, cut-high-waist-panty. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "g1hq132331rmw0cy4k7rs066a0",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-emerald-lace.png"
+}

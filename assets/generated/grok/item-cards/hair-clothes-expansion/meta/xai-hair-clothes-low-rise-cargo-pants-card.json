@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-08T08:38:03.889Z",
+  "index": 146,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "slug": "low-rise-cargo-pants",
+    "title": "Low Rise Cargo Pants",
+    "slot": "pants",
+    "group": "pants",
+    "cut": "cargo pants",
+    "pattern": "olive low-rise cargo pants with slim pockets",
+    "detail": "slouchy leg, drawstring cuffs, Y2K utility styling",
+    "backdrop": "olive drawer with silver chain belt"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women bottoms / skirt / pants product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Low Rise Cargo Pants pants-slot collectible. Silhouette/type: cargo pants, clean full product flat-lay view. Material/pattern: olive low-rise cargo pants with slim pockets. Details: slouchy leg, drawstring cuffs, Y2K utility styling. Background world: olive drawer with silver chain belt. Keep the Cotton Club pink-and-white boutique look: soft polka dots, lace edge, silky drawer styling, premium mobile game asset. Realistic texture, centered full item, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no readable text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/hair-clothes-expansion/pants/xai-hair-clothes-low-rise-cargo-pants-card.png"
+}

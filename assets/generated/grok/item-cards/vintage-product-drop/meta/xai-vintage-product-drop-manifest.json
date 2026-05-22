@@ -1,0 +1,689 @@
+{
+  "generatedAt": "2026-05-08T08:06:12.004Z",
+  "provider": "xai",
+  "model": "grok-imagine-image-quality",
+  "elapsedSeconds": 180,
+  "count": 40,
+  "assets": [
+    {
+      "id": "xai-vintage-vintage-ivory-bullet-bra-card",
+      "title": "Vintage Ivory Bullet Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "vintage-ivory-bullet-bra",
+      "setName": "Vintage Ivory Bullet Bra",
+      "slot": "bra",
+      "cut": "bullet bra",
+      "pattern": "ivory satin with spiral stitched cups",
+      "signatureDetails": [
+        "1950s inspired pointed cup silhouette, cream picot trim, tiny blush rosette"
+      ],
+      "backgroundWorld": "aged ivory vanity paper, pearl hat pins, soft lace catalogue sheet",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-vintage-ivory-bullet-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-powder-blue-longline-girdle-bra-card",
+      "title": "Powder Blue Longline Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "powder-blue-longline-bra",
+      "setName": "Powder Blue Longline Bra",
+      "slot": "bra",
+      "cut": "longline bra",
+      "pattern": "powder blue satin and firm mesh panels",
+      "signatureDetails": [
+        "retro longline band, white zigzag stitching, tiny blue bow"
+      ],
+      "backgroundWorld": "powder blue hatbox with tissue paper and silver measuring tape",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-powder-blue-longline-girdle-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-black-noir-balconette-bra-card",
+      "title": "Black Noir Balconette Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "black-noir-balconette-bra",
+      "setName": "Black Noir Balconette Bra",
+      "slot": "bra",
+      "cut": "balconette",
+      "pattern": "black satin with sheer dotted tulle overlay",
+      "signatureDetails": [
+        "art-deco scallop trim, structured lift, jet bead center"
+      ],
+      "backgroundWorld": "black velvet dresser tray, deco compact mirror, smoky glass perfume",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-black-noir-balconette-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-rose-ribbon-softcup-bra-card",
+      "title": "Rose Ribbon Softcup Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "rose-ribbon-softcup-bra",
+      "setName": "Rose Ribbon Softcup Bra",
+      "slot": "bra",
+      "cut": "soft cup bra",
+      "pattern": "dusty rose cotton sateen with ribbon stripes",
+      "signatureDetails": [
+        "wireless vintage shape, lace-edged straps, small satin bow"
+      ],
+      "backgroundWorld": "rose floral wallpaper, folded telegram, porcelain powder jar",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-rose-ribbon-softcup-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-mint-pinup-halter-bra-card",
+      "title": "Mint Pinup Halter Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "mint-pinup-halter-bra",
+      "setName": "Mint Pinup Halter Bra",
+      "slot": "bra",
+      "cut": "halter bra",
+      "pattern": "mint satin with tiny white pin dots",
+      "signatureDetails": [
+        "retro halter straps, white piping, polished sweetheart line"
+      ],
+      "backgroundWorld": "mint diner postcard, chrome comb, folded silk scarf",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-mint-pinup-halter-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-champagne-corset-bustier-bra-card",
+      "title": "Champagne Corset Bustier Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "champagne-corset-bustier",
+      "setName": "Champagne Corset Bustier",
+      "slot": "bra",
+      "cut": "bustier",
+      "pattern": "champagne jacquard satin with corset seams",
+      "signatureDetails": [
+        "front busk-inspired stitching, pearl buttons, lace hem"
+      ],
+      "backgroundWorld": "champagne dressing screen, antique vanity bulbs, pearl strands",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-champagne-corset-bustier-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-red-starlet-plunge-bra-card",
+      "title": "Red Starlet Plunge Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "red-starlet-plunge-bra",
+      "setName": "Red Starlet Plunge Bra",
+      "slot": "bra",
+      "cut": "plunge bra",
+      "pattern": "ruby red liquid satin",
+      "signatureDetails": [
+        "old-Hollywood plunge line, black lace edging, tiny rhinestone charm"
+      ],
+      "backgroundWorld": "red velvet theatre seat, gold compact, vintage lipstick tube",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-red-starlet-plunge-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-lavender-tea-rose-bralette-card",
+      "title": "Lavender Tea Rose Bralette Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "lavender-tea-rose-bralette",
+      "setName": "Lavender Tea Rose Bralette",
+      "slot": "bra",
+      "cut": "bralette",
+      "pattern": "lavender lace with tiny tea rose embroidery",
+      "signatureDetails": [
+        "soft scalloped band, ribbon straps, dainty handmade feel"
+      ],
+      "backgroundWorld": "lavender sachet drawer, pressed rose petals, lace gloves",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-lavender-tea-rose-bralette-card.png"
+    },
+    {
+      "id": "xai-vintage-cream-eyelet-day-bra-card",
+      "title": "Cream Eyelet Day Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "cream-eyelet-day-bra",
+      "setName": "Cream Eyelet Day Bra",
+      "slot": "bra",
+      "cut": "day bra",
+      "pattern": "cream eyelet cotton with satin lining",
+      "signatureDetails": [
+        "demure vintage daywear cut, scalloped cotton edge, mother-of-pearl button"
+      ],
+      "backgroundWorld": "sunlit linen drawer, sewing card, cream ribbon spool",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-cream-eyelet-day-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-emerald-cabaret-demi-bra-card",
+      "title": "Emerald Cabaret Demi Bra Vintage Item Card",
+      "kind": "xai-vintage-product-bras-item-card",
+      "setId": "emerald-cabaret-demi-bra",
+      "setName": "Emerald Cabaret Demi Bra",
+      "slot": "bra",
+      "cut": "demi bra",
+      "pattern": "emerald satin with black lace fan appliques",
+      "signatureDetails": [
+        "cabaret fan trim, gold center ring, glossy jewel tone"
+      ],
+      "backgroundWorld": "emerald cabaret program, feather fan, brass vanity tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/bras/xai-vintage-emerald-cabaret-demi-bra-card.png"
+    },
+    {
+      "id": "xai-vintage-ivory-high-waist-brief-card",
+      "title": "Ivory High Waist Brief Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "ivory-high-waist-brief",
+      "setName": "Ivory High Waist Brief",
+      "slot": "panty",
+      "cut": "high-waist brief",
+      "pattern": "ivory satin with lace side panels",
+      "signatureDetails": [
+        "retro high waist, scalloped leg trim, tiny pearl bow"
+      ],
+      "backgroundWorld": "ivory boudoir drawer with powder puff and lace paper",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-ivory-high-waist-brief-card.png"
+    },
+    {
+      "id": "xai-vintage-pink-rose-tap-panty-card",
+      "title": "Pink Rose Tap Panty Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "pink-rose-tap-panty",
+      "setName": "Pink Rose Tap Panty",
+      "slot": "panty",
+      "cut": "tap panty",
+      "pattern": "blush pink rayon satin with faded rose print",
+      "signatureDetails": [
+        "loose tap-pant silhouette, flutter lace hem, tiny ribbon bow"
+      ],
+      "backgroundWorld": "pink floral hatbox with tissue paper and perfume card",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-pink-rose-tap-panty-card.png"
+    },
+    {
+      "id": "xai-vintage-black-deco-garter-panty-card",
+      "title": "Black Deco Garter Panty Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "black-deco-garter-panty",
+      "setName": "Black Deco Garter Panty",
+      "slot": "panty",
+      "cut": "garter panty",
+      "pattern": "black satin with art-deco gold linework",
+      "signatureDetails": [
+        "attached garter-tab detail, gold piping, sharp vintage glamour"
+      ],
+      "backgroundWorld": "black lacquer vanity, gold powder compact, deco jewelry",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-black-deco-garter-panty-card.png"
+    },
+    {
+      "id": "xai-vintage-powder-blue-ruffle-bloomer-card",
+      "title": "Powder Blue Ruffle Bloomer Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "powder-blue-ruffle-bloomer",
+      "setName": "Powder Blue Ruffle Bloomer",
+      "slot": "panty",
+      "cut": "ruffle bloomer",
+      "pattern": "powder blue cotton voile with white micro dots",
+      "signatureDetails": [
+        "soft bloomer cut, tiny ruffles, satin side bows"
+      ],
+      "backgroundWorld": "blue nursery-lace drawer, old catalog card, pearl pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-powder-blue-ruffle-bloomer-card.png"
+    },
+    {
+      "id": "xai-vintage-red-pin-dot-high-leg-card",
+      "title": "Red Pin Dot High Leg Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "red-pin-dot-high-leg",
+      "setName": "Red Pin Dot High Leg",
+      "slot": "panty",
+      "cut": "high-leg panty",
+      "pattern": "red satin with tiny ivory pin dots",
+      "signatureDetails": [
+        "vintage high-leg cut, ivory piping, tiny red rosette"
+      ],
+      "backgroundWorld": "red lipstick vanity, theatre ticket, satin gloves",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-red-pin-dot-high-leg-card.png"
+    },
+    {
+      "id": "xai-vintage-cream-lace-french-knicker-card",
+      "title": "Cream Lace French Knicker Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "cream-lace-french-knicker",
+      "setName": "Cream Lace French Knicker",
+      "slot": "panty",
+      "cut": "french knicker",
+      "pattern": "cream silk with lace inset panels",
+      "signatureDetails": [
+        "loose French knicker drape, scalloped lace, pearl button waist"
+      ],
+      "backgroundWorld": "cream silk drawer, antique mirror, pearl hair comb",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-cream-lace-french-knicker-card.png"
+    },
+    {
+      "id": "xai-vintage-mint-ribbon-bikini-card",
+      "title": "Mint Ribbon Bikini Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "mint-ribbon-bikini",
+      "setName": "Mint Ribbon Bikini",
+      "slot": "panty",
+      "cut": "bikini panty",
+      "pattern": "mint cotton satin with white ribbon bows pattern",
+      "signatureDetails": [
+        "simple retro bikini cut, white picot trim, tiny center bow"
+      ],
+      "backgroundWorld": "mint sewing table, white ribbon spool, dressmaker pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-mint-ribbon-bikini-card.png"
+    },
+    {
+      "id": "xai-vintage-lavender-cameo-cheeky-card",
+      "title": "Lavender Cameo Cheeky Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "lavender-cameo-cheeky",
+      "setName": "Lavender Cameo Cheeky",
+      "slot": "panty",
+      "cut": "cheeky panty",
+      "pattern": "lavender satin with tiny cameo medallion print",
+      "signatureDetails": [
+        "cheeky retro cut, cream lace edge, small cameo charm"
+      ],
+      "backgroundWorld": "lavender jewelry box, cameo brooch, lace doily",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-lavender-cameo-cheeky-card.png"
+    },
+    {
+      "id": "xai-vintage-peach-honeymoon-tanga-card",
+      "title": "Peach Honeymoon Tanga Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "peach-honeymoon-tanga",
+      "setName": "Peach Honeymoon Tanga",
+      "slot": "panty",
+      "cut": "tanga panty",
+      "pattern": "peach silk satin with ivory lace front",
+      "signatureDetails": [
+        "narrow tanga sides, satin rosette, romantic vintage shine"
+      ],
+      "backgroundWorld": "peach hotel vanity, handwritten love note, pearl earrings",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-peach-honeymoon-tanga-card.png"
+    },
+    {
+      "id": "xai-vintage-emerald-fan-brazilian-card",
+      "title": "Emerald Fan Brazilian Vintage Item Card",
+      "kind": "xai-vintage-product-panties-item-card",
+      "setId": "emerald-fan-brazilian",
+      "setName": "Emerald Fan Brazilian",
+      "slot": "panty",
+      "cut": "brazilian panty",
+      "pattern": "emerald satin with black fan embroidery",
+      "signatureDetails": [
+        "Brazilian back cut, black lace trim, gold charm accent"
+      ],
+      "backgroundWorld": "emerald feather fan, brass compact, black velvet tray",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/panties/xai-vintage-emerald-fan-brazilian-card.png"
+    },
+    {
+      "id": "xai-vintage-seamed-nude-stockings-card",
+      "title": "Seamed Nude Stockings Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "seamed-nude-stockings",
+      "setName": "Seamed Nude Stockings",
+      "slot": "hosiery",
+      "cut": "seamed stockings",
+      "pattern": "nude sheer nylon with black back seam",
+      "signatureDetails": [
+        "15 denier gloss, reinforced heel and toe, vintage stocking packet style"
+      ],
+      "backgroundWorld": "aged hosiery envelope, black ribbon, dressing-table lamp",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-seamed-nude-stockings-card.png"
+    },
+    {
+      "id": "xai-vintage-ivory-lace-top-stockings-card",
+      "title": "Ivory Lace Top Stockings Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "ivory-lace-top-stockings",
+      "setName": "Ivory Lace Top Stockings",
+      "slot": "hosiery",
+      "cut": "thigh-high stockings",
+      "pattern": "ivory sheer nylon with lace top band",
+      "signatureDetails": [
+        "bridal vintage lace, soft gloss, reinforced toe"
+      ],
+      "backgroundWorld": "ivory tissue paper, pearl clips, lace garter card",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-ivory-lace-top-stockings-card.png"
+    },
+    {
+      "id": "xai-vintage-black-cuban-heel-stockings-card",
+      "title": "Black Cuban Heel Stockings Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "black-cuban-heel-stockings",
+      "setName": "Black Cuban Heel Stockings",
+      "slot": "hosiery",
+      "cut": "cuban heel stockings",
+      "pattern": "black sheer nylon with cuban heel detail",
+      "signatureDetails": [
+        "retro heel mark, fine back seam, glossy old-Hollywood finish"
+      ],
+      "backgroundWorld": "black stocking box, gold script label card, compact mirror",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-black-cuban-heel-stockings-card.png"
+    },
+    {
+      "id": "xai-vintage-pink-ankle-bobby-socks-card",
+      "title": "Pink Bobby Socks Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "pink-bobby-socks",
+      "setName": "Pink Bobby Socks",
+      "slot": "hosiery",
+      "cut": "bobby socks",
+      "pattern": "pale pink cotton ankle socks",
+      "signatureDetails": [
+        "fold-over cuff, tiny lace trim, schoolgirl-vintage sweetness"
+      ],
+      "backgroundWorld": "pink saddle-shoe box, ribbon laces, soda-shop postcard",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-pink-ankle-bobby-socks-card.png"
+    },
+    {
+      "id": "xai-vintage-cream-cable-knee-socks-card",
+      "title": "Cream Cable Knee Socks Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "cream-cable-knee-socks",
+      "setName": "Cream Cable Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "cream cable knit cotton",
+      "signatureDetails": [
+        "knee height, matte cozy texture, tiny satin bow on cuff"
+      ],
+      "backgroundWorld": "cream sweater drawer, wooden hanger, vintage knit pattern card",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-cream-cable-knee-socks-card.png"
+    },
+    {
+      "id": "xai-vintage-red-fishnet-seamed-tights-card",
+      "title": "Red Seamed Fishnets Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "red-seamed-fishnets",
+      "setName": "Red Seamed Fishnets",
+      "slot": "hosiery",
+      "cut": "fishnet tights",
+      "pattern": "deep red fishnet with back seam",
+      "signatureDetails": [
+        "fine net texture, high waist band, cabaret-inspired drama"
+      ],
+      "backgroundWorld": "red velvet stage curtain, brass spotlight, ticket stub",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-red-fishnet-seamed-tights-card.png"
+    },
+    {
+      "id": "xai-vintage-blue-sheer-dot-tights-card",
+      "title": "Blue Sheer Dot Tights Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "blue-sheer-dot-tights",
+      "setName": "Blue Sheer Dot Tights",
+      "slot": "hosiery",
+      "cut": "sheer tights",
+      "pattern": "powder blue sheer nylon with tiny white dots",
+      "signatureDetails": [
+        "20 denier, soft waistband, dainty dotted pattern"
+      ],
+      "backgroundWorld": "blue vanity tissue paper, white gloves, old catalogue clipping",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-blue-sheer-dot-tights-card.png"
+    },
+    {
+      "id": "xai-vintage-lavender-ribbon-knee-socks-card",
+      "title": "Lavender Ribbon Knee Socks Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "lavender-ribbon-knee-socks",
+      "setName": "Lavender Ribbon Knee Socks",
+      "slot": "hosiery",
+      "cut": "knee socks",
+      "pattern": "lavender opaque cotton with ribbon cross detail",
+      "signatureDetails": [
+        "knee height, lace cuff, satin bow tabs"
+      ],
+      "backgroundWorld": "lavender lace drawer, perfume atomizer, pressed flower",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-lavender-ribbon-knee-socks-card.png"
+    },
+    {
+      "id": "xai-vintage-champagne-glimmer-pantyhose-card",
+      "title": "Champagne Glimmer Pantyhose Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "champagne-glimmer-pantyhose",
+      "setName": "Champagne Glimmer Pantyhose",
+      "slot": "hosiery",
+      "cut": "pantyhose",
+      "pattern": "champagne sheer nylon with subtle gold glimmer",
+      "signatureDetails": [
+        "soft waistband, 12 denier gloss, eveningwear shimmer"
+      ],
+      "backgroundWorld": "champagne hosiery packet, pearl necklace, vanity bulbs",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-champagne-glimmer-pantyhose-card.png"
+    },
+    {
+      "id": "xai-vintage-black-lace-anklet-socks-card",
+      "title": "Black Lace Anklet Socks Vintage Item Card",
+      "kind": "xai-vintage-product-hosiery-item-card",
+      "setId": "black-lace-anklet-socks",
+      "setName": "Black Lace Anklet Socks",
+      "slot": "hosiery",
+      "cut": "anklet socks",
+      "pattern": "black sheer lace anklet socks",
+      "signatureDetails": [
+        "scalloped cuff, tiny satin bow, transparent floral lace"
+      ],
+      "backgroundWorld": "black lace tray, vintage shoe clips, smoky perfume bottle",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/hosiery/xai-vintage-black-lace-anklet-socks-card.png"
+    },
+    {
+      "id": "xai-vintage-pearl-vanity-choker-card",
+      "title": "Pearl Vanity Choker Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "pearl-vanity-choker",
+      "setName": "Pearl Vanity Choker",
+      "slot": "accessory",
+      "cut": "choker",
+      "pattern": "single strand faux pearls with small satin clasp",
+      "signatureDetails": [
+        "short vintage choker length, ivory pearl shine, tiny bow closure"
+      ],
+      "backgroundWorld": "velvet jewelry tray, powder compact, lace handkerchief",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-pearl-vanity-choker-card.png"
+    },
+    {
+      "id": "xai-vintage-cat-eye-sunglasses-cream-card",
+      "title": "Cream Cat Eye Sunglasses Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "cream-cat-eye-sunglasses",
+      "setName": "Cream Cat Eye Sunglasses",
+      "slot": "accessory",
+      "cut": "cat eye sunglasses",
+      "pattern": "cream acetate cat-eye frames with tiny rhinestones",
+      "signatureDetails": [
+        "1950s upswept corners, dark lenses, polished glossy frame"
+      ],
+      "backgroundWorld": "cream vanity tray, lipstick, folded scarf",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-cat-eye-sunglasses-cream-card.png"
+    },
+    {
+      "id": "xai-vintage-red-satin-hair-scarf-card",
+      "title": "Red Satin Hair Scarf Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "red-satin-hair-scarf",
+      "setName": "Red Satin Hair Scarf",
+      "slot": "accessory",
+      "cut": "hair scarf",
+      "pattern": "red satin scarf with white pin dots",
+      "signatureDetails": [
+        "square scarf fold, soft sheen, tied bow styling"
+      ],
+      "backgroundWorld": "red diner postcard, chrome comb, vintage curlers",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-red-satin-hair-scarf-card.png"
+    },
+    {
+      "id": "xai-vintage-gold-compact-mirror-card",
+      "title": "Gold Compact Mirror Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "gold-compact-mirror",
+      "setName": "Gold Compact Mirror",
+      "slot": "accessory",
+      "cut": "compact mirror",
+      "pattern": "round gold powder compact with engraved starburst",
+      "signatureDetails": [
+        "hinged vintage compact, polished metal, tiny clasp"
+      ],
+      "backgroundWorld": "gold vanity cloth, powder puff, pearl bracelet",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-gold-compact-mirror-card.png"
+    },
+    {
+      "id": "xai-vintage-ivory-lace-gloves-card",
+      "title": "Ivory Lace Gloves Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "ivory-lace-gloves",
+      "setName": "Ivory Lace Gloves",
+      "slot": "accessory",
+      "cut": "lace gloves",
+      "pattern": "ivory fingerless lace gloves",
+      "signatureDetails": [
+        "scalloped wrist edge, floral lace, delicate old boudoir styling"
+      ],
+      "backgroundWorld": "ivory glove box, lace card, pearl pins",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-ivory-lace-gloves-card.png"
+    },
+    {
+      "id": "xai-vintage-black-velvet-bow-choker-card",
+      "title": "Black Velvet Bow Choker Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "black-velvet-bow-choker",
+      "setName": "Black Velvet Bow Choker",
+      "slot": "accessory",
+      "cut": "bow choker",
+      "pattern": "black velvet ribbon choker with small bow",
+      "signatureDetails": [
+        "soft velvet texture, tiny crystal center, cabaret finish"
+      ],
+      "backgroundWorld": "black velvet jewelry box, silver compact, perfume smoke",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-black-velvet-bow-choker-card.png"
+    },
+    {
+      "id": "xai-vintage-rose-cameo-brooch-card",
+      "title": "Rose Cameo Brooch Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "rose-cameo-brooch",
+      "setName": "Rose Cameo Brooch",
+      "slot": "accessory",
+      "cut": "brooch",
+      "pattern": "rose pink oval cameo brooch with gold rim",
+      "signatureDetails": [
+        "raised cameo portrait silhouette, antique pin clasp, glossy enamel"
+      ],
+      "backgroundWorld": "rose lace doily, old photograph, jewelry case",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-rose-cameo-brooch-card.png"
+    },
+    {
+      "id": "xai-vintage-emerald-feather-fan-card",
+      "title": "Emerald Feather Fan Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "emerald-feather-fan",
+      "setName": "Emerald Feather Fan",
+      "slot": "accessory",
+      "cut": "feather fan",
+      "pattern": "emerald feather fan with gold handle",
+      "signatureDetails": [
+        "folded cabaret fan, soft plume texture, brass ribs"
+      ],
+      "backgroundWorld": "emerald theatre program, velvet rope, brass mirror",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-emerald-feather-fan-card.png"
+    },
+    {
+      "id": "xai-vintage-white-ribbon-garter-card",
+      "title": "White Ribbon Garter Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "white-ribbon-garter",
+      "setName": "White Ribbon Garter",
+      "slot": "accessory",
+      "cut": "garter",
+      "pattern": "white satin garter with tiny blue ribbon rosette",
+      "signatureDetails": [
+        "elastic lace band, delicate vintage bridal feel"
+      ],
+      "backgroundWorld": "white garter box, pearl clips, blue tissue paper",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-white-ribbon-garter-card.png"
+    },
+    {
+      "id": "xai-vintage-pink-curlers-set-card",
+      "title": "Pink Curlers Set Vintage Item Card",
+      "kind": "xai-vintage-product-accessories-item-card",
+      "setId": "pink-curlers-set",
+      "setName": "Pink Curlers Set",
+      "slot": "accessory",
+      "cut": "hair curlers",
+      "pattern": "pink foam hair curlers with satin storage pouch",
+      "signatureDetails": [
+        "retro beauty-kit accessory, soft pink rollers, tiny ribbon ties"
+      ],
+      "backgroundWorld": "pink vanity drawer, bobby pins, beauty magazine clipping",
+      "generator": "xai-grok-imagine-image-quality",
+      "useInGame": true,
+      "path": "assets/generated/grok/item-cards/vintage-product-drop/accessories/xai-vintage-pink-curlers-set-card.png"
+    }
+  ]
+}

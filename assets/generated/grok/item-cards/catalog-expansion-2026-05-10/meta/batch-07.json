@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-05-11T00:59:51.264Z",
+  "batchIndex": 7,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "hoodie-navy-zip-fleece",
+      "title": "Navy Zip Fleece Hoodie",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "hoodie",
+        "navy",
+        "zip",
+        "fleece",
+        "casual"
+      ],
+      "addPrompt": [
+        "navy fleece zip hoodie, zipper worn closed enough over a white tank, kangaroo pockets, soft everyday mall basic"
+      ],
+      "boostLabel": "Fleece +5",
+      "boosts": {
+        "comfort": 5
+      }
+    },
+    {
+      "id": "hoodie-pink-cropped-pullover",
+      "title": "Pink Cropped Pullover Hoodie",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "hoodie",
+        "pink",
+        "cropped",
+        "fleece",
+        "casual"
+      ],
+      "addPrompt": [
+        "baby pink cropped pullover hoodie, soft fleece, drawstrings, rib hem, playful casual styling worn over a tank"
+      ],
+      "boostLabel": "Cropped cozy +5",
+      "boosts": {
+        "comfort": 4,
+        "love": 1
+      }
+    },
+    {
+      "id": "sweater-lilac-open-cardigan",
+      "title": "Lilac Open Cardigan",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "sweater",
+        "cardigan",
+        "lilac",
+        "spring",
+        "casual"
+      ],
+      "addPrompt": [
+        "lilac open-front cardigan worn over a fitted white cami, pearl buttons, soft lightweight knit"
+      ],
+      "boostLabel": "Lilac layer +5",
+      "boosts": {
+        "love": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "sweater-cream-quarter-zip",
+      "title": "Cream Quarter-Zip Sweater",
+      "slot": "outfit",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "sweater",
+        "cream",
+        "quarter zip",
+        "fall",
+        "casual"
+      ],
+      "addPrompt": [
+        "cream quarter-zip sweater, ribbed collar, relaxed old-navy-style fleece-knit basic, zipper pulled modestly high"
+      ],
+      "boostLabel": "Quarter zip +5",
+      "boosts": {
+        "comfort": 4,
+        "reputation": 1
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-07.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-navy-zip-fleece.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-pink-cropped-pullover.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-lilac-open-cardigan.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-cream-quarter-zip.png"
+  ]
+}

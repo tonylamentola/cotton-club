@@ -1,0 +1,27 @@
+{
+  "id": "pilot-pants-dark-flare-jeans",
+  "name": "Dark Flare Jeans",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "jeans",
+    "denim",
+    "palette-denim",
+    "fabric-denim",
+    "vibe-casual",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "dark wash high-rise flare jeans, fitted thigh, subtle bootcut flare, polished stitching"
+  ],
+  "boostLabel": "Flare jeans +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Dark Flare Jeans\". Exact design: dark wash high-rise flare jeans, fitted thigh, subtle bootcut flare, polished stitching. Match metadata to express visually: jeans, denim, palette-denim, fabric-denim, vibe-casual, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "89cwn8zcwsrmy0cy4k9t7g5tn8",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-dark-flare-jeans.png"
+}

@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-05-08T03:56:17.370Z",
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "prompt": "Photorealistic premium swimwear editorial photo, real camera look, not illustration, not cartoon, not digital painting, not anime. Fictional adult woman Lucy age 24, mature adult proportions, long brown hair styled messy and tousled, visible adult orthodontic braces when she smiles softly, soft glam makeup. Outfit: all-white fitted sports bra top, clearly a sports bra, not a tank top, not a camisole, not a long shirt, not loose fabric. Bottom: Pastel Star thong-style swim bottom, white and pale pastel fabric with tiny pastel star icons, high-leg sides, narrow center-back thong silhouette, minimal rear coverage but covered and non-explicit. Pose: tasteful sexy swimwear editorial pose with a slight back arch, rear three-quarter over-the-shoulder angle, confident flirty expression, full body visible. Classy pink satin closet and pool cabana setting, premium game character art, realistic skin texture, editorial lighting, high fidelity fabric pattern. No nudity, no explicit content, no text, no logo, no border, no UI frame. Avoid: tank top, crop tank, full coverage bikini bottom, cheeky brief, cartoon, doll-like skin, exaggerated anatomy.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/tryon-tests/grok-lucy-pastel-star-thong-white-sports-bra-v1.png",
+  "responseId": null
+}

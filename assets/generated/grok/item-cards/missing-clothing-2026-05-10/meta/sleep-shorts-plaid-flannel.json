@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-10T17:58:51.074Z",
+  "index": 40,
+  "total": 57,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "sleep-shorts-plaid-flannel",
+    "title": "Plaid Flannel Sleep Shorts",
+    "slot": "pants",
+    "collection": "Pajama Drawer",
+    "tags": [
+      "pajama",
+      "sleepwear",
+      "shorts",
+      "plaid",
+      "flannel",
+      "pink"
+    ],
+    "addPrompt": "pink and white plaid flannel sleep shorts, boxer cut, soft elastic waist, tiny satin bow",
+    "boostLabel": "Plaid short +4"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women pants, shorts, or bottom garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Plaid Flannel Sleep Shorts collectible for the pants slot. Exact design cue: pink and white plaid flannel sleep shorts, boxer cut, soft elastic waist, tiny satin bow. Collection mood: Pajama Drawer. Tags: pajama, sleepwear, shorts, plaid, flannel, pink. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/bottoms/sleep-shorts-plaid-flannel.png"
+}

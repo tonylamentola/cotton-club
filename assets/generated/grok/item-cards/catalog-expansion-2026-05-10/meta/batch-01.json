@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-05-11T00:59:50.192Z",
+  "batchIndex": 1,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "bra-cloudwalk-light-demi",
+      "title": "Cloudwalk Light Demi Bra",
+      "slot": "bra",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "demi",
+        "light",
+        "sheer",
+        "pink",
+        "chiffon"
+      ],
+      "addPrompt": [
+        "pale blush pink light demi bra, lightly sheer chiffon overlay, opaque satin cup lining, tiny pearl straps, soft mid-2000s runway boudoir mood"
+      ],
+      "boostLabel": "Light demi +7",
+      "boosts": {
+        "love": 4,
+        "fame": 3
+      }
+    },
+    {
+      "id": "panty-cloudwalk-light-cheeky",
+      "title": "Cloudwalk Light Cheeky Panty",
+      "slot": "panty",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "cheeky",
+        "light",
+        "sheer",
+        "pink",
+        "chiffon"
+      ],
+      "addPrompt": [
+        "pale blush pink light cheeky panty, lightly sheer chiffon side panels, opaque center lining, pearl waistband detail, soft cloudlike runway drawer styling"
+      ],
+      "boostLabel": "Light cheeky +7",
+      "boosts": {
+        "love": 4,
+        "fame": 3
+      }
+    },
+    {
+      "id": "bra-champagne-halo-balconette",
+      "title": "Champagne Halo Balconette",
+      "slot": "bra",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "bra",
+        "balconette",
+        "champagne",
+        "satin",
+        "opaque",
+        "gold"
+      ],
+      "addPrompt": [
+        "champagne satin balconette bra, opaque molded cups, tiny gold halo rings at straps, ivory lace edge, glossy angel-runway styling"
+      ],
+      "boostLabel": "Halo polish +8",
+      "boosts": {
+        "reputation": 4,
+        "fame": 4
+      }
+    },
+    {
+      "id": "panty-champagne-halo-tanga",
+      "title": "Champagne Halo Tanga",
+      "slot": "panty",
+      "collection": "Boudoir Angel Era",
+      "tags": [
+        "boudoir",
+        "angel-era",
+        "panty",
+        "tanga",
+        "champagne",
+        "satin",
+        "opaque",
+        "gold"
+      ],
+      "addPrompt": [
+        "champagne satin tanga panty, opaque front, high-leg side straps with tiny gold halo rings, ivory lace trim, polished runway lingerie drawer look"
+      ],
+      "boostLabel": "Halo tanga +8",
+      "boosts": {
+        "reputation": 4,
+        "fame": 4
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-01.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-cloudwalk-light-demi.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-cloudwalk-light-cheeky.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-champagne-halo-balconette.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/panty-champagne-halo-tanga.png"
+  ]
+}

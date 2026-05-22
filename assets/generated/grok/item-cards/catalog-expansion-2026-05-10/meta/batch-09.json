@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-05-11T00:59:51.616Z",
+  "batchIndex": 9,
+  "totalBatches": 16,
+  "reusedExistingSheet": true,
+  "model": "grok-imagine-image-quality",
+  "specs": [
+    {
+      "id": "shorts-denim-cutoff-light",
+      "title": "Light Denim Cutoff Shorts",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shorts",
+        "denim",
+        "cutoff",
+        "light wash",
+        "summer"
+      ],
+      "addPrompt": [
+        "light wash denim cutoff shorts, frayed hem, mid-rise waist, classic five-pocket summer styling worn over underwear"
+      ],
+      "boostLabel": "Cutoffs +5",
+      "boosts": {
+        "fame": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "shorts-pink-sweat",
+      "title": "Pink Sweat Shorts",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "shorts",
+        "pink",
+        "sweatshorts",
+        "fleece",
+        "casual"
+      ],
+      "addPrompt": [
+        "baby pink fleece sweat shorts, drawstring waist, soft rounded hem, cozy casual lounge styling"
+      ],
+      "boostLabel": "Sweat shorts +5",
+      "boosts": {
+        "comfort": 5
+      }
+    },
+    {
+      "id": "skirt-cream-cargo-mini",
+      "title": "Cream Cargo Mini Skirt",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "skirt",
+        "cream",
+        "cargo",
+        "mini",
+        "casual"
+      ],
+      "addPrompt": [
+        "cream cargo mini skirt, flap pockets, cotton twill, short structured mall-fashion silhouette worn over underwear"
+      ],
+      "boostLabel": "Cargo mini +5",
+      "boosts": {
+        "fame": 3,
+        "comfort": 2
+      }
+    },
+    {
+      "id": "leggings-black-flare-yoga",
+      "title": "Black Flare Yoga Leggings",
+      "slot": "pants",
+      "collection": "Mall Closet Basics",
+      "tags": [
+        "leggings",
+        "black",
+        "flare",
+        "yoga",
+        "casual"
+      ],
+      "addPrompt": [
+        "black flare yoga leggings, high waist, smooth matte stretch fabric, everyday studio-to-mall styling"
+      ],
+      "boostLabel": "Yoga flare +5",
+      "boosts": {
+        "comfort": 5
+      }
+    }
+  ],
+  "sheetPath": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/_sheets/batch-09.png",
+  "outputPaths": [
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-denim-cutoff-light.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-pink-sweat.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/skirt-cream-cargo-mini.png",
+    "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/mall-bottoms/leggings-black-flare-yoga.png"
+  ]
+}

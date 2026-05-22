@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-05-10T17:24:10.378Z",
+  "index": 3,
+  "total": 181,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "top-black-satin-bow-blouse",
+    "title": "Black Satin Bow Blouse",
+    "slot": "outfit",
+    "collection": "Doll Studio Tops",
+    "tags": [
+      "shirt",
+      "blouse",
+      "black",
+      "satin",
+      "bow"
+    ],
+    "addPrompt": "black satin blouse with small neck bow, buttoned front, glossy date-night styling",
+    "boostLabel": "Class +5"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only women top, dress, jacket, or outfit garment. No person, no model, no mannequin, no body, no skin, no torso, no legs, no face. Black Satin Bow Blouse collectible for the outfit slot. Exact design cue: black satin blouse with small neck bow, buttoned front, glossy date-night styling. Collection mood: Doll Studio Tops. Tags: shirt, blouse, black, satin, bow. Use the Cotton Club / Intimate Velvet visual world: pink-and-white boutique dressing room or dark purple silk where fitting, soft polka dots, lace edging, silky drawer background, cute premium mobile-game collectible energy. Realistic fabric texture, centered full garment, generous padding, clear silhouette, crisp item detail, beautiful product lighting. Vertical 3:4 collectible item asset, no app UI, no text, no watermark.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/missing-clothing-2026-05-10/clothes/top-black-satin-bow-blouse.png"
+}

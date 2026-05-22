@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-05-11T01:04:31.745Z",
+  "index": 9,
+  "total": 63,
+  "model": "grok-imagine-image-quality",
+  "spec": {
+    "id": "bra-midnight-wing-longline",
+    "title": "Midnight Wing Longline Bra",
+    "slot": "bra",
+    "collection": "Boudoir Angel Era",
+    "tags": [
+      "boudoir",
+      "angel-era",
+      "bra",
+      "longline",
+      "midnight",
+      "star",
+      "dark",
+      "rare"
+    ],
+    "addPrompt": [
+      "midnight navy longline bra with tiny silver wing-and-star pattern, lightly sheer mesh upper edge, opaque satin lower cups, moonlit runway styling"
+    ],
+    "boostLabel": "Midnight wing +9",
+    "boosts": {
+      "fame": 6,
+      "reputation": 3
+    }
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Generate a premium mobile game unlock item card image in the same style as the existing Cotton Club clothing cards. Subject: item-only adult bra product for \"Midnight Wing Longline Bra\". Exact design: midnight navy longline bra with tiny silver wing-and-star pattern, lightly sheer mesh upper edge, opaque satin lower cups, moonlit runway styling. Tags to preserve visually: boudoir, angel-era, bra, longline, midnight, star, dark, rare. No person, no model, no mannequin, no body, no skin, no torso, no legs, no crotch, no butt, no cleavage. Tasteful boutique product styling, classy and expensive, no explicit framing. Visual world: deep intimate-velvet boutique world, dark plum silk, champagne highlights, runway-lingerie fantasy, early-2000s angel runway energy without copying any brand, luxurious boudoir product styling. The garment or item must fill the center clearly with full silhouette visible, realistic fabric texture, accurate cut, accurate pattern, accurate color, crisp details, generous padding. Use the existing Cotton Club item-card feeling: beautiful silk or drawer background, subtle lace, pearls, ribbons, premium collectible closet-card composition. Vertical 3:4 image, no text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+    "aspect_ratio": "3:4",
+    "n": 1,
+    "response_format": "b64_json"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/catalog-expansion-2026-05-10/boudoir/bra-midnight-wing-longline.png"
+}

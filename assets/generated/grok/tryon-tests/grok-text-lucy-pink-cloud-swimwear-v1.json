@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-05-08T03:48:31.228Z",
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "prompt": "Premium mobile game character art, tasteful swimwear editorial, fictional adult woman Lucy age 24, mature adult proportions, long brown hair, soft glam makeup, confident playful over-the-shoulder pose. Pink Cloud unlock look: baby pink satin-inspired two-piece swimwear, tiny white cloud icons, thin white trim, tiny cloud charm, no oversized bow. High-leg cheeky covered swim bottom, back/side silhouette visible, polished and non-explicit, full body visible. Classy pink satin closet and pool cabana setting, magazine-quality lighting, aspirational, flirty but tasteful, no nudity, no text, no logo, no frame.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/tryon-tests/grok-text-lucy-pink-cloud-swimwear-v1.png",
+  "responseId": null
+}

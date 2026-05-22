@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-05-08T03:34:22.234Z",
+  "model": "black-forest-labs/flux-dev",
+  "spec": {
+    "id": "scarlet-pin-dot-bikini",
+    "title": "Scarlet Pin Dot Bikini",
+    "set": "Scarlet Pin Dot",
+    "cut": "bikini",
+    "pattern": "scarlet satin with tiny ivory pin dots",
+    "detail": "ivory lace edge, no bow, small gold charm",
+    "backdrop": "scarlet velvet and ivory pearls"
+  },
+  "input": {
+    "prompt": "Premium mobile game unlock item card art, item-only product flat lay, no person, no mannequin, no body. Scarlet Pin Dot Bikini panty-slot collectible. Cut: bikini, clearly distinct silhouette, clean front product view. Fabric pattern: scarlet satin with tiny ivory pin dots. Details: ivory lace edge, no bow, small gold charm. Bows must be tiny, subtle, and refined; never oversized. Background: scarlet velvet and ivory pearls, silky premium closet reward styling. Classy sexy but tasteful, realistic fabric texture, vertical 3:4 collectible item asset, no text, no logo, no watermark.",
+    "aspect_ratio": "3:4",
+    "output_format": "webp",
+    "output_quality": 92,
+    "num_outputs": 1,
+    "num_inference_steps": 32,
+    "guidance": 4.8,
+    "go_fast": false,
+    "disable_safety_checker": false
+  },
+  "result": {
+    "status": "cached",
+    "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-scarlet-pin-dot-bikini-card.webp"
+  },
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/batch-20-patterns/items/item-scarlet-pin-dot-bikini-card.webp"
+}

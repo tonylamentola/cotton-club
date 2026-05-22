@@ -1,0 +1,30 @@
+{
+  "id": "pilot-bra-cloud-cotton",
+  "name": "Cloud Cotton T-Shirt Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-cloud-cotton",
+    "palette-white",
+    "fabric-cotton",
+    "fabric-jersey",
+    "vibe-basic",
+    "vibe-everyday",
+    "occasion-everyday",
+    "cut-t-shirt-bra"
+  ],
+  "addPrompt": [
+    "smooth white lightly lined t-shirt bra, soft cotton jersey cups, clean everyday straps"
+  ],
+  "boostLabel": "Cloud Cotton +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only adult bra product for \"Cloud Cotton T-Shirt Bra\". Exact design: smooth white lightly lined t-shirt bra, soft cotton jersey cups, clean everyday straps. Match metadata to express visually: bra, set-cloud-cotton, palette-white, fabric-cotton, fabric-jersey, vibe-basic, vibe-everyday, occasion-everyday, cut-t-shirt-bra. No person, no model, no mannequin, no body, no skin, no torso, no legs. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "aspg5fmagdrmw0cy4jvr3e7xbr",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-cloud-cotton.png"
+}

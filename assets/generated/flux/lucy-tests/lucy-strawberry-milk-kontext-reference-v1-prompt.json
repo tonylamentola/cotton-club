@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-05-08T02:47:50.282Z",
+  "model": "black-forest-labs/flux-kontext-dev",
+  "source": "/Users/anthonylamentola/glowup-game/assets/generated/flux/cute-patterns/strawberry-milk-brief.webp",
+  "predictionId": "46pwc7xvk9rmw0cy0nxt80h4jg",
+  "input": {
+    "prompt": "Use the input image only as the unlocked garment reference. Create a new premium mobile game avatar card of fictional adult Lucy age 24 wearing a matching modest swim set inspired by that exact reference. Preserve the reference item identity: pastel strawberry-milk color, repeated tiny red strawberry icons, cream dots, soft lace edging, small bow detail, cute brief-style bottom silhouette. Lucy should wear a covered cropped swim top and a high-waisted full-coverage brief swim bottom; keep the bottom shaped like the reference brief, not shorts, not low-rise bikini, not side-tie strings. Make the strawberry pattern clearly visible on the worn outfit. Keep the styling classy, fashion editorial, full body head-to-toe standing pose, long brown hair, soft makeup, confident smile, pool cabana dressing room, no text, no logo.",
+    "input_image": "[data-uri omitted]",
+    "aspect_ratio": "3:4",
+    "num_inference_steps": 35,
+    "guidance": 6.5,
+    "output_format": "webp",
+    "output_quality": 92,
+    "disable_safety_checker": false
+  },
+  "prompt": "Use the input image only as the unlocked garment reference. Create a new premium mobile game avatar card of fictional adult Lucy age 24 wearing a matching modest swim set inspired by that exact reference. Preserve the reference item identity: pastel strawberry-milk color, repeated tiny red strawberry icons, cream dots, soft lace edging, small bow detail, cute brief-style bottom silhouette. Lucy should wear a covered cropped swim top and a high-waisted full-coverage brief swim bottom; keep the bottom shaped like the reference brief, not shorts, not low-rise bikini, not side-tie strings. Make the strawberry pattern clearly visible on the worn outfit. Keep the styling classy, fashion editorial, full body head-to-toe standing pose, long brown hair, soft makeup, confident smile, pool cabana dressing room, no text, no logo.",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/lucy-tests/lucy-strawberry-milk-kontext-reference-v1.webp"
+}

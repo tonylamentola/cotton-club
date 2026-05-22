@@ -1,0 +1,31 @@
+{
+  "id": "pilot-panty-cloud-cotton",
+  "name": "Cloud Cotton Bikini",
+  "slot": "panty",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "panty",
+    "panties",
+    "pilot-100",
+    "set-cloud-cotton",
+    "palette-white",
+    "fabric-cotton",
+    "fabric-jersey",
+    "vibe-basic",
+    "vibe-everyday",
+    "occasion-everyday",
+    "cut-bikini"
+  ],
+  "addPrompt": [
+    "white cotton jersey bikini panty, smooth waistband, moderate back coverage"
+  ],
+  "boostLabel": "Cloud Cotton +5",
+  "boosts": {
+    "comfort": 3,
+    "love": 1
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only adult panty product for \"Cloud Cotton Bikini\". Exact design: white cotton jersey bikini panty, smooth waistband, moderate back coverage. Match metadata to express visually: panty, panties, set-cloud-cotton, palette-white, fabric-cotton, fabric-jersey, vibe-basic, vibe-everyday, occasion-everyday, cut-bikini. No person, no model, no mannequin, no body, no skin, no torso, no legs. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "v5c1gsdxbnrmr0cy4jvtaz97kw",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/panties/pilot-panty-cloud-cotton.png"
+}

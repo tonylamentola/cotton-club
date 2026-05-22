@@ -1,0 +1,28 @@
+{
+  "id": "pilot-swim-floral-balconette",
+  "name": "Floral Balconette Bikini",
+  "slot": "swim",
+  "collection": "Retail Pilot Swim",
+  "tags": [
+    "pilot-100",
+    "swim",
+    "bikini",
+    "floral",
+    "palette-pink",
+    "fabric-swim",
+    "vibe-romantic",
+    "occasion-beach"
+  ],
+  "addPrompt": [
+    "pink floral balconette bikini set, tiny flower print, matching cheeky bottom, sunny cabana styling"
+  ],
+  "boostLabel": "Floral swim +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only swimwear product for \"Floral Balconette Bikini\". Exact design: pink floral balconette bikini set, tiny flower print, matching cheeky bottom, sunny cabana styling. Match metadata to express visually: swim, bikini, floral, palette-pink, fabric-swim, vibe-romantic, occasion-beach. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "71hsde35dsrmy0cy4kcrwdvv5g",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/swim/pilot-swim-floral-balconette.png"
+}

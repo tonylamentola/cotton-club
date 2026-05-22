@@ -1,0 +1,385 @@
+{
+  "generatedAt": "2026-05-11T00:41:28.198Z",
+  "count": 63,
+  "outRoot": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10",
+  "assets": [
+    {
+      "id": "bra-cloudwalk-light-demi",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-cloudwalk-light-demi.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-cloudwalk-light-demi.png"
+    },
+    {
+      "id": "panty-cloudwalk-light-cheeky",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-cloudwalk-light-cheeky.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-cloudwalk-light-cheeky.png"
+    },
+    {
+      "id": "bra-champagne-halo-balconette",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-champagne-halo-balconette.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-champagne-halo-balconette.png"
+    },
+    {
+      "id": "panty-champagne-halo-tanga",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-champagne-halo-tanga.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-champagne-halo-tanga.png"
+    },
+    {
+      "id": "bra-peacock-plume-bustier",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-peacock-plume-bustier.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-peacock-plume-bustier.png"
+    },
+    {
+      "id": "panty-peacock-plume-thong",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-peacock-plume-thong.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-peacock-plume-thong.png"
+    },
+    {
+      "id": "bra-candy-stripe-demi",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-candy-stripe-demi.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-candy-stripe-demi.png"
+    },
+    {
+      "id": "panty-candy-stripe-v-string",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-candy-stripe-v-string.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-candy-stripe-v-string.png"
+    },
+    {
+      "id": "bra-midnight-wing-longline",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-midnight-wing-longline.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-midnight-wing-longline.png"
+    },
+    {
+      "id": "panty-midnight-wing-bikini",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-midnight-wing-bikini.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-midnight-wing-bikini.png"
+    },
+    {
+      "id": "bra-orchid-lace-triangle",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-orchid-lace-triangle.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-orchid-lace-triangle.png"
+    },
+    {
+      "id": "panty-orchid-lace-string",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-orchid-lace-string.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-orchid-lace-string.png"
+    },
+    {
+      "id": "bra-snowlight-sequin-demi",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-snowlight-sequin-demi.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/bra-snowlight-sequin-demi.png"
+    },
+    {
+      "id": "panty-snowlight-sequin-boyshort",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-snowlight-sequin-boyshort.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/panty-snowlight-sequin-boyshort.png"
+    },
+    {
+      "id": "lingerie-kit-velvet-curtain-angel",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-velvet-curtain-angel.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-velvet-curtain-angel.png"
+    },
+    {
+      "id": "lingerie-kit-champagne-runway",
+      "group": "boudoir",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-champagne-runway.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/boudoir/lingerie-kit-champagne-runway.png"
+    },
+    {
+      "id": "tee-ivory-baby-rib",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-ivory-baby-rib.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-ivory-baby-rib.png"
+    },
+    {
+      "id": "tee-pastel-butterfly-graphic",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-pastel-butterfly-graphic.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-pastel-butterfly-graphic.png"
+    },
+    {
+      "id": "tee-blue-varsity-ringer",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-blue-varsity-ringer.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-blue-varsity-ringer.png"
+    },
+    {
+      "id": "tee-black-cropped-logo",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-black-cropped-logo.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/tee-black-cropped-logo.png"
+    },
+    {
+      "id": "top-white-eyelet-cami",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-white-eyelet-cami.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-white-eyelet-cami.png"
+    },
+    {
+      "id": "top-coral-smocked-tube",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-coral-smocked-tube.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-coral-smocked-tube.png"
+    },
+    {
+      "id": "top-green-floral-babydoll",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-green-floral-babydoll.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-green-floral-babydoll.png"
+    },
+    {
+      "id": "top-gray-thermal-long-sleeve",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-gray-thermal-long-sleeve.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/top-gray-thermal-long-sleeve.png"
+    },
+    {
+      "id": "hoodie-navy-zip-fleece",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-navy-zip-fleece.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-navy-zip-fleece.png"
+    },
+    {
+      "id": "hoodie-pink-cropped-pullover",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-pink-cropped-pullover.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/hoodie-pink-cropped-pullover.png"
+    },
+    {
+      "id": "sweater-lilac-open-cardigan",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-lilac-open-cardigan.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-lilac-open-cardigan.png"
+    },
+    {
+      "id": "sweater-cream-quarter-zip",
+      "group": "mall-clothes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-cream-quarter-zip.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-clothes/sweater-cream-quarter-zip.png"
+    },
+    {
+      "id": "jeans-light-wash-bootcut",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-light-wash-bootcut.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-light-wash-bootcut.png"
+    },
+    {
+      "id": "jeans-dark-skinny",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-dark-skinny.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/jeans-dark-skinny.png"
+    },
+    {
+      "id": "pants-khaki-wide-leg-chino",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-khaki-wide-leg-chino.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-khaki-wide-leg-chino.png"
+    },
+    {
+      "id": "pants-olive-cargo-pocket",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-olive-cargo-pocket.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/pants-olive-cargo-pocket.png"
+    },
+    {
+      "id": "shorts-denim-cutoff-light",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-denim-cutoff-light.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-denim-cutoff-light.png"
+    },
+    {
+      "id": "shorts-pink-sweat",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-pink-sweat.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/shorts-pink-sweat.png"
+    },
+    {
+      "id": "skirt-cream-cargo-mini",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/skirt-cream-cargo-mini.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/skirt-cream-cargo-mini.png"
+    },
+    {
+      "id": "leggings-black-flare-yoga",
+      "group": "mall-bottoms",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/leggings-black-flare-yoga.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-bottoms/leggings-black-flare-yoga.png"
+    },
+    {
+      "id": "shoes-white-slip-on-canvas",
+      "group": "mall-shoes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-white-slip-on-canvas.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-white-slip-on-canvas.png"
+    },
+    {
+      "id": "shoes-brown-ankle-boots",
+      "group": "mall-shoes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-brown-ankle-boots.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-brown-ankle-boots.png"
+    },
+    {
+      "id": "shoes-silver-party-heels",
+      "group": "mall-shoes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-silver-party-heels.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-silver-party-heels.png"
+    },
+    {
+      "id": "shoes-pink-platform-flipflops",
+      "group": "mall-shoes",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-pink-platform-flipflops.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/mall-shoes/shoes-pink-platform-flipflops.png"
+    },
+    {
+      "id": "socks-white-lace-crew",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-white-lace-crew.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-white-lace-crew.png"
+    },
+    {
+      "id": "socks-gray-varsity-stripe",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-gray-varsity-stripe.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-gray-varsity-stripe.png"
+    },
+    {
+      "id": "socks-pastel-check-anklet",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-pastel-check-anklet.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-pastel-check-anklet.png"
+    },
+    {
+      "id": "socks-black-star-mesh",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-black-star-mesh.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-black-star-mesh.png"
+    },
+    {
+      "id": "socks-pumpkin-crew",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-pumpkin-crew.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-pumpkin-crew.png"
+    },
+    {
+      "id": "socks-candy-corn-knee",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-candy-corn-knee.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-candy-corn-knee.png"
+    },
+    {
+      "id": "socks-lavender-ribbed-thigh",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-lavender-ribbed-thigh.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-lavender-ribbed-thigh.png"
+    },
+    {
+      "id": "socks-blue-cloud-crew",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-blue-cloud-crew.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/socks-blue-cloud-crew.png"
+    },
+    {
+      "id": "tights-spiderweb-sheer",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/tights-spiderweb-sheer.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/tights-spiderweb-sheer.png"
+    },
+    {
+      "id": "tights-pink-heart-fishnet",
+      "group": "socks",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/tights-pink-heart-fishnet.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/socks/tights-pink-heart-fishnet.png"
+    },
+    {
+      "id": "costume-glitter-witch-dress",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-glitter-witch-dress.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-glitter-witch-dress.png"
+    },
+    {
+      "id": "costume-pumpkin-spice-romper",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-pumpkin-spice-romper.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-pumpkin-spice-romper.png"
+    },
+    {
+      "id": "costume-vampire-velvet-cape",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-vampire-velvet-cape.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-vampire-velvet-cape.png"
+    },
+    {
+      "id": "costume-black-cat-velvet-set",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-black-cat-velvet-set.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-black-cat-velvet-set.png"
+    },
+    {
+      "id": "costume-space-cadet-silver",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-space-cadet-silver.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-space-cadet-silver.png"
+    },
+    {
+      "id": "costume-pirate-corset-dress",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-pirate-corset-dress.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-pirate-corset-dress.png"
+    },
+    {
+      "id": "costume-fairy-moonlit-tutu",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-fairy-moonlit-tutu.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-fairy-moonlit-tutu.png"
+    },
+    {
+      "id": "costume-retro-devil-red",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-retro-devil-red.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-retro-devil-red.png"
+    },
+    {
+      "id": "costume-skeleton-bodysuit",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-skeleton-bodysuit.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-skeleton-bodysuit.png"
+    },
+    {
+      "id": "costume-cowgirl-glitter",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-cowgirl-glitter.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/costume-cowgirl-glitter.png"
+    },
+    {
+      "id": "accessory-witch-hat-velvet",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/accessory-witch-hat-velvet.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/accessory-witch-hat-velvet.png"
+    },
+    {
+      "id": "accessory-bat-wing-choker",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/accessory-bat-wing-choker.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/accessory-bat-wing-choker.png"
+    },
+    {
+      "id": "shoes-black-witch-boots",
+      "group": "halloween",
+      "pngPath": "/Users/anthonylamentola/glowup-game/assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/shoes-black-witch-boots.png",
+      "relPath": "assets/generated/local/item-cards/catalog-expansion-2026-05-10/halloween/shoes-black-witch-boots.png"
+    }
+  ]
+}

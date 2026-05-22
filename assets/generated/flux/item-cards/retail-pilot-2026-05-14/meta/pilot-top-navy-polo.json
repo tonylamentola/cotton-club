@@ -1,0 +1,27 @@
+{
+  "id": "pilot-top-navy-polo",
+  "name": "Navy Fitted Polo",
+  "slot": "outfit",
+  "collection": "Retail Pilot Tops",
+  "tags": [
+    "pilot-100",
+    "shirt",
+    "polo",
+    "palette-navy",
+    "fabric-cotton",
+    "vibe-preppy",
+    "occasion-everyday"
+  ],
+  "addPrompt": [
+    "navy fitted cotton polo shirt, tiny collar, short sleeves, neat preppy mall styling"
+  ],
+  "boostLabel": "Polo +4",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Navy Fitted Polo\". Exact design: navy fitted cotton polo shirt, tiny collar, short sleeves, neat preppy mall styling. Match metadata to express visually: shirt, polo, palette-navy, fabric-cotton, vibe-preppy, occasion-everyday. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "6p6kpgmq2drmr0cy4k8s6wmng0",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/tops/pilot-top-navy-polo.png"
+}

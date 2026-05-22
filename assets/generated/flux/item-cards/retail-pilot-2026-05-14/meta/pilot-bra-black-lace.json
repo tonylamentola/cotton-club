@@ -1,0 +1,29 @@
+{
+  "id": "pilot-bra-black-lace",
+  "name": "Black Lace Plunge Bra",
+  "slot": "bra",
+  "collection": "Retail Pilot Match Sets",
+  "tags": [
+    "bra",
+    "pilot-100",
+    "set-black-lace",
+    "palette-black",
+    "fabric-lace",
+    "vibe-romantic",
+    "vibe-noir",
+    "occasion-date",
+    "cut-plunge-bra"
+  ],
+  "addPrompt": [
+    "black lace plunge bra, delicate sheer lace overlay, scalloped neckline"
+  ],
+  "boostLabel": "Black Lace +5",
+  "boosts": {
+    "comfort": 3,
+    "reputation": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only retail bra product for \"Black Lace Plunge Bra\". Exact design: black lace plunge bra, delicate sheer lace overlay, scalloped neckline. Match metadata to express visually: bra, set-black-lace, palette-black, fabric-lace, vibe-romantic, vibe-noir, occasion-date, cut-plunge-bra. No person, no model, no mannequin. Product-only flat lay. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "ytp1ag4sdnrmr0cy4k5vqphtsw",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bras/pilot-bra-black-lace.png"
+}

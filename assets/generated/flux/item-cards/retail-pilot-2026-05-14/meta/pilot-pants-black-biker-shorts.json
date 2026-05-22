@@ -1,0 +1,27 @@
+{
+  "id": "pilot-pants-black-biker-shorts",
+  "name": "Black Biker Shorts",
+  "slot": "pants",
+  "collection": "Retail Pilot Bottoms",
+  "tags": [
+    "pilot-100",
+    "shorts",
+    "biker shorts",
+    "palette-black",
+    "fabric-performance",
+    "vibe-athletic",
+    "occasion-gym"
+  ],
+  "addPrompt": [
+    "black high-waist biker shorts, matte performance stretch, clean mid-thigh length"
+  ],
+  "boostLabel": "Biker +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only women fashion product for \"Black Biker Shorts\". Exact design: black high-waist biker shorts, matte performance stretch, clean mid-thigh length. Match metadata to express visually: shorts, biker shorts, palette-black, fabric-performance, vibe-athletic, occasion-gym. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "y1f8290nv9rmt0cy4kassj9vwc",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/bottoms/pilot-pants-black-biker-shorts.png"
+}

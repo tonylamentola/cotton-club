@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-05-08T07:06:01.787Z",
+  "index": 8,
+  "model": "grok-imagine-image-quality",
+  "endpoint": "/v1/images/generations",
+  "spec": {
+    "id": "rosewater-lace-thong",
+    "title": "Rosewater Lace Thong",
+    "cut": "thong",
+    "pattern": "rosewater pink lace over satin",
+    "detail": "thin satin waistband, tiny blush bow, semi-sheer lace texture",
+    "backdrop": "rosewater silk bath tray with petals and pearl drops"
+  },
+  "safeRetry": false,
+  "request": {
+    "model": "grok-imagine-image-quality",
+    "prompt": "Premium Cotton Club mobile game unlock item-card art. Item-only lingerie fashion product flat lay. No person, no model, no mannequin, no body, no skin, no legs, no torso. Rosewater Lace Thong panty-slot collectible. Silhouette: thong underwear collectible, clear garment cut, clean product flat-lay view. Fabric pattern and material: rosewater pink lace over satin. Details: thin satin waistband, tiny blush bow, semi-sheer lace texture. Bows must be tiny and refined when present, never oversized. Background world: rosewater silk bath tray with petals and pearl drops. Make the background classy, silky, thematic, premium, and built around the garment. Realistic fabric texture, strong material fidelity, centered full garment, generous padding, boutique lighting. Vertical 3:4 collectible item asset, no text, no logo, no watermark, no UI frame.",
+    "aspect_ratio": "3:4"
+  },
+  "responseId": null,
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/grok/item-cards/panty-drop-50/xai-drop50-rosewater-lace-thong-card.png"
+}

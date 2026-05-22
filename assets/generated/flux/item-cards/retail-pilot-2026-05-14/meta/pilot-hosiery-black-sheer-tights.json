@@ -1,0 +1,26 @@
+{
+  "id": "pilot-hosiery-black-sheer-tights",
+  "name": "Black Sheer Tights",
+  "slot": "hosiery",
+  "collection": "Retail Pilot Hosiery",
+  "tags": [
+    "pilot-100",
+    "tights",
+    "palette-black",
+    "fabric-sheer",
+    "vibe-office",
+    "occasion-date"
+  ],
+  "addPrompt": [
+    "black sheer 20-denier tights, smooth waistband, polished legwear styling"
+  ],
+  "boostLabel": "Sheer tights +5",
+  "boosts": {
+    "reputation": 2,
+    "comfort": 2
+  },
+  "model": "black-forest-labs/flux-schnell",
+  "prompt": "Premium mobile game unlock item card in the Cotton Club closet-card visual system. Subject: item-only hosiery product for \"Black Sheer Tights\". Exact design: black sheer 20-denier tights, smooth waistband, polished legwear styling. Match metadata to express visually: tights, palette-black, fabric-sheer, vibe-office, occasion-date. No person, no model, no face. Use hanger, flat lay, boutique product display, or product-only styling. Glossy pale pink satin background, white lace trim border, tiny ribbon bow accent, pearl dots, soft studio shadows, premium collectible closet-card composition. Centered product, full silhouette visible, accurate cut, accurate material, crisp detail, generous padding, consistent title-card crop. Vertical 3:4. No text, no logo, no watermark, no UI chrome, no numbers, no labels.",
+  "predictionId": "9js1nz6m59rmy0cy4kbbvb2p00",
+  "output": "/Users/anthonylamentola/glowup-game/assets/generated/flux/item-cards/retail-pilot-2026-05-14/hosiery/pilot-hosiery-black-sheer-tights.png"
+}
