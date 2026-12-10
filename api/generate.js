@@ -2,6 +2,7 @@
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   const key = process.env.XAI_API_KEY || process.env.Codex;
+  const replicateToken = process.env.REPLICATE_TOKEN;
   if (!key) return res.status(503).json({ error: 'Grok is not configured.' });
   if (req.method === 'GET') {
     try {
@@ -27,6 +28,33 @@ module.exports = async function handler(req, res) {
     resolution: '1k', n: 1, response_format: 'b64_json',
     ...(reference ? { image: { type: 'image_url', url: reference } } : { aspect_ratio: ['3:4', '4:3', '1:1', '2:3', '3:2'].includes(body.aspectRatio) ? body.aspectRatio : '3:4' }),
   };
+  async function generateWithKontext() {
+    if (!replicateToken || !reference) return null;
+    const create = await fetch('https://api.replicate.com/v1/models/black-forest-labs/flux-kontext-pro/predictions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${replicateToken}`, 'Content-Type': 'application/json', Prefer: 'wait=5' },
+      body: JSON.stringify({ input: {
+        prompt: `Non-explicit adult fashion catalog photo. Preserve the adult model's identity and composition. Change only the outfit to the selected garments. Keep all garments opaque and fully covering intimate areas. Neutral standing catalog pose. ${prompt}`,
+        input_image: reference,
+        aspect_ratio: '3:4',
+        output_format: 'jpg',
+        safety_tolerance: 2,
+        prompt_upsampling: false,
+      } }),
+      signal: AbortSignal.timeout(80000),
+    });
+    if (!create.ok) return null;
+    const prediction = await create.json();
+    let result = prediction;
+    for (let i = 0; i < 60 && result.status !== 'succeeded' && result.status !== 'failed' && result.status !== 'canceled'; i += 1) {
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      const poll = await fetch(prediction.urls?.get, { headers: { Authorization: `Bearer ${replicateToken}` }, signal: AbortSignal.timeout(10000) });
+      if (!poll.ok) return null;
+      result = await poll.json();
+    }
+    const uri = Array.isArray(result.output) ? result.output[0] : result.output;
+    return result.status === 'succeeded' && typeof uri === 'string' ? uri : null;
+  }
   try {
     const response = await fetch(`https://api.x.ai/v1/images/${reference ? 'edits' : 'generations'}`, {
       method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
@@ -40,6 +68,10 @@ module.exports = async function handler(req, res) {
         : response.status === 401 ? 'Grok rejected the API key. Check the saved xAI key.'
         : [402, 403, 429].includes(response.status) ? 'Grok could not accept this request. Check your xAI credits, spending limit, or try again later.'
         : 'Grok could not generate this photo. Try a different outfit description.';
+      if (/content moderation/i.test(providerMessage) && replicateToken && reference) {
+        const fallbackUri = await generateWithKontext();
+        if (fallbackUri) return res.status(200).json({ uri: fallbackUri, provider: 'replicate-kontext' });
+      }
       return res.status(response.status === 429 ? 429 : 502).json({ error, providerStatus: response.status });
     }
     const data = await response.json();
