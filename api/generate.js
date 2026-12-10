@@ -33,10 +33,13 @@ module.exports = async function handler(req, res) {
       body: JSON.stringify(request), signal: AbortSignal.timeout(80000),
     });
     if (!response.ok) {
+      const details = await response.json().catch(() => ({}));
+      const providerMessage = String(details.error?.message || details.error || details.message || '').replaceAll(key, '[redacted]').slice(0,350);
+      console.warn('Grok rejected request', JSON.stringify({ status: response.status, message: providerMessage, promptLength: request.prompt.length, reference: !!reference }));
       const error = response.status === 401 ? 'Grok rejected the API key. Check the saved xAI key.'
         : [402, 403, 429].includes(response.status) ? 'Grok could not accept this request. Check your xAI credits, spending limit, or try again later.'
         : 'Grok could not generate this photo. Try a different outfit description.';
-      return res.status(response.status === 429 ? 429 : 502).json({ error });
+      return res.status(response.status === 429 ? 429 : 502).json({ error, providerStatus: response.status });
     }
     const data = await response.json();
     const item = data.data?.[0];
