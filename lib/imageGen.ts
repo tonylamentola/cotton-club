@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Platform } from 'react-native';
+import { buildCatalogPrompt } from './catalogPrompt';
 import { GLOW_ITEMS, STARTER_PROFILE, type GlowItem } from '../data/gameContent';
 
 type EquipSlot = GlowItem['slot'] | 'layer';
@@ -776,142 +777,27 @@ export function buildPrompts(equipped: Equipped, promptPatch?: string, layer: La
   const dollClause = dollIdentityClause(doll);
   const companionClause = dollIdentityClause(companion);
 
-  // ── COMBO / TWO-PANEL DIPTYCH branch ────────────────────────────────────
-  // Keep this deliberately simple: left panel = clothes, right panel =
-  // no outerwear/base layers. If a companion is explicitly selected, both
-  // panels include both muses being playful together.
-  if (layer === 'combo') {
-    const isDressingRoomShoot = isDressingRoomPrompt(promptPatch);
+  // Catalog modes use garment names and identity, without legacy undressing
+  // narratives, intimate pose hints, or conflicting scene patches.
+  if (layer === 'combo' || layer === 'underwear') {
     const { inner, outer, neutral } = partitionEquipped(equipped);
-    const allPromptItems = orderedPromptItems(Object.values(equipped).filter((i): i is GlowItem => !!i));
-    const fullAttireItems = visiblePromptItems(allPromptItems);
-    const hasFullAttire = fullAttireItems.some(isFullAttireItem);
-    const innerItems = hasFullAttire
-      ? fullAttireItems
-      : orderedPromptItems(Object.values({ ...inner, ...neutral }).filter((i): i is GlowItem => !!i));
-    const outerItems = hasFullAttire
-      ? fullAttireItems
-      : visiblePromptItems(orderedPromptItems(Object.values({ ...outer, ...neutral }).filter((i): i is GlowItem => !!i)));
-    const innerWearing = builtWearingClause(innerItems);
-    const outerWearing = builtWearingClause(outerItems);
-    const outerWardrobeLock = selectedWardrobeLock(
-      outerItems,
-      hasFullAttire ? 'BOTH PANELS SELECTED FULL-ATTIRE LOOK' : 'LEFT DRESSED PANEL SELECTED LOOK',
-    );
-    const innerWardrobeLock = hasFullAttire
-      ? null
-      : selectedWardrobeLock(innerItems, 'RIGHT UNDRESSED PANEL SELECTED BASE-LAYER LOOK');
-    const comboWardrobeReminder = [
-      selectedWardrobeReminder(outerItems, hasFullAttire ? 'both panels' : 'left panel'),
-      hasFullAttire ? null : selectedWardrobeReminder(innerItems, 'right panel'),
-    ].filter(Boolean).join(' ');
-    const mirrorCoverage = !hasFullAttire && isDressingRoomShoot ? pantyBackCoverageClause(inner.panty) : null;
-    const outerMirrorRequirement = hasFullAttire
-      ? isDressingRoomShoot
-        ? 'DRESSED quadrant mirror requirement: the mirror reflection shows the same selected full costume from behind or side; the reflection must match the outfit being worn and never reveal hidden underwear'
-        : 'DRESSED quadrant location rule: no mirror in this non-dressing-room scene; show the selected full costume directly in the location'
-      : isDressingRoomShoot
-        ? 'DRESSED quadrant mirror requirement: the full-length mirror behind her shows the same fully dressed outfit from behind or side; the reflection must show the top, pants/skirt/dress, shoes, jacket, and visible universal jewelry exactly as worn, while bra, panties, hosiery under clothing, body chains, belly rings, and intimate layers stay hidden'
-        : 'DRESSED quadrant location rule: no mirror in this non-dressing-room scene; show the fully dressed outfit directly in the selected location and keep hidden underwear hidden';
-    const innerPoseDirection = sellOutfitPoseClause(innerItems, 'underwear');
-    const outerPoseDirection = sellOutfitPoseClause(outerItems, 'outerwear');
-    const baseLayerLock = exactBaseLayerLock({ ...inner, ...neutral });
-    const baseLayerOverride = baseLayerOverrideClause(promptPatch);
-    const outerTopLayerRule = outerItems.some(isTopLayerDressItem)
-      ? 'DRESSED quadrant top-layer dress rule: the selected sundress or dress is the final visible outer layer and covers bra, panties, hosiery, garters, body chains, belly chains, and other body accessories unless the dress prompt explicitly says peek'
-      : null;
-    const baseLines = STARTER_PROFILE.basePrompt.join(', ');
-    const hasCompanion = !!companionClause && !hasFullAttire;
-    const primaryIdentityLock = selectedMuseIdentityLock(doll, 'PRIMARY MUSE');
-    const companionIdentityLock = hasCompanion ? selectedMuseIdentityLock(companion, 'COMPANION MUSE') : null;
-    const identityReminder = [
-      selectedMuseIdentityReminder(doll, 'primary muse'),
-      hasCompanion ? selectedMuseIdentityReminder(companion, 'companion muse') : null,
-    ].filter(Boolean).join(' ');
-    const primaryIdentity = dollClause || 'the selected primary adult muse, age 24 or older';
-    const friendIdentity = `the selected companion muse ${companion?.name ? companion.name + ', ' : ''}${companionClause}`;
-    const friendStyling = `Companion muse ${companion?.name ? companion.name : ''} wears coordinated clothing inspired by ${outerWearing}: related mood, palette, and material, but NOT the same outfit, NOT the same bra, NOT the same panty, different cut, different silhouette, different pattern`;
-    const subjectLine = hasFullAttire
-      ? dollClause
-        ? `both panels show the SAME adult muse: ${dollClause}. Same face, same hair, same body, same lighting, same selected location, same camera distance, same height and proportions`
-        : 'both panels show the SAME 24-year-old adult muse with the same face, same hair, same body, same lighting, same selected location, same camera distance, same height and proportions'
-      : hasCompanion
-        ? `both panels show TWO DISTINCT adult muses: the primary muse ${primaryIdentity} plus ${friendIdentity}. Keep their faces, hair, body shape, and styling distinct; do not turn them into twins; no extra people`
-        : `both panels show the SAME primary adult muse only: ${primaryIdentity}. Same face, same hair, same body, same lighting, same selected location, same camera distance, same height and proportions in both panels. No friend, no second person, no extra people`;
-
-    const positive = [
-      hasFullAttire
-        ? 'single landscape image arranged as a clean two-panel side-by-side fashion diptych, two equal vertical portrait panels, subtle thin divider only, no thick collage border. STRICT PANEL ORDER: LEFT PANEL clothes, RIGHT PANEL second outfit pose'
-        : hasCompanion
-          ? 'single landscape image arranged as a clean two-panel side-by-side fashion diptych, two equal vertical portrait panels, subtle thin divider only, no thick collage border. STRICT PANEL ORDER: LEFT PANEL both muses fully clothed, RIGHT PANEL both muses in tasteful selected/coordinated base layers with no outerwear'
-          : 'single landscape image arranged as a clean two-panel side-by-side fashion diptych, two equal vertical portrait panels, subtle thin divider only, no thick collage border. STRICT PANEL ORDER: LEFT PANEL fully clothed, RIGHT PANEL selected bra/panty/base layers with no outerwear',
-      primaryIdentityLock,
-      companionIdentityLock,
-      outerWardrobeLock,
-      innerWardrobeLock,
-      subjectLine,
-      baseLayerLock,
-      baseLayerOverride,
-      isDressingRoomShoot
-        ? 'scene policy: this is a dressing-room mirror shoot; mirrors are allowed and important, with the front-facing muse visible in the room and her back view visible in the mirror'
-        : 'scene policy: this is not a dressing-room shoot; do not include any mirror, vanity mirror, reflection wall, or mirror selfie setup',
-      hasFullAttire
-        ? 'full-attire exception: the selected full costume appears in both panels and is the only visible wardrobe; do not create an underwear reveal for this outfit'
-        : hasCompanion
-          ? 'the diptych MUST follow the story exactly: left panel both muses are fully clothed; right panel both muses are in tasteful base layers/no outerwear. They are playing around and joking together like friends behind the scenes, smiling, laughing, and teasing the camera. No kiss required, no explicit pose. Preserve exact selected clothing details on the primary muse in both panels'
-          : 'the diptych MUST follow the story exactly: left panel fully clothed; right panel undressed down to the selected bra/panty/base layers with no outerwear. Preserve exact selected clothing details in both panels and do not add any other person',
-      hasFullAttire
-        ? `LEFT PANEL CLOTHES: the primary muse is wearing the selected full costume — ${outerWearing}. The costume visually replaces every other wardrobe layer`
-        : hasCompanion
-          ? `LEFT PANEL CLOTHES: primary muse wears the complete outer outfit — ${outerWearing}. ${friendStyling}. Both adult muses are fully clothed, playful, joking around together, Instagram behind-the-scenes energy. Primary muse's base layers are hidden underneath the outer clothing. No underwear over clothing`
-          : `LEFT PANEL CLOTHES: the primary muse wears the complete outer outfit — ${outerWearing}. Instagram model pose, relaxed fashion confidence, full head and face visible with clean headroom. CRITICAL: base layers are hidden underneath the outer clothing. The dress/top/outfit fully covers chest, ribs, and torso — no visible bra/base top unless it is intentionally selected as the outer top, no underwire showing, no bra-shaped cleavage. Pants/skirt/dress fully covers hips — no panty or brief waistband visible. Intimate body jewelry (body chains, belly rings) is NOT visible here. Only universal jewelry (earrings, necklace, watch, ring, bracelet) may show`,
-      `LEFT PANEL ${outerPoseDirection}`,
-      outerMirrorRequirement,
-      hasFullAttire
-        ? `RIGHT PANEL SECOND COSTUME POSE: the primary muse is still wearing the selected full costume — ${outerWearing}; show a playful second pose with the same costume from a slightly different angle`
-        : hasCompanion
-          ? `RIGHT PANEL NO CLOTHES / BASE LAYERS: primary muse is in the exact selected bra/panty/base layers — ${innerWearing}. Companion muse is in tasteful coordinated base layers, related mood and palette but not identical clothing. Both muses are playing around and joking together like friends in a fun behind-the-scenes Instagram shoot, smiling, laughing, leaning on each other, teasing the camera. No outerwear on either muse, no shirt, no dress, no pants, no jacket unless universal shoes/jewelry are selected. Non-explicit, no nudity, no kiss required`
-          : `RIGHT PANEL NO CLOTHES / BASE LAYERS: same primary muse only, undressed down to the exact selected bra/panty/base layers — ${innerWearing}. No outerwear in this panel: no shirt, no dress, no pants, no jacket unless shoes or universal jewelry are selected as styling. If the base bottom is thong or narrow-back, use a tasteful three-quarter rear or mirror angle so the backside fit can be judged while the face remains visible. Fashion-editorial, non-explicit, no nudity`,
-      hasFullAttire ? null : `RIGHT PANEL ${innerPoseDirection}`,
-      !hasFullAttire && mirrorCoverage ? `RIGHT PANEL mirror requirement: ${mirrorCoverage}. The mirror reflection is important because it confirms whether the panty is full-back, cheeky, tanga, thong, or string cut` : null,
-      outerTopLayerRule,
-      baseLines,
-      comboWardrobeReminder || null,
-      identityReminder || null,
-      'photorealistic Instagram fashion modeling, each panel is portrait-safe with full head and hair visible, clean headroom, face centered, body visible enough to judge outfit details, consistent lighting and background across both panels',
-      AVATAR_CROP_LOCK,
-      'NOT product photos, NOT a flat lay, NOT a messy collage, NOT headless, NOT cropped at the forehead — both panels show the real adult subject clearly',
-      promptPatch?.trim() ? `adjust: ${promptPatch.trim()}` : null,
-    ].filter(Boolean);
-
-    const negative = [
-      ...ANTI_PRODUCT_NEGATIVES,
-      ...(hasFullAttire
-        ? ['extra people', 'random second person']
-        : hasCompanion
-          ? ['random third person', 'extra people beyond two muses', 'identical twins', 'same face copied onto friend', 'same outfit copied onto friend', 'friend wearing the exact same bra', 'friend wearing the exact same panty', 'kissing', 'making out']
-          : ['second person', 'friend', 'companion', 'two muses', 'duo', 'kiss', 'making out', 'identical twins', 'different faces', 'different hair', 'different body type']),
-      'thick frame',
-      'magazine spread',
-      'forced kiss',
-      'non-consensual',
-      'aggressive grabbing',
-      // Layering hallucination guards
-      'bra worn over shirt',
-      'bra over dress',
-      'bra over top',
-      'bra outside clothing',
-      'lingerie worn outside outerwear',
-      'visible bra strap in dressed quadrant',
-      'panties visible over pants',
-      'panties visible over skirt',
-      'underwear on top of clothing',
-      'belly chain visible in dressed quadrant',
-      'body chain visible over dress',
-      ...STARTER_PROFILE.negativePrompt,
-    ];
-
-    return { positive: positive.join(', '), negative: negative.join(', ') };
+    const allItems = visiblePromptItems(orderedPromptItems(Object.values(equipped).filter((i): i is GlowItem => !!i)));
+    const fullAttire = allItems.some(isFullAttireItem);
+    const names = (items: Equipped) => visiblePromptItems(orderedPromptItems(Object.values(items).filter((i): i is GlowItem => !!i))).map(item => item.name);
+    const innerNames = fullAttire ? allItems.map(item => item.name) : names({ ...inner, ...neutral });
+    if (!fullAttire && !inner.bra) innerNames.push('plain opaque matching bra');
+    if (!fullAttire && !inner.panty) innerNames.push('plain opaque matching briefs');
+    return {
+      positive: buildCatalogPrompt({
+        outer: fullAttire ? allItems.map(item => item.name) : names({ ...outer, ...neutral }),
+        inner: innerNames,
+        identity: dollClause || '24-year-old adult woman',
+        companionIdentity: companionClause || undefined,
+        twoPanel: layer === 'combo',
+        fullAttire,
+      }),
+      negative: 'nudity, explicit content, suggestive posing, transparent garments',
+    };
   }
 
   const layerEquipped = filterEquippedForLayer(equipped, layer);
@@ -927,7 +813,7 @@ export function buildPrompts(equipped: Equipped, promptPatch?: string, layer: La
   const hasJacketLayer = equippedItems.some(i => hasAnyToken(i, JACKET_TOKENS));
   const hasTopLayerDress = equippedItems.some(isTopLayerDressItem);
   const isDressingRoomShoot = isDressingRoomPrompt(promptPatch);
-  const mirrorCoverage = isDressingRoomShoot && (!hasOuterLayer || layer === 'underwear')
+  const mirrorCoverage = isDressingRoomShoot && !hasOuterLayer
     ? pantyBackCoverageClause(layerEquipped.panty)
     : null;
   const mirrorPolicy = isDressingRoomShoot
@@ -983,9 +869,7 @@ export function buildPrompts(equipped: Equipped, promptPatch?: string, layer: La
   const identityReminder = selectedMuseIdentityReminder(doll, 'primary muse');
   const wardrobeLock = selectedWardrobeLock(
     equippedItems,
-    layer === 'underwear'
-      ? 'SELECTED UNDERWEAR / BASE-LAYER LOOK'
-      : layer === 'outerwear'
+    layer === 'outerwear'
         ? 'SELECTED FULLY DRESSED LOOK'
         : 'SELECTED LOOK',
   );
@@ -1006,9 +890,7 @@ export function buildPrompts(equipped: Equipped, promptPatch?: string, layer: La
   // Layer-specific scene framing. The model needs to know whether this is
   // an undergarments-only intimate scene or a fully-dressed going-out look.
   const layerScene =
-    layer === 'underwear'
-      ? 'this is an intimate fitting-room scene — she is in her underwear only, no outerwear, no top, no pants, no skirt, no dress, no jacket, no robe, no shirt'
-      : layer === 'outerwear'
+    layer === 'outerwear'
       ? 'this is a fully-dressed going-out look — outerwear COMPLETELY covers her torso and hips, the bra and panties are 100% hidden underneath, no bra visible, no bra strap visible, no underwire showing, no panty waistband visible, no underwear peeking through, no lingerie worn outside the clothing'
       : null;
 

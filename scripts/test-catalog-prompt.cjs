@@ -1,0 +1,17 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const ts = require('typescript');
+require.extensions['.ts'] = (module, filename) => module._compile(ts.transpileModule(fs.readFileSync(filename, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText, filename);
+const { buildCatalogPrompt } = require('../lib/catalogPrompt.ts');
+const result = buildCatalogPrompt({ outer: ['White Poplin Button-Up', 'Light Straight Jeans'], inner: ['Pink Cotton Bra', 'Pink Cotton Briefs'], identity: '24-year-old brunette adult woman', twoPanel: true });
+for (const item of ['White Poplin Button-Up', 'Light Straight Jeans', 'Pink Cotton Bra', 'Pink Cotton Briefs']) assert.ok(result.includes(item));
+assert.match(result, /LEFT PANEL/);
+assert.match(result, /RIGHT PANEL/);
+assert.match(result, /non-explicit/i);
+assert.doesNotMatch(result, /undress|rear|teasing|no clothes|thong visibility/i);
+const empty = buildCatalogPrompt({ outer: [], inner: [], identity: 'adult woman', twoPanel: false });
+assert.match(empty, /opaque bra and briefs/);
+const costume = buildCatalogPrompt({ outer: ['Space Costume'], inner: ['Space Costume'], identity: 'adult woman', twoPanel: true, fullAttire: true });
+assert.match(costume, /RIGHT PANEL: Space Costume/);
+assert.doesNotMatch(costume, /lingerie/);
+console.log('Catalog prompts preserve garments, use adult catalog poses, and handle missing base layers and costumes.');
