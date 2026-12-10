@@ -5,6 +5,7 @@ module.exports = async function handler(req, res) {
   const key = process.env.XAI_API_KEY || process.env.Codex;
   if (!key && !replicateToken) return res.status(503).json({ error: 'No image provider is configured.' });
   if (req.method === 'GET') {
+    if (replicateToken) return res.status(200).json({ ready: true, provider: 'replicate-flux' });
     try {
       const check = await fetch('https://api.x.ai/v1/models', { headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(10000) });
       return res.status(check.ok ? 200 : 503).json({ ready: check.ok, providerStatus: check.status });
