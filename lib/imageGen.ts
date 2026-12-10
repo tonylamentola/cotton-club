@@ -783,7 +783,7 @@ export function buildPrompts(equipped: Equipped, promptPatch?: string, layer: La
     const { inner, outer, neutral } = partitionEquipped(equipped);
     const allItems = visiblePromptItems(orderedPromptItems(Object.values(equipped).filter((i): i is GlowItem => !!i)));
     const fullAttire = allItems.some(isFullAttireItem);
-    const names = (items: Equipped) => visiblePromptItems(orderedPromptItems(Object.values(items).filter((i): i is GlowItem => !!i))).map(item => item.name);
+    const names = (items: Equipped) => visiblePromptItems(orderedPromptItems(Object.values(items).filter((i): i is GlowItem => !!i))).map(item => `${SLOT_LABELS[promptSlotForItem(item)] || item.slot}: ${item.name}, ${conciseItemPrompt(item)}`);
     const innerNames = fullAttire ? allItems.map(item => item.name) : names({ ...inner, ...neutral });
     if (!fullAttire && !inner.bra) innerNames.push('plain opaque matching bra');
     if (!fullAttire && !inner.panty) innerNames.push('plain opaque matching briefs');

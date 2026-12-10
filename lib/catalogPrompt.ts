@@ -17,7 +17,7 @@ export function buildCatalogPrompt(options: CatalogOptions): string {
     `Model identity: ${options.identity}. Preserve the same adult model's face, hair, skin tone and proportions throughout.`,
     options.companionIdentity ? `A second distinct adult model is present: ${options.companionIdentity}. Both stand separately in neutral catalog poses, with coordinated clothing.` : 'One adult model only.',
     options.twoPanel
-      ? `One landscape image with two equal portrait panels. LEFT PANEL: ${outer}. RIGHT PANEL: ${inner}. These are two separately posed finished catalog looks.`
+      ? `One landscape image split exactly at the center into two equal portrait panels. LEFT PANEL: the woman wears ${outer}. RIGHT PANEL: the same woman wears only ${inner}, without the outer shirt or bottoms. Match her face, pose, scale and background exactly in both panels. Each panel shows her full body. These selected garments are mandatory; do not substitute other clothing.`
       : `The model is wearing: ${inner}.`,
     'Keep the selected garment colors, patterns and cuts. Render every garment as opaque with complete intimate-area coverage.',
     'Neutral standing front-facing pose, arms relaxed, calm expression. Full head and entire outfit visible. The focus is garment design and fit.',

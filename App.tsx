@@ -5097,11 +5097,12 @@ function RPGCloset({
                 showsVerticalScrollIndicator={false}>
                 <Pressable
                   style={[s.rpgImageTapLayer, { width: photoFrameWidth, height: previewHeight }]}
-                  onPress={() => {
+                  onPressIn={() => {
                     if (imageIsCombo && imageUri) {
-                      setPreviewSide(side => nextComboSide(side));
+                      setPreviewSide('underwear');
                     }
-                  }}>
+                  }}
+                  onPressOut={() => setPreviewSide('dressed')}>
                   <PolkaDots />
                   <View style={s.rpgHalo} />
                   {imageIsCombo && imageUri ? (
@@ -5118,7 +5119,7 @@ function RPGCloset({
                   )}
                   {imageIsCombo ? (
                     <View style={[s.rpgHoldPill, isVelvet && s.rpgHoldPillVelvet]}>
-                      <Text style={[s.rpgHoldPillTxt, isVelvet && s.rpgHoldPillTxtVelvet]}>{comboSideLabel(previewSide)} · tap</Text>
+                      <Text style={[s.rpgHoldPillTxt, isVelvet && s.rpgHoldPillTxtVelvet]}>Hold to reveal underwear · release to dress</Text>
                     </View>
                   ) : null}
                   {activePhoto && onMakeProfilePhoto ? (
@@ -5192,7 +5193,7 @@ function RPGCloset({
               <Text style={[s.photoshootBtnTxt, isVelvet && s.photoshootBtnTxtVelvet]}>{gen.loading ? 'Shooting' : 'Photo Shoot'}</Text>
             </Pressable>
             <Pressable disabled={!photoshootReady || gen.loading} onPress={() => onPhotoshoot('combo')}>
-              <Text style={s.classicSmall}>Two-panel shoot</Text>
+              <Text style={s.classicSmall}>Hold photo to reveal underwear</Text>
             </Pressable>
           </View>
 

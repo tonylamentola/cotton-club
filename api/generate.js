@@ -60,7 +60,7 @@ module.exports = async function handler(req, res) {
     if (!replicateToken) return null;
     const create = await fetch('https://api.replicate.com/v1/models/black-forest-labs/flux-schnell/predictions', {
       method: 'POST', headers: { Authorization: `Bearer ${replicateToken}`, 'Content-Type': 'application/json', Prefer: 'wait=5' },
-      body: JSON.stringify({ input: { prompt: `Non-explicit adult fashion catalog photo. Fully clothed adult model, opaque garments, neutral pose, full outfit visible. ${prompt}`, aspect_ratio: '3:4', output_format: 'jpg', num_outputs: 1 } }),
+      body: JSON.stringify({ input: { prompt: `Non-explicit adult fashion catalog photo. Opaque garments, neutral pose, full outfit visible. ${prompt}`, aspect_ratio: body.aspectRatio === '4:3' ? '4:3' : '3:4', output_format: 'jpg', num_outputs: 1 } }),
       signal: AbortSignal.timeout(80000),
     });
     if (!create.ok) return null;
