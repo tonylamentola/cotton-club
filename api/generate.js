@@ -74,8 +74,11 @@ module.exports = async function handler(req, res) {
     return result.status === 'succeeded' && typeof uri === 'string' ? uri : null;
   }
   if (replicateToken) {
-    const fluxUri = reference ? await generateWithKontext() : await generateWithFluxText();
-    if (fluxUri) return res.status(200).json({ uri: fluxUri, provider: reference ? 'replicate-kontext' : 'replicate-flux' });
+    // Use text-to-image for every Photo Shoot. Kontext edits tend to preserve
+    // the reference photo's original clothing even when the selected wardrobe
+    // is explicit; the prompt already carries the saved muse identity details.
+    const fluxUri = await generateWithFluxText();
+    if (fluxUri) return res.status(200).json({ uri: fluxUri, provider: 'replicate-flux' });
     return res.status(502).json({ error: 'FLUX could not generate this photo. No Grok fallback is enabled.' });
   }
   try {
