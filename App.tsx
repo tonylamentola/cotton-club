@@ -5187,9 +5187,12 @@ function RPGCloset({
                 (!photoshootReady || gen.loading) && s.photoshootBtnOff,
                 pressed && s.pressed,
               ]}
-              onPress={() => onPhotoshoot('combo')}>
+              onPress={() => onPhotoshoot(isVelvet ? 'full' : 'outerwear')}>
               <Ionicons name="camera" size={13} color={isVelvet ? '#241018' : C.black} />
               <Text style={[s.photoshootBtnTxt, isVelvet && s.photoshootBtnTxtVelvet]}>{gen.loading ? 'Shooting' : 'Photo Shoot'}</Text>
+            </Pressable>
+            <Pressable disabled={!photoshootReady || gen.loading} onPress={() => onPhotoshoot('combo')}>
+              <Text style={s.classicSmall}>Two-panel shoot</Text>
             </Pressable>
           </View>
 
