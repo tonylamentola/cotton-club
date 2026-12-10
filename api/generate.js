@@ -35,7 +35,7 @@ module.exports = async function handler(req, res) {
       method: 'POST',
       headers: { Authorization: `Bearer ${replicateToken}`, 'Content-Type': 'application/json', Prefer: 'wait=5' },
       body: JSON.stringify({ input: {
-        prompt: `Non-explicit adult fashion catalog photo. Preserve the adult model's identity and composition. Change only the outfit to the selected garments. Keep all garments opaque and fully covering intimate areas. Neutral standing catalog pose. ${prompt}`,
+        prompt: `NON-EXPLICIT ADULT FASHION CATALOG EDIT. Preserve only the adult woman's identity, face, hair, body proportions, camera framing, and background from the reference. The clothing currently visible in the reference is NOT selected and MUST be completely removed and replaced. Follow the exact selected wardrobe lock below; every listed garment is mandatory, and no unlisted garment may remain. Do not copy the reference shirt, tank top, pants, colors, or accessories. Keep garments opaque and fully covering intimate areas. Neutral standing catalog pose. SELECTED WARDROBE: ${prompt}`,
         input_image: reference,
         aspect_ratio: '3:4',
         output_format: 'jpg',
