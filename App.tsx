@@ -5177,9 +5177,9 @@ function RPGCloset({
           <Text style={s.classicSmall}>{personality}</Text>
           {/* Pinned header — always visible while catalog scrolls below */}
           <View style={s.rpgCompactHeader}>
-            <View style={{ flex: 1 }}><Text style={s.classicEyebrow}>OUTFIT SELECTION</Text><Text style={s.classicSmall}>Your saved portrait stays until a new photo is added. Online photo generation is not connected.</Text></View>
+            <View style={{ flex: 1 }}><Text style={s.classicEyebrow}>OUTFIT SELECTION</Text><Text style={s.classicSmall}>Choose an outfit, then take a photo. Grok generation uses your paid xAI credits.</Text></View>
             <Pressable
-              disabled={!photoshootReady || gen.loading || !process.env.EXPO_PUBLIC_IMAGE_PROXY_URL}
+              disabled={!photoshootReady || gen.loading}
               style={({ pressed }) => [
                 s.photoshootBtn,
                 s.photoshootBtnWide,

@@ -2,6 +2,7 @@ node_modules/
 .expo/
 .design-imports/
 dist/
+dist-grok/
 web-build/
 tmp/
 tmp-*.png

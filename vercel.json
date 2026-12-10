@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build:web",
+  "outputDirectory": "dist",
+  "functions": { "api/generate.js": { "maxDuration": 90 } },
+  "rewrites": [{ "source": "/((?!api/|assets/|_expo/).*)", "destination": "/index.html" }]
+}

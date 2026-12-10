@@ -1,7 +1,7 @@
 // Expo exports icon fonts under assets/node_modules, which uploaders ignore.
 const fs = require('node:fs');
 const path = require('node:path');
-const root = path.resolve(__dirname, '../dist');
+const root = process.argv[2] ? path.resolve(process.argv[2]) : path.resolve(__dirname, '../dist');
 const source = path.join(root, 'assets/node_modules');
 const target = path.join(root, 'assets/vendor');
 if (fs.existsSync(source)) {

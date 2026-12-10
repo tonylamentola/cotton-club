@@ -13,7 +13,7 @@ const XAI_QUALITY_MODEL = process.env.EXPO_PUBLIC_XAI_QUALITY_MODEL || 'grok-ima
 const REPLICATE_TOKEN = process.env.EXPO_PUBLIC_REPLICATE_TOKEN;
 const REPLICATE_MODEL = 'black-forest-labs/flux-schnell';
 const REPLICATE_IMAGE_URL = `https://api.replicate.com/v1/models/${REPLICATE_MODEL}/predictions`;
-const LOCAL_IMAGE_PROXY_URL = process.env.EXPO_PUBLIC_IMAGE_PROXY_URL || 'http://localhost:8098/generate';
+const LOCAL_IMAGE_PROXY_URL = process.env.EXPO_PUBLIC_IMAGE_PROXY_URL || (Platform.OS === 'web' ? '/api/generate' : 'http://localhost:8098/generate');
 // Cache prefix bumped — prompt builder now strips meta-language from item
 // addPrompts and leads with a concrete "wearing X" clause. Old cached gens
 // (that produced default white underwear because the model gave up parsing
@@ -1361,13 +1361,25 @@ async function generateWithLocalProxy(prompt: string, equipped: Equipped, log: (
   log('local proxy fetch start', LOCAL_IMAGE_PROXY_URL);
   let res: Response;
   try {
+    let reference = doll?.inspirationUri;
+    if (reference && !reference.startsWith('data:')) {
+      const photo = await fetchWithTimeout(reference, {}, 10000);
+      if (!photo.ok) throw new Error('Reference photo unavailable');
+      const blob = await photo.blob();
+      reference = await new Promise<string>((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result));
+        reader.onerror = () => reject(new Error('Reference photo unavailable'));
+        reader.readAsDataURL(blob);
+      });
+    }
     res = await fetchWithTimeout(LOCAL_IMAGE_PROXY_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         prompt,
         referenceItemIds: referenceItemIds(equipped),
-        dollReferenceImageUri: doll?.inspirationUri,
+        dollReferenceImageUri: reference,
         aspectRatio,
         resolution,
         qualityMode,
@@ -1375,8 +1387,8 @@ async function generateWithLocalProxy(prompt: string, equipped: Equipped, log: (
     }, 90000);
   } catch (error: any) {
     const message = error?.name === 'AbortError'
-      ? 'Local image proxy timed out. The generator service may still be working; try again.'
-      : `Local image proxy is not reachable at ${LOCAL_IMAGE_PROXY_URL}. Start it with: npm run image-proxy`;
+      ? 'The photo request timed out. Check before trying again.'
+      : 'The photo service or reference image could not be reached. Refresh the page and sign in if asked.';
     return { ok: false, reason: message, recoverable: true };
   }
   const text = await res.text();
@@ -1417,7 +1429,7 @@ export async function generateAvatar(equipped: Equipped, options: GenOptions = {
   }
 
   const providerAspectRatio = layer === 'combo' ? '4:3' : '3:4';
-  const providerResolution = process.env.EXPO_PUBLIC_XAI_IMAGE_RESOLUTION || (qualityMode === 'quality' ? '2k' : '1k');
+  const providerResolution = process.env.EXPO_PUBLIC_XAI_IMAGE_RESOLUTION || '1k';
   const { positive } = buildPrompts(equipped, options.promptPatch, layer, options.doll, options.companion);
   log('prompt', positive.slice(0, 120) + (positive.length > 120 ? '…' : ''));
 
