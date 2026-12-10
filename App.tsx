@@ -1,3 +1,4 @@
+import { initialClassicMode } from './lib/classicNavigation';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -71,7 +72,7 @@ const CLOSET_LOOKS: Record<string, ImageSourcePropType> = {
   heels:   require('./assets/closet/red-heels.png'),
   bodyChain: require('./assets/closet/body-chain.png'),
 };
-const LUCY_MODEL_REFERENCE = require('./assets/models/lucy.png');
+const LUCY_MODEL_REFERENCE = require('./assets/generated/flux/lucy-breakup-starter-card.webp');
 const LUCY_MODEL_URI = typeof Image.resolveAssetSource === 'function'
   ? Image.resolveAssetSource(LUCY_MODEL_REFERENCE)?.uri
   : undefined;
@@ -5170,10 +5171,15 @@ function RPGCloset({
         </View>
 
         <View style={[s.rpgModelPanel, isVelvet && s.rpgModelPanelVelvet, { height: panelScrollHeight, ...(isDesktopWorkspace && { flex: 1 }) }]}>
+          <Text style={s.classicEyebrow}>MODEL SELECTED</Text>
+          <Text style={s.classicTitle}>{doll.name}</Text>
+          <Text style={s.classicSmall}>{clampAdultAge(doll.age)} · {doll.location}</Text>
+          <Text style={s.classicSmall}>{personality}</Text>
           {/* Pinned header — always visible while catalog scrolls below */}
           <View style={s.rpgCompactHeader}>
+            <View style={{ flex: 1 }}><Text style={s.classicEyebrow}>OUTFIT SELECTION</Text><Text style={s.classicSmall}>Your saved portrait stays until a new photo is added. Online photo generation is not connected.</Text></View>
             <Pressable
-              disabled={!photoshootReady || gen.loading}
+              disabled={!photoshootReady || gen.loading || !process.env.EXPO_PUBLIC_IMAGE_PROXY_URL}
               style={({ pressed }) => [
                 s.photoshootBtn,
                 s.photoshootBtnWide,
@@ -5183,7 +5189,7 @@ function RPGCloset({
               ]}
               onPress={() => onPhotoshoot('combo')}>
               <Ionicons name="camera" size={13} color={isVelvet ? '#241018' : C.black} />
-              <Text style={[s.photoshootBtnTxt, isVelvet && s.photoshootBtnTxtVelvet]}>{gen.loading ? 'Shooting' : 'Shoot'}</Text>
+              <Text style={[s.photoshootBtnTxt, isVelvet && s.photoshootBtnTxtVelvet]}>{gen.loading ? 'Shooting' : 'Photo Shoot'}</Text>
             </Pressable>
           </View>
 
@@ -5542,6 +5548,12 @@ function ClosetWorkbench({
     <View style={[s.workbenchPanel, isVelvet && s.workbenchPanelVelvet]}>
       <View style={s.workbenchShell}>
         <View style={s.workbenchContent}>
+          <View style={s.classicCategories}>
+            {EQUIP_LAYOUT.map(({ slot, icon }) => (
+              <SlotWorkbenchButton key={slot} slot={slot} icon={icon} item={equipped[slot]}
+                active={slot === selectedSlot} tileWidth={82} onPress={() => chooseSlot(slot)} />
+            ))}
+          </View>
           <View style={s.workbenchActionRow}>
             <Pressable
               style={({ pressed }) => [s.workbenchRandomFitBtn, pressed && s.pressed]}
@@ -8472,44 +8484,49 @@ function materialCostText(cost: MaterialWallet) {
     .join('  ');
 }
 
-function StudioScreen({
-  economy,
-  onBack,
-  onPlayMatch,
-  onCraft,
-  onCampaign,
-}: {
+function StudioScreen({ economy, onBack, onPlayMatch, onCraft, onCampaign }: {
   economy: EconomyState;
   onBack: () => void;
   onPlayMatch: () => void;
   onCraft: (recipe: StudioRecipe) => void;
   onCampaign: (recipe: StudioRecipe) => void;
 }) {
-  const westernRecipes = STUDIO_RECIPES.filter(recipe => recipe.tags.includes('western-capsule'));
-  const [selectedRecipeId, setSelectedRecipeId] = useState(() => westernRecipes.find(recipe => recipe.name === 'Cow Print Dress')?.id || westernRecipes[0]?.id || STUDIO_RECIPES[0].id);
-  const selectedRecipe = STUDIO_RECIPES.find(recipe => recipe.id === selectedRecipeId) || STUDIO_RECIPES[0];
-  const selectedCrafted = economy.craftedItemIds.includes(selectedRecipe.id);
-  const selectedCraftable = canCraftRecipe(economy, selectedRecipe);
-  const { width } = useWindowDimensions();
-  const referenceWidth = Math.min(width, 390);
-  const referenceHeight = referenceWidth * (1844 / 853);
-
+  const [filter, setFilter] = useState<'all' | 'ready' | 'owned'>('ready');
+  const [query, setQuery] = useState('');
+  const recipes = STUDIO_RECIPES.filter(recipe =>
+    recipe.name.toLowerCase().includes(query.toLowerCase()) &&
+    (filter === 'all' || (filter === 'owned' ? economy.craftedItemIds.includes(recipe.id) : canCraftRecipe(economy, recipe))));
   return (
-    <LinearGradient colors={['#2B160C', '#7B4A22', '#F8E4BF']} style={s.studioRoot}>
-      <View style={s.referenceStudioWrap}>
-        <ImageBackground
-          source={TEMPLATE_STUDIO_REFERENCE}
-          style={[s.referenceStudioImage, { width: referenceWidth, height: referenceHeight }]}
-          imageStyle={s.referenceStudioImageStyle}
-          resizeMode="cover"
-        >
-          <Pressable style={s.referenceBackHotspot} onPress={onBack} />
-          <Pressable style={s.referenceCraftHotspot} disabled={!selectedCraftable} onPress={() => onCraft(selectedRecipe)} />
-          <Pressable style={s.referenceCampaignHotspot} disabled={!selectedCrafted} onPress={() => onCampaign(selectedRecipe)} />
-          <Pressable style={s.referenceMatchHotspot} onPress={onPlayMatch} />
-        </ImageBackground>
+    <ScrollView style={{ flex: 1, backgroundColor: C.panel }} contentContainerStyle={s.classicStudio}>
+      <View style={s.classicBrandRow}>
+        <View><Text style={s.classicEyebrow}>MAKE IT. STYLE IT. SHOW IT.</Text><Text style={s.classicTitle}>Cotton Club Studio</Text></View>
+        <Text style={s.classicWallet}>{economy.coins} coins · {economy.hype} hype</Text>
       </View>
-    </LinearGradient>
+      <View style={s.classicNav}>
+        <Pressable accessibilityRole="button" onPress={onBack} style={[s.classicNavButton, s.classicNavActive]}><Text style={s.classicButtonText}>Back to Closet</Text></Pressable>
+        <Pressable accessibilityRole="button" onPress={onPlayMatch} style={s.classicNavButton}><Text style={s.classicButtonText}>Play Match-3</Text></Pressable>
+      </View>
+      <Text style={s.classicSmall}>Win materials in Match-3, craft new pieces, then run campaigns to earn coins and hype.</Text>
+      <View style={s.classicCategories}>{Object.values(MATERIALS).map(material => <View key={material.id} style={s.classicMaterial}><Text style={s.classicButtonText}>{material.name}</Text><Text style={s.classicTitle}>{economy.materials[material.id] || 0}</Text></View>)}</View>
+      <TextInput accessibilityLabel="Search recipes" placeholder="Find a garment…" value={query} onChangeText={setQuery} style={s.classicSearch} placeholderTextColor={C.pale} />
+      <View style={s.classicNav}>{(['ready', 'owned', 'all'] as const).map(value => <Pressable accessibilityRole="button" key={value} onPress={() => setFilter(value)} style={[s.classicNavButton, filter === value && s.classicNavActive]}><Text style={s.classicButtonText}>{value === 'ready' ? 'Ready to craft' : value === 'owned' ? 'Owned & campaigns' : 'All recipes'}</Text></Pressable>)}</View>
+      {!recipes.length && <Text style={s.classicSmall}>No recipes here yet. Play Match-3 for more materials, or browse all recipes.</Text>}
+      <View style={s.classicCategories}>{recipes.map(recipe => {
+        const owned = economy.craftedItemIds.includes(recipe.id);
+        const ready = canCraftRecipe(economy, recipe);
+        const art = itemArt(recipeToGlowItem(recipe));
+        return <View key={recipe.id} style={s.classicRecipe}>
+          {art ? <Image source={art} style={{ width: '100%', height: 160 }} resizeMode="contain" /> : <View style={s.classicRecipeFallback}><Ionicons name={slotIconName(recipe.slot as EquipSlot)} size={38} color={C.wine} /><Text style={s.classicSmall}>{recipe.vibe}</Text></View>}
+          <Text style={s.classicEyebrow}>{recipe.rarity} · {owned ? 'IN YOUR CLOSET' : 'RECIPE'}</Text>
+          <Text style={s.classicRecipeTitle}>{recipe.name}</Text>
+          <Text style={s.classicSmall}>{recipe.coinCost} coins · {Object.entries(recipe.cost).map(([id, count]) => `${count} ${id}`).join(' · ')}</Text>
+          <Pressable accessibilityRole="button" accessibilityLabel={`${owned ? 'Run campaign for' : 'Craft'} ${recipe.name}`} disabled={!owned && !ready} onPress={() => owned ? onCampaign(recipe) : onCraft(recipe)} style={[s.classicNavButton, s.classicNavActive, !owned && !ready && { opacity: 0.45 }]}><Text style={s.classicButtonText}>{owned ? 'Run Campaign' : ready ? 'Craft & add to closet' : 'More materials needed'}</Text></Pressable>
+        </View>;
+      })}</View>
+      <Text style={s.classicTitle}>Campaign results</Text>
+      {!economy.campaignLog.length && <Text style={s.classicSmall}>Your first campaign starts with a piece you own.</Text>}
+      {economy.campaignLog.map(log => <View key={log.id} style={s.classicResult}><Text style={s.classicRecipeTitle}>{log.itemName}</Text><Text style={s.classicSmall}>{log.likes} likes · +{log.sales} coins · +{log.hype} hype</Text></View>)}
+    </ScrollView>
   );
 }
 
@@ -9192,7 +9209,7 @@ function ProfileCropModal({
 
 // ─── Menu Sheet ───────────────────────────────────────────────────────────────
 
-function MenuSheet({ visible, onClose, allItems, customCollections, onAddCollection, unlockedIds, equipped, savedFits, dolls, activeDoll, onSaveDoll, onSelectDoll, onRemoveDoll, onCycleDollLocation, onEquip, onClearSlot, onClearAll, onSaveFit, onApplySavedFit, onRandomizeFit, onUsePastShoot, onFillMusePhotos, onRegenerateMusePhoto, musePhotoLoadingIds, musePhotoFillLoading, onSetDollProfilePhoto, duplicates, level, streak, bars, gen, onRegenerate, generationQuality, onGenerationQualityChange, onShowRetailPilotGift }: {
+function MenuSheet({ visible, onClose, allItems, customCollections, onAddCollection, unlockedIds, equipped, savedFits, dolls, activeDoll, onSaveDoll, onSelectDoll, onRemoveDoll, onCycleDollLocation, onEquip, onClearSlot, onClearAll, onSaveFit, onApplySavedFit, onRandomizeFit, onUsePastShoot, onFillMusePhotos, onRegenerateMusePhoto, musePhotoLoadingIds, musePhotoFillLoading, onSetDollProfilePhoto, duplicates, level, streak, bars, gen, onRegenerate, generationQuality, onGenerationQualityChange, onShowRetailPilotGift, onPlayMatch, onOpenStudio, economy }: {
   visible: boolean;
   onClose: () => void;
   allItems: GlowItem[];
@@ -9228,6 +9245,9 @@ function MenuSheet({ visible, onClose, allItems, customCollections, onAddCollect
   generationQuality: GenerationQuality;
   onGenerationQualityChange: (quality: GenerationQuality) => void;
   onShowRetailPilotGift: () => void;
+  onPlayMatch: () => void;
+  onOpenStudio: () => void;
+  economy: EconomyState;
 }) {
   const insets = useSafeAreaInsets();
   const { width: nativeWidth } = useWindowDimensions();
@@ -9290,7 +9310,7 @@ function MenuSheet({ visible, onClose, allItems, customCollections, onAddCollect
     activeCurrentPhoto ||
     latestDollPhoto;
   const activeDollFallbackUri = isStablePhotoUri(activeDoll.thumbnailUri) ? activeDoll.thumbnailUri : null;
-  const heroSource: ImageSourcePropType = activeHeroPhoto ? { uri: activeHeroPhoto.uri } : activeDollFallbackUri ? { uri: activeDollFallbackUri } : cImg;
+  const heroSource: ImageSourcePropType = activeHeroPhoto ? { uri: activeHeroPhoto.uri } : activeDollFallbackUri ? { uri: activeDollFallbackUri } : LUCY_MODEL_REFERENCE;
   const heroIsCombo = !!activeHeroPhoto && activeHeroPhoto.layer === 'combo';
   const shootCompanion = dolls.find(doll => doll.id === shootCompanionId && doll.id !== activeDoll.id) ?? null;
   useEffect(() => {
@@ -9389,110 +9409,32 @@ function MenuSheet({ visible, onClose, allItems, customCollections, onAddCollect
           </View>
         ) : null}
 
-        {/* Header */}
-        <View
-          style={[
-            s.menuHeader,
-            isVelvet && s.menuHeaderVelvet,
-            {
-              paddingTop: Math.max(22, insets.top + 12),
-              paddingHorizontal: compactHeader ? 10 : 14,
-              gap: 8,
-            },
-          ]}>
-          <View style={s.menuTopIconRow}>
-            <Pressable
-              style={({ pressed }) => [s.menuIconBtn, isVelvet && s.menuIconBtnVelvet, navOpen && s.menuIconBtnOn, pressed && s.pressed]}
-              onPress={() => setNavOpen(open => !open)}>
-              <Ionicons name="menu" size={20} color={isVelvet ? '#F6D7B0' : C.white} />
-            </Pressable>
-            <View style={s.menuTopSpacer} />
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Open Retail Pilot Gift Drop"
-              style={({ pressed }) => [s.menuGiftBtn, isVelvet && s.menuGiftBtnVelvet, pressed && s.pressed]}
-              onPress={() => {
-                setNavOpen(false);
-                onShowRetailPilotGift();
-              }}>
-              <Ionicons name="gift-outline" size={18} color={C.black} />
-              {!unlockedIds.some(id => id.startsWith('pilot-')) ? (
-                <View style={s.menuGiftDot} />
-              ) : null}
-            </Pressable>
-            <Pressable
-              style={({ pressed }) => [s.menuIconBtn, isVelvet && s.menuIconBtnVelvet, pressed && s.pressed]}
-              onPress={() => {
-                setNavOpen(false);
-                setSceneLibraryOpen(true);
-              }}>
-              <Ionicons name="home-outline" size={19} color={isVelvet ? '#F6D7B0' : C.white} />
-            </Pressable>
-            <Pressable
-              style={({ pressed }) => [s.menuMuseBadge, isVelvet && s.menuMuseBadgeVelvet, pressed && s.pressed]}
-              onPress={() => {
-                setNavOpen(false);
-                setMuseSwitcherOpen(true);
-              }}>
-              {(() => {
-                const thumb = dollThumbnailUri(activeDoll, gen.gallery);
-                return thumb ? (
-                  <DollFaceThumb uri={thumb} comboLayout={comboLayoutForGallery(gen.gallery, thumb)} size={34} />
-                ) : (
-                  <Ionicons name="woman-outline" size={20} color={isVelvet ? '#F6D7B0' : C.white} />
-                );
-              })()}
-            </Pressable>
-            <Pressable style={s.closeBtn} onPress={onClose}>
-              <Ionicons name="close" size={20} color={isVelvet ? '#F6D7B0' : C.pale} />
-            </Pressable>
+        <View style={[s.classicHeader, { paddingTop: Math.max(12, insets.top) }]}>
+          <View style={s.classicBrandRow}>
+            <View><Text style={s.classicEyebrow}>YOUR FASHION PLAYGROUND</Text><Text style={s.classicTitle}>Cotton Club</Text></View>
+            <Text style={s.classicWallet}>{economy.coins} coins · {economy.hype} hype · Level {level}</Text>
           </View>
-          {navOpen ? (
-            <View style={[s.hamburgerPanel, isVelvet && s.hamburgerPanelVelvet]}>
-              {(['closet', 'feed', 'story'] as MenuTab[]).map(t => (
-                <Pressable
-                  key={t}
-                  style={({ pressed }) => [s.hamburgerItem, tab === t && s.hamburgerItemOn, pressed && s.pressed]}
-                  onPress={() => {
-                    setTab(t);
-                    setNavOpen(false);
-                  }}>
-                  <Ionicons name={t === 'closet' ? 'shirt-outline' : t === 'feed' ? 'chatbubble-ellipses-outline' : 'book-outline'} size={16} color={tab === t ? C.black : isVelvet ? '#F6D7B0' : C.white} />
-                  <Text style={[s.hamburgerItemTxt, tab === t && s.hamburgerItemTxtOn]}>{t.charAt(0).toUpperCase() + t.slice(1)}</Text>
-                </Pressable>
-              ))}
-              <Pressable
-                style={({ pressed }) => [s.hamburgerItem, pressed && s.pressed]}
-                onPress={() => {
-                  setNavOpen(false);
-                  onShowRetailPilotGift();
-                }}>
-                <Ionicons name="gift-outline" size={16} color={isVelvet ? '#F6D7B0' : C.white} />
-                <Text style={s.hamburgerItemTxt}>Gift Drop</Text>
+          <View style={s.classicNav}>
+            {(['closet', 'feed', 'story'] as MenuTab[]).map(t => (
+              <Pressable key={t} accessibilityRole="button" accessibilityLabel={t === 'closet' ? 'Closet' : t === 'feed' ? 'Feed' : 'Story'} onPress={() => setTab(t)} style={[s.classicNavButton, tab === t && s.classicNavActive]}>
+                <Text style={s.classicButtonText}>{t === 'closet' ? 'Closet' : t === 'feed' ? 'Feed' : 'Story'}</Text>
               </Pressable>
-              <Pressable
-                style={({ pressed }) => [s.hamburgerItem, pressed && s.pressed]}
-                onPress={() => setActiveContext(isVelvet ? 'cotton' : 'velvet')}>
-                <Ionicons name="diamond-outline" size={16} color={isVelvet ? '#F6D7B0' : C.white} />
-                <Text style={s.hamburgerItemTxt}>{isVelvet ? 'Velvet On' : 'Velvet Off'}</Text>
-              </Pressable>
-              <Pressable
-                style={({ pressed }) => [s.hamburgerItem, pressed && s.pressed]}
-                onPress={() => onGenerationQualityChange(generationQuality === 'quality' ? 'cheap' : 'quality')}>
-                <Ionicons name="speedometer-outline" size={16} color={isVelvet ? '#F6D7B0' : C.white} />
-                <Text style={s.hamburgerItemTxt}>Grok {generationQuality === 'quality' ? 'Quality' : 'Cheap'}</Text>
-              </Pressable>
-              <Pressable
-                style={({ pressed }) => [s.hamburgerItem, s.hamburgerDanger, pressed && s.pressed]}
-                onPress={onClearAll}>
-                <Ionicons name="trash-outline" size={16} color="#FF7FB0" />
-                <Text style={[s.hamburgerItemTxt, s.hamburgerDangerTxt]}>Clear All</Text>
-              </Pressable>
-            </View>
-          ) : null}
+            ))}
+            <Pressable accessibilityRole="button" onPress={onPlayMatch} style={s.classicNavButton}><Text style={s.classicButtonText}>Match-3</Text></Pressable>
+            <Pressable accessibilityRole="button" onPress={onOpenStudio} style={s.classicNavButton}><Text style={s.classicButtonText}>Studio</Text></Pressable>
+          </View>
+          <View style={s.classicNav}>
+            <Pressable onPress={() => setActiveContext('cotton')} style={[s.classicLane, !isVelvet && s.classicNavActive]}><Text style={s.classicButtonText}>Cotton Club</Text><Text style={s.classicSmall}>Everyday outfits & accessories</Text></Pressable>
+            <Pressable onPress={() => setActiveContext('velvet')} style={[s.classicLane, isVelvet && s.classicNavActive]}><Text style={s.classicButtonText}>Intimate Velvet</Text><Text style={s.classicSmall}>Your private boutique wardrobe</Text></Pressable>
+          </View>
         </View>
 
         <ScrollView style={s.menuBody} scrollEnabled={!bodyScrollLocked} showsVerticalScrollIndicator={false}>
+          <DollPicker dolls={dolls} activeDoll={activeDoll} gallery={gen.gallery}
+            onSelect={onSelectDoll} onEdit={id => openDollEditor(dolls.find(d => d.id === id))}
+            onShowHistory={id => { onSelectDoll(id); setTab('closet'); }}
+            onCreateNew={() => openDollEditor(null)} onRemove={onRemoveDoll} />
+
 
           {/* ─ CLOSET ─ */}
           {tab === 'closet' ? (
@@ -9962,7 +9904,7 @@ function AppContent() {
   const [loaded,      setLoaded]      = useState(false);
   const [gameMode,    setGameMode]    = useState<GameMode>(() => {
     const initialHash = (globalThis as any)?.location?.hash;
-    return initialHash === '#match' ? 'match' : initialHash === '#studio' ? 'studio' : initialHash === '#avatar' ? 'avatar' : 'launch';
+    return initialClassicMode(initialHash || '');
   });
   const [generationQuality, setGenerationQuality] = useState<GenerationQuality>('cheap');
   const [profileCropPhoto, setProfileCropPhoto] = useState<GeneratedPhoto | null>(null);
@@ -10526,7 +10468,7 @@ function AppContent() {
     return (
       <View style={[s.root, { paddingTop: insets.top }]}>
         <StatusBar style="light" />
-        <MatchThreeLevel levelIndex={currentMapIndex} playerXp={xp} coins={economy.coins} onSpendCoins={spendMatchCoins} onExit={() => setGameMode('avatar')} onComplete={completeMatchLevel} />
+        <MatchThreeLevel levelIndex={currentMapIndex} playerXp={xp} coins={economy.coins} onSpendCoins={spendMatchCoins} onExit={() => { setMenuOpen(true); setGameMode('story'); }} onComplete={completeMatchLevel} />
       </View>
     );
   }
@@ -10537,7 +10479,7 @@ function AppContent() {
         <StatusBar style="dark" />
         <StudioScreen
           economy={economy}
-          onBack={() => setGameMode('story')}
+          onBack={() => { setMenuOpen(true); setGameMode('story'); }}
           onPlayMatch={() => setGameMode('match')}
           onCraft={craftStudioRecipe}
           onCampaign={runStudioCampaign}
@@ -10633,6 +10575,9 @@ function AppContent() {
         onRegenerate={gen.regenerate}
         generationQuality={generationQuality}
         onGenerationQualityChange={setGenerationQuality}
+        onPlayMatch={() => { setMenuOpen(false); setGameMode('match'); }}
+        onOpenStudio={() => { setMenuOpen(false); setGameMode('studio'); }}
+        economy={economy}
         onShowRetailPilotGift={() => setRetailPilotGiftVisible(true)}
       />
 
@@ -10693,9 +10638,28 @@ export default function App() {
 // ─── Styles ───────────────────────────────────────────────────────────────────
 
 const s = StyleSheet.create({
+  classicHeader: { padding: 14, gap: 10, backgroundColor: '#FFF7FB', borderBottomWidth: 1, borderColor: '#FF9AC2' },
+  classicBrandRow: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
+  classicEyebrow: { color: '#C74580', fontSize: 10, fontWeight: '900', letterSpacing: 1, textTransform: 'uppercase' },
+  classicTitle: { color: '#9B2F66', fontSize: 28, fontWeight: '900' },
+  classicWallet: { color: '#8D3162', fontSize: 12, fontWeight: '800' },
+  classicNav: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
+  classicNavButton: { flexGrow: 1, minHeight: 42, justifyContent: 'center', alignItems: 'center', paddingHorizontal: 14, paddingVertical: 10, borderWidth: 1, borderColor: '#FF9AC2', borderRadius: 9, backgroundColor: '#FFF7FB' },
+  classicNavActive: { backgroundColor: '#F2C84B', borderColor: '#F2C84B' },
+  classicButtonText: { color: '#63213F', fontSize: 12, fontWeight: '900' },
+  classicSmall: { color: '#9A5277', fontSize: 12, lineHeight: 18 },
+  classicLane: { flex: 1, minWidth: 140, padding: 10, borderRadius: 9, borderWidth: 1, borderColor: '#FFD6E8', gap: 3 },
+  classicCategories: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  classicStudio: { padding: 18, gap: 16, maxWidth: 1200, width: '100%', alignSelf: 'center', paddingBottom: 40 },
+  classicMaterial: { padding: 12, borderRadius: 10, backgroundColor: '#FFE8F2', minWidth: 130, flexGrow: 1 },
+  classicSearch: { padding: 14, backgroundColor: '#FFFFFF', borderRadius: 10, borderWidth: 1, borderColor: '#FF9AC2', color: '#63213F' },
+  classicRecipe: { flexGrow: 1, flexBasis: 240, maxWidth: 380, padding: 14, gap: 10, borderWidth: 1, borderColor: '#FFD6E8', borderRadius: 12, backgroundColor: '#FFFFFF' },
+  classicRecipeTitle: { fontSize: 17, fontWeight: '800', color: '#8D3162' },
+  classicRecipeFallback: { height: 120, justifyContent: 'center', alignItems: 'center', backgroundColor: '#FFF0F7', borderRadius: 8, gap: 8 },
+  classicResult: { padding: 14, borderWidth: 1, borderColor: '#FFD6E8', borderRadius: 10, backgroundColor: '#FFFFFF', gap: 6 },
   root: {
     flex: 1,
-    backgroundColor: '#244D73',
+    backgroundColor: '#FFF7FB',
   },
 
   // Cotton Club home

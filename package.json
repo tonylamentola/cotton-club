@@ -10,7 +10,9 @@
     "image-proxy": "node scripts/image-proxy.js",
     "ios": "expo start --ios",
     "android": "expo start --android",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-classic.cjs",
+    "build:web": "expo export --platform web --output-dir dist"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
