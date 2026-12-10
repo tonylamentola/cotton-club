@@ -1,9 +1,9 @@
 // This endpoint must remain behind Vercel Authentication (All Deployments).
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
-  const key = process.env.XAI_API_KEY || process.env.Codex;
   const replicateToken = process.env.REPLICATE_TOKEN;
-  if (!key) return res.status(503).json({ error: 'Grok is not configured.' });
+  const key = process.env.XAI_API_KEY || process.env.Codex;
+  if (!key && !replicateToken) return res.status(503).json({ error: 'No image provider is configured.' });
   if (req.method === 'GET') {
     try {
       const check = await fetch('https://api.x.ai/v1/models', { headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(10000) });
@@ -54,6 +54,28 @@ module.exports = async function handler(req, res) {
     }
     const uri = Array.isArray(result.output) ? result.output[0] : result.output;
     return result.status === 'succeeded' && typeof uri === 'string' ? uri : null;
+  }
+  async function generateWithFluxText() {
+    if (!replicateToken) return null;
+    const create = await fetch('https://api.replicate.com/v1/models/black-forest-labs/flux-schnell/predictions', {
+      method: 'POST', headers: { Authorization: `Bearer ${replicateToken}`, 'Content-Type': 'application/json', Prefer: 'wait=5' },
+      body: JSON.stringify({ input: { prompt: `Non-explicit adult fashion catalog photo. Fully clothed adult model, opaque garments, neutral pose, full outfit visible. ${prompt}`, aspect_ratio: '3:4', output_format: 'jpg', num_outputs: 1 } }),
+      signal: AbortSignal.timeout(80000),
+    });
+    if (!create.ok) return null;
+    const prediction = await create.json(); let result = prediction;
+    for (let i = 0; i < 60 && !['succeeded','failed','canceled'].includes(result.status); i += 1) {
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      const poll = await fetch(prediction.urls?.get, { headers: { Authorization: `Bearer ${replicateToken}` }, signal: AbortSignal.timeout(10000) });
+      if (!poll.ok) return null; result = await poll.json();
+    }
+    const uri = Array.isArray(result.output) ? result.output[0] : result.output;
+    return result.status === 'succeeded' && typeof uri === 'string' ? uri : null;
+  }
+  if (replicateToken) {
+    const fluxUri = reference ? await generateWithKontext() : await generateWithFluxText();
+    if (fluxUri) return res.status(200).json({ uri: fluxUri, provider: reference ? 'replicate-kontext' : 'replicate-flux' });
+    return res.status(502).json({ error: 'FLUX could not generate this photo. No Grok fallback is enabled.' });
   }
   try {
     const response = await fetch(`https://api.x.ai/v1/images/${reference ? 'edits' : 'generations'}`, {
