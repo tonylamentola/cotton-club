@@ -5864,8 +5864,7 @@ function UnderwearCatalogSelector({
             return (
               <Pressable
                 key={item.id}
-                delayLongPress={180}
-                onLongPress={event => openZoom(item, event)}
+                onPressIn={() => { longPressRef.current = false; }}
                 onPressOut={() => {
                   onMarkSeen(item.id);
                   closeZoom();
@@ -6070,8 +6069,7 @@ function UnderwearCatalogSelector({
                 return (
                   <Pressable
                     key={item.id}
-                    delayLongPress={180}
-                    onLongPress={event => openZoom(item, event)}
+                    onPressIn={() => { longPressRef.current = false; }}
                     onPressOut={() => {
                       onMarkSeen(item.id);
                       closeZoom();
@@ -6165,8 +6163,7 @@ function UnderwearCatalogSelector({
           return (
             <Pressable
               key={item.id}
-              delayLongPress={180}
-              onLongPress={event => openZoom(item, event)}
+              onPressIn={() => { longPressRef.current = false; }}
               onPressOut={() => {
                 onMarkSeen(item.id);
                 closeZoom();
@@ -6233,7 +6230,7 @@ function UnderwearCatalogSelector({
         </View>
       ) : null}
       <Text style={s.catalogHint}>
-        Tap to wear. Use the magnifier for a full zoom view, or hold a card for a quick peek.
+        Tap a card to wear it. Use the magnifier for a full zoom view.
       </Text>
       <Modal visible={filterOpen} transparent animationType="fade" onRequestClose={() => setFilterOpen(false)}>
         <View style={s.filterModalOverlay}>
