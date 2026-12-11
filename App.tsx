@@ -1874,6 +1874,7 @@ type DollProfile = {
 type GeneratedPhoto = {
   id: string;
   uri: string;
+  underwearUri?: string;
   prompt: string;
   negative: string;
   promptPatch?: string;
@@ -5105,7 +5106,9 @@ function RPGCloset({
                   onPressOut={() => setPreviewSide('dressed')}>
                   <PolkaDots />
                   <View style={s.rpgHalo} />
-                  {imageIsCombo && imageUri ? (
+                  {imageIsCombo && activePhoto?.underwearUri ? (
+                    <Image source={{ uri: previewSide === 'underwear' ? activePhoto.underwearUri : imageUri! }} style={[s.rpgLucy, s.rpgLucyGeneratedStage]} />
+                  ) : imageIsCombo && imageUri ? (
                     <DiptychImage
                       uri={imageUri}
                       side={previewSide}
@@ -9686,9 +9689,18 @@ function useGeneratedAvatar(equipped: Equipped, activeDoll?: DollProfile, genera
     setState(s => ({ ...s, loading: true, error: null, pending: null }));
 
     let result: Awaited<ReturnType<typeof generateAvatar>>;
+    let underwearUri: string | undefined;
     try {
-      await AsyncStorage.removeItem(genCacheKey(targetEquipped, promptPatch, layer, dollDesc, companionDesc, generationQuality));
-      result = await generateAvatar(targetEquipped, { promptPatch, force: true, layer, doll: dollDesc, companion: companionDesc, qualityMode: generationQuality });
+      const firstLayer = layer === 'combo' ? 'outerwear' : layer;
+      await AsyncStorage.removeItem(genCacheKey(targetEquipped, promptPatch, firstLayer, dollDesc, companionDesc, generationQuality));
+      result = await generateAvatar(targetEquipped, { promptPatch, force: true, layer: firstLayer, doll: dollDesc, companion: companionDesc, qualityMode: generationQuality });
+      if (layer === 'combo' && result.status !== 'error' && isStablePhotoUri(result.uri) && generationRun.current === runId) {
+        await AsyncStorage.removeItem(genCacheKey(targetEquipped, promptPatch, 'underwear', dollDesc, companionDesc, generationQuality));
+        const inner = await generateAvatar(targetEquipped, { promptPatch, force: true, layer: 'underwear', doll: dollDesc, companion: companionDesc, qualityMode: generationQuality });
+        if (inner.status === 'error') throw new Error(`Dressed photo completed, but underwear photo failed: ${inner.reason} No automatic retry was made.`);
+        if (!isStablePhotoUri(inner.uri)) throw new Error('Underwear photo could not be stored. No automatic retry was made.');
+        underwearUri = inner.uri;
+      }
     } catch (error: any) {
       console.log('[hook] generation threw before result', error?.message || error);
       if (generationRun.current === runId) {
@@ -9729,13 +9741,14 @@ function useGeneratedAvatar(equipped: Equipped, activeDoll?: DollProfile, genera
     const photo: GeneratedPhoto = {
       id: `photo-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
       uri: result.uri,
+      underwearUri,
       prompt: prompts.positive,
       negative: prompts.negative,
       promptPatch: ((promptPatch?.trim() || '') + layerSuffix + (companionDoll ? ` (with ${companionDoll.name})` : '')).trim() || undefined,
       createdAt: new Date().toISOString(),
       equippedIds: equippedIds(targetEquipped),
       layer,
-      comboLayout: layer === 'combo' ? 'diptych' : undefined,
+      comboLayout: undefined,
       dollId: activeDoll?.id,
     };
 
